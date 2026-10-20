@@ -1,0 +1,36 @@
+# Mehnatkash Korea — public Telegram bot (Cloudflare Workers free plan). Separate from allen-telegram-edge.
+# Secrets (never in this file): BOT_TOKEN, WEBHOOK_SECRET; optional WORK24_API_KEY, SARAMIN_API_KEY, DATA_GO_KR_KEY, AI_API_KEY.
+name = "mehnatkash-korea"
+main = "src/index.js"
+compatibility_date = "2026-04-20"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mehnatkash-korea"
+database_id = "938283a3-f541-45e8-8fd7-56a17e6a20b2"   # replaced by deploy.sh after `wrangler d1 create`
+
+[ai]
+binding = "AI"
+
+[triggers]
+crons = ["*/5 * * * *"]   # one rotating task per tick (≈75 tasks × 5 min ≈ 6 h cycle; D1 rows_written budget) + daily jobs
+
+[vars]
+PREMIUM_UI_ENABLED = "false"        # Ali 2026-10-20: too early to ask for Premium — all Premium UI hidden, code kept
+PAYMENTS_ENABLED = "false"          # Stars stay OFF until Ali confirms
+CHANNEL_DIGEST_ENABLED = "false"    # channel not needed now (Ali, 2026-10-19); digest code kept but OFF
+WORK24_OPENAPI_ENABLED = "false"   # Work24 Open API (data.go.kr 3038225, KOGL Type 4) — set "true" only after a live key test
+CHANNEL_ID = "-1003928489475"       # @mehnatkash_korea (bot is admin)
+ADMIN_ID = "100000000"              # Ali
+BOT_USERNAME = "mehnatkash_korea_bot"
+AI_TEXT_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+GEMINI_MODEL = "gemini-flash-lite-latest"
+BUTTON_STYLE_ENABLED = "true"       # Bot API 9.4 inline button colors (2026-10-20)
+CUSTOM_EMOJI_ENABLED = "true"       # custom emoji icons (owner has Premium); "false" = plain emoji
+NEWS_ENABLED = "true"                # cron collects the News board every 3 h (shown only in the admin-gated Mini App)
+MINIAPP_PUBLIC = "false"            # Halal map Mini App button + About screen: admin-only until owner review
+PUBLIC_URL = "https://mehnatkash-korea.allen-ali.workers.dev"
+
+[observability]
+enabled = true

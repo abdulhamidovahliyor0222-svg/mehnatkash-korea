@@ -1,0 +1,6 @@
+{"getJobOpnngInfo":{"header":{"code":"00","message":"NORMAL SERVICE","resultCode":"00","resultMsg":"NORMAL_SERVICE"},"item":[
+{"title":"2026년 해운대구 청년인턴 모집 공고","recruitAgencyName":"부산광역시 해운대구","recruitAgencyType":"1","mngDept":"일자리경제과","mngName":"담당자","bunya":"행정보조","workDate_type":"1","workDate_nm":"기간제","workregiontxt":"부산 해운대구","reqDate_s":"2026-10-15","reqDate_e":"2026-10-28","reqType":"E","reqType_nm":"이메일","content":"청년인턴 10명 모집","regDate":"1760500000","modDate":"0"},
+{"title":"부산연구원 연구원 채용 서류전형 합격자 발표","recruitAgencyName":"부산연구원","workDate_nm":"정규직","workregiontxt":"부산","reqDate_s":"2026-10-01","reqDate_e":"2026-10-30"},
+{"title":"시립미술관 예비 큐레이터 모집","recruitAgencyName":"부산시립미술관","workDate_nm":"기간제","workregiontxt":"부산 해운대구","reqDate_s":"2026-09-01","reqDate_e":"2026-09-20"},
+{"title":"해양산업조사 요원 모집","recruitAgencyName":"부산광역시","workDate_nm":"기간제","workregiontxt":"","reqDate_s":"2026-10-18","reqDate_e":"2026-11-05","reqType_nm":"방문"}
+],"numOfRows":75,"pageNo":1,"totalCount":4}}

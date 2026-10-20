@@ -1,0 +1,127 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>Halal map · Mehnatkash Korea</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--grad:linear-gradient(135deg,#4A0DA6 0%,#7A1FC2 45%,#F2533D 100%)}
+.light{--bg:#FFFFFF;--bg2:#F3F4F8;--tx:#11131A;--hint:#6B7186;--link:#6A2CF5;--sep:rgba(17,19,26,.08);--chip:#F1F2F6;--glass:rgba(255,255,255,.86);--fsh:0 6px 20px rgba(30,20,70,.14);--cert:#16A34A;--self:#D98A00}
+.dark{--bg:#0F1117;--bg2:#171A23;--tx:#F4F5F8;--hint:#8A90A3;--link:#8B6CFF;--sep:rgba(255,255,255,.07);--chip:#232838;--glass:rgba(23,26,35,.82);--fsh:0 6px 20px rgba(0,0,0,.45);--cert:#3DDC84;--self:#FFC14D}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;font:14.5px/1.38 Inter,Manrope,system-ui,-apple-system,sans-serif;color:var(--tx);background:var(--bg);-webkit-font-smoothing:antialiased}
+#map{position:absolute;inset:0;background:var(--bg2)}.dark .leaflet-tile-pane{filter:brightness(.62) invert(1) contrast(.9) hue-rotate(200deg) saturate(.35)}
+.top{position:absolute;z-index:500;top:calc(10px + var(--tg-content-safe-area-inset-top,0px));left:12px;right:12px}
+.search{height:48px;border-radius:16px;background:var(--glass);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:var(--fsh);border:1px solid var(--sep);display:flex;align-items:center;gap:10px;padding:0 14px}
+.search input{flex:1;min-width:0;border:0;background:transparent;color:var(--tx);font:inherit;font-size:15px;outline:0}.search input::placeholder{color:var(--hint)}
+.chips{display:flex;gap:8px;margin-top:10px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;height:34px;padding:0 13px;border-radius:17px;background:var(--glass);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid var(--sep);box-shadow:var(--fsh);display:inline-flex;align-items:center;gap:6px;font:600 13.5px Inter,system-ui,sans-serif;color:var(--tx)}
+.chip.on{background:var(--grad);color:#fff;border-color:transparent}.chip .d{width:8px;height:8px;border-radius:50%}.chip.on .d{display:none}
+.fab{position:absolute;z-index:500;right:14px;bottom:calc(44vh + 12px);width:46px;height:46px;border-radius:15px;background:var(--glass);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:var(--fsh);border:1px solid var(--sep);display:flex;align-items:center;justify-content:center}
+.list{position:absolute;z-index:600;left:0;right:0;bottom:0;height:44vh;background:var(--bg);border-radius:28px 28px 0 0;box-shadow:0 -10px 40px rgba(0,0,0,.18);overflow-y:auto;padding:8px 0 calc(16px + env(safe-area-inset-bottom))}
+.handle{width:38px;height:5px;border-radius:3px;background:var(--hint);opacity:.35;margin:0 auto 12px}
+.sh{display:flex;justify-content:space-between;align-items:baseline;padding:0 20px 8px}.sh h2{font-size:20px;font-weight:700;letter-spacing:-.3px}.sh h2 small{font-size:14px;color:var(--hint);font-weight:500;margin-left:6px}
+.hintline{padding:0 20px 6px;font-size:13px;color:var(--hint)}
+.row{display:flex;align-items:center;gap:12px;padding:10px 20px;position:relative;cursor:pointer}.row+.row:before{content:"";position:absolute;top:0;left:90px;right:20px;height:1px;background:var(--sep)}
+.th{width:58px;height:58px;border-radius:14px;background:var(--bg2) center/cover;flex:none;position:relative}.th .pt{position:absolute;bottom:-4px;right:-4px;width:20px;height:20px;border-radius:50%;border:2.5px solid var(--bg)}
+.ri{flex:1;min-width:0}.ri b{display:block;font-size:15.5px;font-weight:600;letter-spacing:-.15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{font-size:13px;color:var(--hint);margin-top:3px;display:flex;align-items:center;gap:6px;white-space:nowrap;overflow:hidden}
+.badge{display:inline-flex;align-items:center;gap:3px;height:20px;padding:0 7px;border-radius:6px;font-size:11.5px;font-weight:700;flex:none}
+.b-cert{background:rgba(22,163,74,.14);color:var(--cert)}.b-self{background:rgba(255,176,32,.16);color:var(--self)}.b-unk{background:var(--chip);color:var(--hint)}.b-type{background:var(--chip);color:var(--tx)}
+.rd{text-align:right;flex:none}.rd b{font-size:15px;font-weight:700}.rd div{font-size:12.5px;color:var(--hint);margin-top:3px}
+.scrim{position:absolute;inset:0;z-index:690;background:rgba(8,6,20,.45);display:none}.scrim.on{display:block}
+.sheet{position:absolute;z-index:700;left:0;right:0;bottom:0;max-height:88vh;overflow-y:auto;background:var(--bg);border-radius:28px 28px 0 0;box-shadow:0 -10px 40px rgba(0,0,0,.3);padding:8px 0 calc(20px + env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .24s cubic-bezier(.2,.8,.2,1)}
+.sheet.open{transform:none}
+.hero{margin:0 16px;height:196px;border-radius:22px;background:var(--bg2) center/cover;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.45))}
+.hero .cl{position:absolute;top:10px;right:10px;z-index:2;width:32px;height:32px;border-radius:50%;border:0;background:rgba(0,0,0,.4);backdrop-filter:blur(10px);color:#fff;font-size:15px}
+.hero .ph{position:absolute;bottom:12px;right:12px;z-index:2;color:#fff;font-size:12px;font-weight:600;background:rgba(0,0,0,.35);padding:4px 8px;border-radius:8px}
+.bgs{display:flex;gap:6px;padding:14px 20px 0;flex-wrap:wrap}.dt{padding:8px 20px 0}.dt h1{font-size:24px;line-height:28px;font-weight:800;letter-spacing:-.5px}.dt .sub{color:var(--hint);margin-top:4px}
+.kv{display:grid;grid-template-columns:repeat(3,1fr);margin:14px 20px 0;border-radius:16px;background:var(--bg2)}.kv div{padding:11px 4px;text-align:center}.kv div+div{border-left:1px solid var(--sep)}.kv b{display:block;font-size:16px;font-weight:700}.kv span{font-size:12px;color:var(--hint)}
+.addr{display:flex;gap:12px;padding:14px 20px 0}.addr .ic{width:34px;height:34px;border-radius:10px;background:var(--bg2);display:flex;align-items:center;justify-content:center;flex:none}.addr small{display:block;color:var(--hint);font-size:13px}
+.acts{padding:16px 20px 0;display:grid;grid-template-columns:1fr 1fr;gap:10px}.btn{height:52px;border-radius:16px;border:0;display:flex;align-items:center;justify-content:center;gap:8px;font:700 16px Inter,system-ui,sans-serif;text-decoration:none;color:var(--tx);background:var(--chip)}
+.btn.w{grid-column:1/-1}.primary{background:var(--grad);color:#fff;box-shadow:0 8px 22px rgba(160,40,140,.35)}.kakao{background:#FEE500;color:#191600}.naver{background:#03C75A;color:#fff}
+.rep{display:block;text-align:center;margin:14px 20px 0;color:var(--link);font-weight:600;font-size:14.5px;background:none;border:0;width:calc(100% - 40px)}
+.note{margin:12px 20px 0;font-size:12.5px;color:var(--hint)}
+.leaflet-control-attribution{font-size:10px;background:var(--glass)!important;color:var(--hint)}.leaflet-control-attribution a{color:var(--link)}
+</style></head><body>
+<div id="map"></div>
+<div class="top"><div class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" style="color:var(--hint)"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" autocomplete="off"></div><div class="chips" id="chips"></div></div>
+<button class="fab" id="loc" aria-label="location"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7A3CF5" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></button>
+<div class="list" id="list"><div class="handle"></div><div class="sh"><h2 id="lh"></h2></div><div class="hintline" id="meta"></div><div id="rows"></div></div>
+<div class="scrim" id="scrim"></div>
+<div class="sheet" id="sheet"><div class="handle"></div><div id="sb"></div></div>
+<script>
+const PINS=__PINS__;
+const L10N={
+en:{nearby:"Nearby",listh:"Places",ill:"Illustration",dist:"Distance",rating:"Rating",type:"Type",walk:"{m} min walk",t_restaurant:"Restaurant",t_kiosk:"Kebab / kiosk",t_cafe:"Café",t_market:"Market",t_mosque:"Mosque",all:"All",cert:"Certified",rest:"Restaurants",kiosk:"Kebab & kiosks",market:"Markets",mosque:"Mosques",cafe:"Cafés",search:"Search name, city…",near:"Nearest to you",byc:"Sorted by city",n:"{n} places",km:"km",call:"Call",kakao:"Kakao Map",naver:"Naver Map",report:"Report a mistake",h_certified:"Halal certified (KTO list)","h_self-certified":"Self-certified (KTO list)","h_self-declared":"Halal: self-declared",h_unknown:"Halal status not confirmed","h_n/a":"Mosque / prayer room",note:"Halal status comes from public lists and the place itself — please check before you go. Data checked {d}.",noloc:"Location off — showing all. Tap 📍 to sort by distance.",uncoord:"no map pin",src:"Source",unconf:"Unconfirmed prayer places",unconf_b:"Unconfirmed",prayer:"Prayer room",approx:"Approximate location (street level)",guests:"Hotel prayer room — may be for guests only",h_community:"Community-listed — not verified by us",b_community:"Community-listed",ua:"Approximate / unconfirmed address — check before you go",b_certified:"Certified",b_self_certified:"Self-certified",b_self_declared:"Self-declared",b_unknown:"Unconfirmed",campus:"Pin at campus / site level — ask for the room inside",checked:"checked {d}"},
+uz:{nearby:"Yaqin atrofda",listh:"Joylar",ill:"Illyustratsiya",dist:"Masofa",rating:"Reyting",type:"Turi",walk:"piyoda {m} daq",t_restaurant:"Restoran",t_kiosk:"Kabob / kiosk",t_cafe:"Kafe",t_market:"Market",t_mosque:"Masjid",all:"Hammasi",cert:"Sertifikatli",rest:"Restoranlar",kiosk:"Kabob va kiosk",market:"Marketlar",mosque:"Masjidlar",cafe:"Kafelar",search:"Nom yoki shahar…",near:"Sizga eng yaqin",byc:"Shahar boʻyicha",n:"{n} ta joy",km:"km",call:"Qoʻngʻiroq",kakao:"Kakao xarita",naver:"Naver xarita",report:"Xatoni xabar qilish",h_certified:"Halol sertifikatli (KTO roʻyxati)","h_self-certified":"Oʻzi sertifikatlagan (KTO)","h_self-declared":"Halol: joyning oʻz maʼlumoti",h_unknown:"Halollik tasdiqlanmagan","h_n/a":"Masjid / namozxona",note:"Halollik maʼlumoti ochiq roʻyxatlar va joyning oʻzidan — borishdan oldin tekshiring. Tekshirilgan: {d}.",noloc:"Joylashuv oʻchiq — hammasi koʻrsatildi. Masofa uchun 📍 ni bosing.",uncoord:"xaritada yoʻq",src:"Manba",unconf:"Tasdiqlanmagan namozxonalar",unconf_b:"Tasdiqlanmagan",prayer:"Namozxona",approx:"Taxminiy joylashuv (koʻcha darajasida)",guests:"Mehmonxona namozxonasi — faqat mehmonlar uchun boʻlishi mumkin",h_community:"Hamjamiyat roʻyxatidan — biz tasdiqlamaganmiz",b_community:"Hamjamiyat",ua:"Taxminiy / tasdiqlanmagan manzil — borishdan oldin tekshiring",b_certified:"Sertifikatli",b_self_certified:"Oʻzi sertifikatlagan",b_self_declared:"Oʻzi bildirgan",b_unknown:"Tasdiqlanmagan",campus:"Belgi kampus / hudud darajasida — xonani ichkarida soʻrang",checked:"tekshirilgan {d}"},
+ru:{nearby:"Рядом",listh:"Места",ill:"Иллюстрация",dist:"Расстояние",rating:"Рейтинг",type:"Тип",walk:"{m} мин пешком",t_restaurant:"Ресторан",t_kiosk:"Кебаб / киоск",t_cafe:"Кафе",t_market:"Магазин",t_mosque:"Мечеть",all:"Все",cert:"Сертифицированные",rest:"Рестораны",kiosk:"Кебаб и киоски",market:"Магазины",mosque:"Мечети",cafe:"Кафе",search:"Название, город…",near:"Ближайшие к вам",byc:"По городам",n:"Мест: {n}",km:"км",call:"Позвонить",kakao:"Kakao Карты",naver:"Naver Карты",report:"Сообщить об ошибке",h_certified:"Халяль-сертификат (список KTO)","h_self-certified":"Самосертификация (KTO)","h_self-declared":"Халяль: со слов заведения",h_unknown:"Халяль не подтверждён","h_n/a":"Мечеть / молельная",note:"Данные о халяль — из открытых списков и от самих заведений, уточняйте перед визитом. Проверено: {d}.",noloc:"Геолокация выключена — показаны все. Нажмите 📍 для сортировки.",uncoord:"нет на карте",src:"Источник",unconf:"Неподтверждённые места для намаза",unconf_b:"Не подтверждено",prayer:"Молельная комната",approx:"Примерное место (по улице)",guests:"Молельная в отеле — возможно, только для гостей",h_community:"Из списков сообщества — нами не проверено",b_community:"Сообщество",ua:"Примерный / неподтверждённый адрес — уточните перед визитом",b_certified:"Сертифицирован",b_self_certified:"Самосертификация",b_self_declared:"Со слов заведения",b_unknown:"Не подтверждён",campus:"Метка на уровне кампуса / территории — уточните комнату на месте",checked:"проверено {d}"},
+ko:{nearby:"내 주변",listh:"장소",ill:"일러스트",dist:"거리",rating:"평점",type:"유형",walk:"도보 {m}분",t_restaurant:"식당",t_kiosk:"케밥 / 키오스크",t_cafe:"카페",t_market:"마트",t_mosque:"모스크",all:"전체",cert:"인증",rest:"식당",kiosk:"케밥·키오스크",market:"마트",mosque:"모스크",cafe:"카페",search:"이름, 도시 검색…",near:"가까운 순",byc:"도시별",n:"{n}곳",km:"km",call:"전화",kakao:"카카오맵",naver:"네이버 지도",report:"오류 신고",h_certified:"할랄 인증 (한국관광공사 목록)","h_self-certified":"자율 인증 (한국관광공사)","h_self-declared":"할랄: 업체 자체 표기",h_unknown:"할랄 미확인","h_n/a":"모스크 / 기도실",note:"할랄 정보는 공개 목록과 업체 자료 기준입니다. 방문 전 확인하세요. 확인일 {d}.",noloc:"위치 꺼짐 — 전체 표시. 📍를 눌러 거리순 정렬.",uncoord:"지도 위치 없음",src:"출처",unconf:"미확인 기도 장소",unconf_b:"미확인",prayer:"기도실",approx:"대략적 위치 (도로 기준)",guests:"호텔 기도실 — 투숙객 전용일 수 있음",h_community:"커뮤니티 등록 — 미검증",b_community:"커뮤니티 등록",ua:"대략적·미확인 주소 — 방문 전 확인하세요",b_certified:"인증",b_self_certified:"자율 인증",b_self_declared:"자체 표기",b_unknown:"미확인",campus:"캠퍼스·시설 단위 위치 — 현장에서 기도실 위치 문의",checked:"확인일 {d}"}};
+const tg=window.Telegram?.WebApp; tg?.ready(); tg?.expand();
+document.documentElement.className=(tg?.colorScheme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"));
+tg?.onEvent?.("themeChanged",()=>document.documentElement.className=tg.colorScheme);
+const qs=new URLSearchParams(location.search);
+let lang=(qs.get("lang")||tg?.initDataUnsafe?.user?.language_code||"uz").slice(0,2); if(!L10N[lang]) lang=["ru","kk","ky","tg","be","uk"].includes(lang)?"ru":"uz";
+const T=(k,p={})=>(L10N[lang][k]||L10N.en[k]||k).replace(/\{(\w+)\}/g,(_,x)=>p[x]??"");
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const COL={restaurant:"#FF6A3D",cafe:"#FF6A3D",kiosk:"#FFB020",market:"#14B88A",mosque:"#7B3CF5"};
+const FILTERS=[["all",null,p=>true],["cert","#16A34A",p=>p.h==="certified"||p.h==="self-certified"],["rest","#FF6A3D",p=>p.t==="restaurant"||p.t==="cafe"],["kiosk","#FFB020",p=>p.t==="kiosk"],["market","#14B88A",p=>p.t==="market"],["mosque","#7B3CF5",p=>p.t==="mosque"]];
+let UNC=false,DATA=[],me=null,flt="all",q="",markers=[],sel=null;
+const map=L.map("map",{zoomControl:false}).setView([36.4,127.8],7);
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+const svgUrl=s=>"data:image/svg+xml;charset=utf-8,"+encodeURIComponent(s);
+const tl=p=>p.t==="mosque"&&p.mt==="prayer"?T("prayer"):T("t_"+p.t);
+const pinKey=t=>t==="mosque"?"mosque":t==="kiosk"?"kiosk":t==="market"?"market":"restaurant";
+function pin(p,big){const w=big?56:40,h=big?69:49;return L.divIcon({className:"",iconSize:[w,h],iconAnchor:[w/2,h*51/54],html:`<div style="position:relative;width:${w}px;height:${h}px"><img src="${svgUrl(PINS[pinKey(p.t)])}" width="${w}" height="${h}">${p.h==="certified"?`<img src="${svgUrl(PINS.cert)}" width="16" height="16" style="position:absolute;top:-2px;right:-2px">`:""}</div>`})}
+const imgUrl=p=>p.img?`/assets-dyn/${p.img}.jpg?v=4`:"";
+const dist=(a,b,c,d)=>{const r=Math.PI/180,x=Math.sin((c-a)*r/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin((d-b)*r/2)**2;return 12742*Math.asin(Math.sqrt(x))};
+const fmtKm=k=>k<10?k.toFixed(1):Math.round(k);
+function badge(h){if(h==="n/a")return"";const c=h==="certified"||h==="self-certified"?"b-cert":h==="self-declared"?"b-self":"b-unk";if(h==="community")return `<span class="badge b-unk">👥 ${esc(T("b_community"))}</span>`;return `<span class="badge ${c}">${c==="b-cert"?"✓ ":""}${esc(T("b_"+h.replace(/-/g,"_")))}</span>`}
+let meMarker=null;
+function render(){
+  const f=FILTERS.find(x=>x[0]===flt)[2],qq=q.trim().toLowerCase();
+  const L2=DATA.filter(p=>f(p)&&(p.t!=="mosque"||p.v||UNC)&&(!qq||(p.n+" "+(p.ko||"")+" "+p.c+" "+(p.cu||"")+" "+(p.a||"")).toLowerCase().includes(qq)));
+  L2.forEach(p=>p.km=me&&p.lat?dist(me[0],me[1],p.lat,p.lng):null);
+  L2.sort((a,b)=>me?((a.km??1e9)-(b.km??1e9)):(a.c.localeCompare(b.c)||(b.r||0)-(a.r||0)));
+  document.getElementById("lh").innerHTML=`${me?T("nearby"):T("listh")}<small>${T("n",{n:L2.length})}</small>`;
+  document.getElementById("meta").textContent=me?T("near"):T("noloc");
+  document.getElementById("rows").innerHTML=L2.slice(0,200).map(p=>`<div class="row" data-id="${p.id}"><div class="th" style="${imgUrl(p)?`background-image:url('${imgUrl(p)}')`:`background:var(--grad)`}"><span class="pt" style="background:${COL[p.t]}"></span></div><div class="ri"><b>${esc(p.n)}</b><div class="meta">${badge(p.h)}${p.t==="mosque"&&!p.v?`<span class="badge b-unk">${p.cm?"👥 "+T("b_community"):T("unconf_b")}</span>`:""}<span>${esc(p.t==="mosque"?tl(p):(p.cu||T("t_"+p.t)))}</span></div><div class="meta">${p.r?`⭐ ${p.r} · `:""}${esc((p.d?p.d+", ":"")+p.c)}${p.lat?"":" · "+T("uncoord")}</div></div>${p.km!=null?`<div class="rd"><b>${fmtKm(p.km)} ${T("km")}</b>${p.km<3?`<div>${T("walk",{m:Math.max(1,Math.round(p.km*12))})}</div>`:""}</div>`:""}</div>`).join("");
+  markers.forEach(m=>m.remove());markers=L2.filter(p=>p.lat).map(p=>L.marker([p.lat,p.lng],{icon:pin(p,sel===p.id)}).addTo(map).on("click",()=>openSheet(p)));
+  document.querySelectorAll(".row").forEach(r=>r.onclick=()=>{const p=DATA[+r.dataset.id];openSheet(p)});
+}
+function openSheet(p){
+  sel=p.id;if(p.lat)map.setView([p.lat,p.lng],15);render();
+  const tel=p.p?p.p.replace(/[^0-9+]/g,""):"";
+  document.getElementById("sb").innerHTML=`<div class="hero" style="${imgUrl(p)?`background-image:url('${imgUrl(p)}')`:`background:var(--grad)`}"><button class="cl" id="close">✕</button>${imgUrl(p)?`<span class="ph">${T("ill")}</span>`:""}</div>
+  <div class="bgs">${badge(p.h)}<span class="badge b-type">${esc(tl(p))}</span>${p.t==="mosque"&&!p.v?`<span class="badge b-unk">${T("unconf_b")}</span>`:""}</div>
+  <div class="dt"><h1>${esc(p.n)}</h1><div class="sub">${esc(p.t==="mosque"?T("h_n/a"):T("h_"+p.h))}${p.cu&&p.t!=="mosque"?" · "+esc(p.cu):""}</div></div>
+  <div class="kv"><div><b>${p.km!=null?fmtKm(p.km)+" "+T("km"):"—"}</b><span>${T("dist")}</span></div><div><b>${p.r?"⭐ "+p.r:"—"}</b><span>${T("rating")}${p.rc?` · ${p.rc}`:""}</span></div><div><b style="font-size:14px">${esc(tl(p))}</b><span>${T("type")}</span></div></div>
+  <div class="addr"><div class="ic">📍</div><div>${esc(p.a)}${p.ko&&p.ko!==p.n?`<small>${esc(p.ko)} · ${esc(p.c)}</small>`:`<small>${esc(p.c)}</small>`}${p.ua?`<small>⚠️ ${T("ua")}</small>`:p.gp==="street"?`<small>≈ ${T("approx")}</small>`:p.gp==="campus"?`<small>≈ ${T("campus")}</small>`:""}${p.lat?"":`<small>${T("uncoord")}</small>`}</div></div>${p.g?`<div class="addr"><div class="ic">🏨</div><div>${T("guests")}</div></div>`:""}
+  <div class="acts">${tel?`<a class="btn primary w" href="tel:${tel}">📞 ${T("call")} · ${esc(p.p)}</a>`:""}<button class="btn kakao" data-u="${esc(p.k)}">${T("kakao")}</button><button class="btn naver" data-u="${esc(p.nv)}">${T("naver")}</button></div>
+  <button class="rep" id="rep">⚠️ ${T("report")}</button>
+  <div class="note">${T("note",{d:CHECKED})}${p.lc?`<br>${T("checked",{d:esc(p.lc)})}`:""}${(p.s||"").split("|")[0].trim()?`<br>${T("src")}: ${esc(p.s.split("|")[0].trim().slice(0,90))}`:""}</div>`;
+  document.querySelectorAll("#sb [data-u]").forEach(a=>a.onclick=()=>tg?tg.openLink(a.dataset.u):window.open(a.dataset.u));
+  document.getElementById("rep").onclick=()=>{const u="https://t.me/mehnatkash_korea_bot?text="+encodeURIComponent("Halal map — mistake: "+p.n+" ("+p.a+")\n");tg?tg.openTelegramLink(u):window.open(u)};
+  document.getElementById("close").onclick=closeSheet;
+  document.getElementById("sheet").classList.add("open");document.getElementById("scrim").classList.add("on");tg?.HapticFeedback?.impactOccurred("light");tg?.BackButton?.show();
+}
+function closeSheet(){sel=null;document.getElementById("sheet").classList.remove("open");document.getElementById("scrim").classList.remove("on");if(!FROM_APP)tg?.BackButton?.hide();render()}
+document.getElementById("scrim").onclick=closeSheet;tg?.BackButton?.onClick(closeSheet);
+function setMe(lat,lng){me=[lat,lng];if(meMarker)meMarker.remove();meMarker=L.marker(me,{icon:L.icon({iconUrl:svgUrl(PINS.user),iconSize:[40,40],iconAnchor:[20,20]})}).addTo(map);map.setView(me,13);render()}
+function locate(ask){
+  const lm=tg?.LocationManager;
+  const browser=()=>navigator.geolocation?.getCurrentPosition(p=>setMe(p.coords.latitude,p.coords.longitude),()=>{},{enableHighAccuracy:true,timeout:8000});
+  if(lm&&tg.isVersionAtLeast?.("8.0")){lm.init(()=>{if(!lm.isLocationAvailable)return browser();if(!ask&&!lm.isAccessGranted)return;lm.getLocation(d=>d?setMe(d.latitude,d.longitude):(lm.isAccessRequested&&!lm.isAccessGranted?lm.openSettings():browser()))})}else if(ask)browser();
+}
+document.getElementById("loc").onclick=()=>locate(true);
+document.getElementById("q").placeholder=T("search");
+document.getElementById("q").oninput=e=>{q=e.target.value;render()};
+document.getElementById("chips").innerHTML=FILTERS.map(([k,c])=>`<button class="chip${k==="all"?" on":""}" data-k="${k}">${c?`<span class="d" style="background:${c}"></span>`:""}${k==="all"?"":""}${T(k)}</button>`).join("");
+document.getElementById("chips").insertAdjacentHTML("beforeend",`<button class="chip" id="unc"><span class="d" style="background:#8A90A3"></span>${T("unconf")}</button>`);
+document.getElementById("unc").onclick=e=>{UNC=!UNC;e.currentTarget.classList.toggle("on",UNC);render()};
+document.querySelectorAll(".chip:not(#unc)").forEach(c=>c.onclick=()=>{flt=c.dataset.k;document.querySelectorAll(".chip:not(#unc)").forEach(x=>{x.classList.toggle("on",x===c);});render()});
+let CHECKED="";
+const FROM_APP=qs.get("from")==="app";if(qs.get("f")&&FILTERS.some(x=>x[0]===qs.get("f"))){flt=qs.get("f");document.querySelectorAll(".chip:not(#unc)").forEach(x=>x.classList.toggle("on",x.dataset.k===flt))}
+if(FROM_APP){tg?.BackButton?.show();tg?.BackButton?.onClick(()=>{if(!document.getElementById("sheet").classList.contains("open"))location.href="/app/?lang="+lang})}
+fetch("/app/halal/places.json").then(r=>r.json()).then(j=>{DATA=j.places;CHECKED=j.checked;render();const pts=DATA.filter(p=>p.lat).map(p=>[p.lat,p.lng]);if(pts.length)map.fitBounds(pts,{padding:[30,30]});locate(false);const o=qs.get("open");if(o!=null&&DATA[+o])openSheet(DATA[+o])});
+</script></body></html>

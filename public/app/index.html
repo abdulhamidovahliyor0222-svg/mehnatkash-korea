@@ -1,0 +1,534 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>Mehnatkash Korea</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>:root{--grad:linear-gradient(135deg,#4F12B8 0%,#7B2FF7 45%,#FF5E3A 100%);--r:18px}
+.light{--bg:#F3F4F8;--tx:#11131A;--hint:#6B7186;--link:#6A2CF5;--sep:rgba(17,19,26,.08);--chip:#ECEEF3;--sh:0 4px 16px rgba(30,20,70,.08);--ok:#16A34A;--warn:#D98A00}
+.dark{--bg:#0F1117;--tx:#F4F5F8;--hint:#8A90A3;--link:#8B6CFF;--sep:rgba(255,255,255,.07);--chip:#232838;--sh:0 4px 16px rgba(0,0,0,.35);--ok:#3DDC84;--warn:#FFC14D}
+.wrap{zoom:var(--zoom,1)}
+.hc{--hint:currentColor}.hc.dark{--tx:#fff;--sep:rgba(255,255,255,.35);--card:#000;--card2:#111}.hc.light{--tx:#000;--sep:rgba(0,0,0,.45);--card:#fff;--card2:#f0f0f0}.hc .tile,.hc .jc,.hc .ic2,.hc .st,.hc .list,.hc .sbar,.hc .fl span{outline:1.5px solid var(--sep)}.hc .tg{outline:1px solid var(--sep)}
+.ib,.fl span,.seg span,.chip,.btn,.city,.say{min-height:44px;min-width:44px}.fl span{height:44px}.seg span{height:38px}
+.say{flex:none;width:44px;height:44px;border-radius:12px;background:var(--card2);display:inline-flex;align-items:center;justify-content:center;color:var(--link)}
+:focus-visible{outline:2.5px solid var(--link);outline-offset:2px}
+
+.bk{display:flex;align-items:center;gap:11px}
+.tabs{display:flex;gap:6px;margin-top:14px;overflow:hidden}
+.tabs span{flex:none;height:36px;padding:0 13px;border-radius:12px;background:var(--card);display:flex;align-items:center;gap:6px;font-size:13.5px;font-weight:650;box-shadow:0 1px 0 var(--sep) inset;color:var(--tg-theme-hint-color)}
+.tabs span.on{background:var(--grad);color:#fff;box-shadow:0 4px 12px rgba(140,40,170,.3)}
+.uc{background:var(--card);border-radius:22px;padding:14px;margin-top:10px;box-shadow:0 1px 0 var(--sep) inset,0 4px 14px rgba(20,10,60,.05)}
+.uc .r1{display:flex;gap:12px;align-items:flex-start}
+.um{width:48px;height:48px;border-radius:14px;flex:none;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;color:#fff;letter-spacing:-.5px;position:relative;overflow:hidden}
+.um:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.28),transparent 55%)}
+.uc h5{font-size:16px;font-weight:700;letter-spacing:-.2px}.uc .co{font-size:13px;color:var(--tg-theme-hint-color);margin-top:2px}
+.chs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.ch{height:24px;padding:0 8px;border-radius:7px;background:var(--card2);font-size:12px;font-weight:650;display:inline-flex;align-items:center;gap:4px}
+.ch.en{background:rgba(47,123,255,.13);color:#2F7BFF}.dark .ch.en{color:#6FA4FF}
+.ch.ok{background:rgba(22,163,74,.12);color:#16A34A}.dark .ch.ok{color:#3DDC84}
+.ch.no{background:rgba(229,72,77,.12);color:#E5484D}
+.aw{margin-top:12px;padding:10px 12px;border-radius:14px;background:var(--card2)}
+.aw .t{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;font-weight:600;color:var(--tg-theme-hint-color)}
+.aw .t b{color:var(--tg-theme-text-color);font-weight:650}
+.pb{height:6px;border-radius:3px;background:var(--sep);margin-top:9px;position:relative;overflow:hidden}.pb i{position:absolute;left:0;top:0;bottom:0;border-radius:3px;background:var(--grad)}
+.pb.hot i{background:linear-gradient(90deg,#F2533D,#E5484D)}
+.aw .d{display:flex;justify-content:space-between;font-size:11px;color:var(--tg-theme-hint-color);margin-top:5px;font-variant-numeric:tabular-nums}
+.uf{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+.lk{font-size:13.5px;font-weight:700;color:var(--tg-theme-link-color);display:flex;align-items:center;gap:5px}
+.dd{height:24px;padding:0 8px;border-radius:8px;font-size:12px;font-weight:800;display:inline-flex;align-items:center;background:rgba(122,60,245,.12);color:var(--tg-theme-link-color);font-variant-numeric:tabular-nums;flex:none}
+.dd.hot{background:#E5484D;color:#fff;box-shadow:0 4px 10px rgba(229,72,77,.35)}
+.dd.big{height:30px;padding:0 11px;font-size:14px;border-radius:10px}
+.bnr{margin-top:14px;border-radius:24px;padding:18px;background:var(--grad);color:#fff;position:relative;overflow:hidden;box-shadow:0 14px 30px rgba(110,30,160,.35)}
+.bnr .orn{position:absolute;right:-40px;top:-40px;width:180px;height:180px;opacity:.16}
+.bnr .um{width:60px;height:60px;border-radius:18px;font-size:20px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35)}
+.bnr h1{font-size:23px;font-weight:800;letter-spacing:-.5px;margin-top:12px;line-height:1.15}.bnr p{font-size:13.5px;opacity:.88;margin-top:4px}
+.bnr .chs .ch{background:rgba(255,255,255,.18);color:#fff}
+.kv3{display:grid;grid-template-columns:repeat(3,1fr);margin-top:12px;border-radius:18px;background:var(--card);box-shadow:0 1px 0 var(--sep) inset}
+.kv3 div{padding:12px 4px;text-align:center}.kv3 div+div{border-left:1px solid var(--sep)}.kv3 b{display:block;font-size:15.5px;font-weight:800;letter-spacing:-.3px}.kv3 span{font-size:11.5px;color:var(--tg-theme-hint-color)}
+.card{background:var(--card);border-radius:20px;padding:14px 16px;margin-top:10px;box-shadow:0 1px 0 var(--sep) inset}
+.card h3{font-size:15px;font-weight:800;letter-spacing:-.2px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center}
+.tl{position:relative;padding-left:22px}.tl:before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:var(--sep)}
+.tl div{position:relative;padding:5px 0 9px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.tl div:before{content:"";position:absolute;left:-21px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--card);border:2.5px solid var(--tg-theme-hint-color);box-sizing:border-box}
+.tl div.done:before{background:#7A3CF5;border-color:#7A3CF5}.tl div.now:before{border-color:#E5484D;box-shadow:0 0 0 4px rgba(229,72,77,.18)}
+.tl b{font-size:14px;font-weight:650;display:block}.tl small{font-size:12px;color:var(--tg-theme-hint-color)}
+.cl div{display:flex;gap:10px;align-items:center;padding:7px 0;font-size:14px;font-weight:550}
+.cl i{width:20px;height:20px;border-radius:6px;display:flex;align-items:center;justify-content:center;flex:none}
+.cl i.y{background:#16A34A}.cl i.n{background:var(--card2);border:1.5px solid var(--tg-theme-hint-color)}
+.prg div{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-top:1px solid var(--sep);font-size:14px;font-weight:600}.prg div:first-of-type{border-top:0}
+.prg small{color:var(--tg-theme-hint-color);font-weight:500;font-size:12.5px}
+.cta{display:flex;gap:10px;margin-top:14px}.cta .btn{flex:1;height:50px;font-size:15px}
+.btn.icon{flex:0 0 50px}.cta .ghost{background:var(--card);box-shadow:0 1px 0 var(--sep) inset,0 0 0 1px var(--sep)}.cta .primary{flex:1.3}.cta .btn{min-width:0;white-space:nowrap}.cta{gap:8px}
+.amt{font-size:22px;font-weight:800;letter-spacing:-.5px;background:var(--grad);-webkit-background-clip:text;color:transparent;margin-top:10px;line-height:1.15}
+.amt small{display:block;font-size:12.5px;font-weight:600;-webkit-text-fill-color:var(--tg-theme-hint-color);letter-spacing:0;margin-top:2px}
+.sumb{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.sumb div{background:var(--card);border-radius:16px;padding:11px 12px;box-shadow:0 1px 0 var(--sep) inset}.sumb b{font-size:20px;font-weight:800;display:block}.sumb span{font-size:11.5px;color:var(--tg-theme-hint-color);font-weight:600}
+.mh{display:flex;justify-content:space-between;align-items:center;margin-top:14px}
+.mh b{font-size:20px;font-weight:800;letter-spacing:-.4px}
+.cg7{display:grid;grid-template-columns:repeat(7,1fr);text-align:center}
+.wd{font-size:11.5px;font-weight:700;color:var(--tg-theme-hint-color);padding:10px 0 6px}
+.dc{height:48px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:6px;font-size:14.5px;font-weight:600;border-radius:13px;font-variant-numeric:tabular-nums;position:relative}
+.dc.o{color:var(--tg-theme-hint-color);opacity:.4}.dc.today{box-shadow:inset 0 0 0 1.5px var(--tg-theme-link-color)}
+.dc.sel{background:var(--grad);color:#fff;box-shadow:0 6px 14px rgba(140,40,170,.35)}
+.dts{display:flex;gap:3px;margin-top:5px}.dts i{width:5px;height:5px;border-radius:50%}
+.dc.sel .dts i{box-shadow:0 0 0 1.5px #fff}
+.lg{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--tg-theme-hint-color);font-weight:600;margin-top:10px}.lg span{display:flex;align-items:center;gap:5px}.lg i{width:8px;height:8px;border-radius:50%}
+.dr{display:flex;gap:12px;align-items:center;padding:12px 14px;position:relative}.dr+.dr:before{content:"";position:absolute;top:0;left:62px;right:0;height:1px;background:var(--sep)}
+.dr .tic{width:36px;height:36px;border-radius:11px;display:flex;align-items:center;justify-content:center;flex:none}
+.dr .tx{flex:1;min-width:0}.dr .tx b{display:block;font-size:14.5px;font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.dr .tx small{font-size:12.5px;color:var(--tg-theme-hint-color)}
+.grp{display:flex;align-items:center;gap:8px;margin:20px 4px 8px;font-size:13px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;color:var(--tg-theme-hint-color)}
+.grp em{font-style:normal;height:20px;min-width:20px;padding:0 6px;border-radius:10px;font-size:11.5px;display:inline-flex;align-items:center;justify-content:center;background:var(--card2);color:var(--tg-theme-text-color)}
+.grp.red{color:#E5484D}.grp.red em{background:#E5484D;color:#fff}
+.lst{background:var(--card);border-radius:20px;overflow:hidden;box-shadow:0 1px 0 var(--sep) inset}
+.bell{width:30px;height:30px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:var(--card2);flex:none}
+.gh{display:flex;align-items:center;justify-content:space-between;margin:18px 4px 10px}.gh b{font-size:15px;font-weight:800;display:flex;align-items:center;gap:8px}.gh span{font-size:12.5px;color:var(--tg-theme-hint-color);font-weight:600}
+.gh i{width:6px;height:18px;border-radius:3px;background:var(--grad)}
+.isl{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.isl .tile .ic{background:linear-gradient(145deg,#0F8F6B,#14B88A 55%,#7BD88F)!important;box-shadow:0 6px 14px rgba(20,140,110,.3)!important}
+.jw{border-radius:24px;padding:16px;background:var(--grad);color:#fff;position:relative;overflow:hidden;margin-top:16px;box-shadow:0 14px 30px rgba(110,30,160,.35);display:flex;gap:14px;align-items:center}
+.jw .orn{position:absolute;right:-40px;top:-50px;width:170px;height:170px;opacity:.15}
+
+.ch.unc{background:rgba(255,176,32,.16);color:#B7791F}.dark .ch.unc{color:#FFC861}.uncv{opacity:.8;font-style:italic}
+.vgd h3.vg,.vgd h4.vg,.vgd h5.vg{margin:14px 0 6px;font-size:15.5px}.vgd ul{padding-left:18px}.vgd li{margin:4px 0;font-size:14px;line-height:1.45}.vgd p{font-size:14px;line-height:1.45;margin:6px 0}.vgd a{color:var(--link)}.vt{width:100%;border-collapse:collapse;font-size:12.5px;margin:6px 0}.vt td{border:1px solid var(--sep);padding:5px}
+.fl select{height:44px;border-radius:12px;border:0;background:var(--card);color:var(--tx);padding:0 10px;font:inherit;font-size:13.5px;font-weight:600;box-shadow:0 1px 0 var(--sep) inset}.fl select.on{background:var(--grad);color:#fff}
+.tgrp{margin:18px 4px 8px;font-size:13px;font-weight:800;letter-spacing:.4px;text-transform:uppercase;color:var(--hint);display:flex;justify-content:space-between}
+.light,.dark{--tg-theme-hint-color:var(--hint);--tg-theme-link-color:var(--link);--tg-theme-text-color:var(--tx);--tg-theme-secondary-bg-color:var(--bg)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;margin:0}html,body{background:var(--bg);color:var(--tx);font:15px/1.4 Inter,system-ui,sans-serif}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0;text-align:inherit}a{color:var(--link)}
+
+.dark body,.dark{--card:#171A23;--card2:#1E2230;--tile-ic:linear-gradient(145deg,#5B1BD0,#C2378F 60%,#F2633D)}
+.light{--card:#FFFFFF;--card2:#F6F6FA;--tile-ic:linear-gradient(145deg,#5A22E6,#C1379A 60%,#F2633D)}
+.wrap{padding:calc(var(--tg-safe-area-inset-top,0px) + var(--tg-content-safe-area-inset-top,0px) + 14px) calc(16px + var(--tg-safe-area-inset-right,0px)) calc(40px + var(--tg-safe-area-inset-bottom,0px)) calc(16px + var(--tg-safe-area-inset-left,0px));max-width:640px;margin:0 auto}
+.hdr{display:flex;align-items:center;gap:11px}
+.mono{width:42px;height:42px;border-radius:13px;background:var(--grad);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(140,40,170,.35);position:relative;overflow:hidden}
+.mono:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.28),transparent 55%)}
+.mono span{font-weight:900;color:#fff;font-size:17px;letter-spacing:-.8px;z-index:1}
+.ttl{flex:1}.ttl b{font-size:19px;font-weight:800;letter-spacing:-.4px;display:block}.ttl small{font-size:12.5px;color:var(--tg-theme-hint-color);font-weight:500}
+.ib{width:38px;height:38px;border-radius:12px;background:var(--card);display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 var(--sep) inset,0 2px 8px rgba(0,0,0,.08);color:var(--tg-theme-text-color)}
+.row2{display:flex;align-items:center;justify-content:space-between;margin-top:14px}
+.seg{display:flex;padding:3px;border-radius:12px;background:var(--card);gap:2px}
+.seg span{height:30px;min-width:40px;padding:0 10px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:var(--tg-theme-hint-color);letter-spacing:.3px}
+.seg span.on{background:var(--grad);color:#fff;box-shadow:0 3px 10px rgba(140,40,170,.35)}
+.city{height:36px;padding:0 12px 0 10px;border-radius:12px;background:var(--card);display:flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600}
+.pray{margin-top:16px;border-radius:24px;padding:18px 18px 16px;background:var(--grad);color:#fff;position:relative;overflow:hidden;box-shadow:0 14px 34px rgba(110,30,160,.35)}
+.pray .orn{position:absolute;right:-30px;top:-30px;width:200px;height:200px;opacity:.16}
+.pray .ptop{display:flex;justify-content:space-between;align-items:flex-start;position:relative}
+.pray .lab{font-size:12.5px;font-weight:600;opacity:.85;letter-spacing:.4px;text-transform:uppercase}
+.pray .nx{font-size:22px;font-weight:800;letter-spacing:-.4px;margin-top:3px}
+.pray .cd{font-size:34px;font-weight:800;letter-spacing:-1px;font-variant-numeric:tabular-nums;line-height:1}
+.pray .cd small{display:block;font-size:12px;font-weight:600;opacity:.8;letter-spacing:0;text-align:right;margin-top:4px}
+.bar{height:6px;border-radius:3px;background:rgba(255,255,255,.25);margin:16px 0 14px;position:relative}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:62%;border-radius:3px;background:#fff;box-shadow:0 0 10px rgba(255,255,255,.6)}
+.bar i:after{content:"";position:absolute;right:-5px;top:-3px;width:12px;height:12px;border-radius:50%;background:#fff}
+.times{display:grid;grid-template-columns:repeat(6,1fr);position:relative}
+.times div{text-align:center;padding:7px 0;border-radius:11px}.times div.on{background:rgba(255,255,255,.2)}
+.times span{display:block;font-size:11px;font-weight:600;opacity:.8}.times b{font-size:14px;font-weight:700;font-variant-numeric:tabular-nums}
+.times div.past{opacity:.55}
+.ex2{position:absolute;top:14px;right:16px;display:none;font-size:10px;font-weight:800;letter-spacing:.5px;background:rgba(255,210,63,.95);color:#1a1400;padding:3px 7px;border-radius:6px}
+.sect{display:flex;justify-content:space-between;align-items:baseline;margin:22px 4px 12px}.sect b{font-size:18px;font-weight:800;letter-spacing:-.3px}.sect span{font-size:13px;color:var(--tg-theme-hint-color);font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tile{background:var(--card);border-radius:20px;padding:14px 8px 13px;display:flex;flex-direction:column;align-items:center;gap:10px;position:relative;box-shadow:0 1px 0 var(--sep) inset,0 4px 14px rgba(20,10,60,.06)}
+.tile .ic{width:52px;height:52px;border-radius:16px;background:var(--tile-ic);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;box-shadow:0 6px 14px rgba(150,40,150,.28)}
+.tile .ic:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.3),rgba(255,255,255,0) 50%)}
+.tile .ic svg{position:relative}
+.tile b{font-size:13.5px;font-weight:650;letter-spacing:-.1px;text-align:center}
+.tile .new{position:absolute;top:7px;right:7px;font-size:9px;font-weight:800;letter-spacing:.5px;color:#fff;background:#16A34A;padding:3px 6px;border-radius:6px}
+.tile.wide{grid-column:span 3;flex-direction:row;padding:12px 16px;gap:14px;align-items:center}.tile.wide b{text-align:left;display:block;font-size:15px}.tile.wide small{font-size:12.5px;color:var(--tg-theme-hint-color)}.tile.wide .ic{width:46px;height:46px;border-radius:14px}
+.foot{text-align:center;color:var(--tg-theme-hint-color);font-size:12px;margin-top:18px}
+
+.heroes{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.ht{border-radius:24px;padding:14px;position:relative;overflow:hidden;min-height:214px;display:flex;flex-direction:column}
+.ht.jobs{background:var(--grad);color:#fff;box-shadow:0 14px 30px rgba(110,30,160,.35)}
+.ht.stu{background:var(--card);box-shadow:0 1px 0 var(--sep) inset,0 6px 18px rgba(20,10,60,.08)}
+.ht .hic{width:42px;height:42px;border-radius:13px;display:flex;align-items:center;justify-content:center}
+.ht.jobs .hic{background:rgba(255,255,255,.2)}.ht.stu .hic{background:var(--tile-ic);box-shadow:0 6px 14px rgba(150,40,150,.28)}
+.ht h4{font-size:20px;font-weight:800;letter-spacing:-.4px;margin-top:10px}
+.ht .cnt{font-size:12.5px;font-weight:600;opacity:.9;margin-top:2px;display:flex;align-items:center;gap:5px}
+.ht .cnt i{width:7px;height:7px;border-radius:50%;background:#7CFFB2;box-shadow:0 0 8px #7CFFB2}
+.ht .js{margin-top:auto;height:40px;border-radius:12px;background:rgba(255,255,255,.95);color:#6B7186;font-size:13px;display:flex;align-items:center;gap:7px;padding:0 10px}
+.ht .orn{position:absolute;right:-40px;top:-40px;width:150px;height:150px;opacity:.15}
+.sl{margin-top:8px;display:flex;flex-direction:column}
+.sl div{display:flex;align-items:center;justify-content:space-between;padding:6.5px 0;font-size:13.5px;font-weight:600;border-top:1px solid var(--sep)}
+.sl div:first-child{border-top:0}.sl em{font-style:normal;font-size:10.5px;font-weight:800;color:#E5484D;background:rgba(229,72,77,.12);padding:2px 5px;border-radius:5px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.grid4 .tile{padding:12px 4px 11px;gap:8px;border-radius:18px}.grid4 .tile .ic{width:44px;height:44px;border-radius:14px}.grid4 .tile b{font-size:12px}
+.grid4 .tile .new{top:5px;right:5px}
+.sbar{display:flex;align-items:center;gap:10px;height:46px;border-radius:15px;background:var(--card);padding:0 6px 0 14px;margin-top:14px;box-shadow:0 1px 0 var(--sep) inset}
+.sbar span{flex:1;font-size:15px;color:var(--tg-theme-hint-color)}
+.fl{display:flex;gap:8px;margin-top:12px;overflow:hidden}
+.fl span{flex:none;height:34px;padding:0 12px;border-radius:17px;background:var(--card);display:flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;box-shadow:0 1px 0 var(--sep) inset}
+.fl span.on{background:var(--grad);color:#fff}
+.jc{background:var(--card);border-radius:20px;padding:14px 14px 12px;margin-top:10px;box-shadow:0 1px 0 var(--sep) inset,0 4px 14px rgba(20,10,60,.05)}
+.jc .r1{display:flex;gap:12px;align-items:flex-start}
+.logo{width:44px;height:44px;border-radius:13px;flex:none;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px;color:#fff}
+.jc h5{font-size:16px;font-weight:700;letter-spacing:-.2px;line-height:1.25}.jc .co{font-size:13px;color:var(--tg-theme-hint-color);margin-top:2px}
+.bm{margin-left:auto;width:34px;height:34px;border-radius:11px;background:var(--card2);display:flex;align-items:center;justify-content:center;flex:none}
+.bm.on{background:rgba(122,60,245,.14)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px}
+.tg{height:26px;padding:0 9px;border-radius:8px;background:var(--card2);font-size:12.5px;font-weight:600;display:inline-flex;align-items:center;gap:5px}
+.tg.pay{color:#16A34A;background:rgba(22,163,74,.12)}.dark .tg.pay{color:#3DDC84}
+.tg.visa{color:var(--tg-theme-link-color);background:rgba(122,60,245,.12)}
+.fr{margin-left:auto;font-size:12px;font-weight:700;display:flex;align-items:center;gap:5px}.fr.new{color:#F2533D}.fr.upd{color:var(--tg-theme-hint-color)}
+.fr.new i{width:6px;height:6px;border-radius:50%;background:#F2533D}
+.ss{margin-top:20px}.ss .sect{margin:0 4px 10px}.ss .sect a{font-size:13.5px;font-weight:700;color:var(--tg-theme-link-color)}
+.hs{display:flex;gap:10px;overflow:hidden}
+.ic2{flex:none;width:226px;background:var(--card);border-radius:20px;padding:13px;box-shadow:0 1px 0 var(--sep) inset}
+.ic2 .t{display:flex;justify-content:space-between;align-items:center}
+.dd{height:24px;padding:0 8px;border-radius:8px;font-size:12px;font-weight:800;display:inline-flex;align-items:center;background:rgba(122,60,245,.12);color:var(--tg-theme-link-color);font-variant-numeric:tabular-nums}
+.dd.hot{background:#E5484D;color:#fff;box-shadow:0 4px 10px rgba(229,72,77,.35)}
+.ic2 h6{font-size:15px;font-weight:700;margin-top:10px;line-height:1.3;letter-spacing:-.15px}
+.ic2 p{font-size:12.5px;color:var(--tg-theme-hint-color);margin-top:4px}
+.stabs{display:flex;gap:6px;margin-top:14px}
+.pray.soft{background:var(--card);color:var(--tg-theme-text-color);box-shadow:0 1px 0 var(--sep) inset,0 6px 18px rgba(20,10,60,.08)}
+.pray.soft .orn{opacity:.06}.pray.soft .orn path,.pray.soft .orn circle{stroke:var(--tg-theme-link-color)}
+.pray.soft .lab{color:var(--tg-theme-hint-color);opacity:1}.pray.soft .cd{background:var(--grad);-webkit-background-clip:text;color:transparent}
+.pray.soft .cd small{color:var(--tg-theme-hint-color);-webkit-text-fill-color:var(--tg-theme-hint-color)}
+.pray.soft .bar{background:var(--card2)}.pray.soft .bar i{background:var(--grad);box-shadow:none}.pray.soft .bar i:after{background:#fff;border:3px solid #C2378F;width:10px;height:10px;top:-5px}
+.pray.soft .times div.on{background:rgba(122,60,245,.12);color:var(--tg-theme-link-color)}
+/* admin */
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.st{background:var(--card);border-radius:20px;padding:14px 14px 10px;box-shadow:0 1px 0 var(--sep) inset}
+.st span{font-size:12.5px;color:var(--tg-theme-hint-color);font-weight:600}.st b{display:block;font-size:24px;font-weight:800;letter-spacing:-.6px;margin-top:4px;font-variant-numeric:tabular-nums}
+.dl{font-size:12px;font-weight:700;margin-left:6px}.up{color:#16A34A}.dn{color:#E5484D}.dark .up{color:#3DDC84}.dark .dn{color:#FF6B6F}
+.list{background:var(--card);border-radius:20px;overflow:hidden;box-shadow:0 1px 0 var(--sep) inset}
+.li{display:flex;align-items:center;gap:12px;padding:13px 14px;position:relative}.li+.li:before{content:"";position:absolute;top:0;left:62px;right:0;height:1px;background:var(--sep)}
+.li .lic{width:36px;height:36px;border-radius:11px;background:var(--card2);display:flex;align-items:center;justify-content:center;color:var(--tg-theme-link-color)}
+.li .lt{flex:1}.li .lt b{font-size:15px;font-weight:600;display:block}.li .lt small{font-size:12.5px;color:var(--tg-theme-hint-color)}
+.pill{height:24px;padding:0 9px;border-radius:12px;display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700}
+.pill i{width:7px;height:7px;border-radius:50%;background:currentColor}
+.ok{background:rgba(22,163,74,.13);color:#16A34A}.stale{background:rgba(245,158,11,.15);color:#C77700}.err{background:rgba(229,72,77,.13);color:#E5484D}
+.dark .ok{color:#3DDC84}.dark .stale{color:#FFC14D}.dark .err{color:#FF6B6F}
+.abtn{display:flex;gap:10px;margin-top:12px}.abtn div{flex:1;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14.5px;gap:7px}
+
+:root{--grad:linear-gradient(135deg,#4F12B8 0%,#7B2FF7 45%,#FF5E3A 100%);--r:18px}
+.light{--bg:#F3F4F8;--card:#FFFFFF;--tx:#11131A;--hint:#6B7186;--link:#6A2CF5;--sep:rgba(17,19,26,.08);--chip:#ECEEF3;--sh:0 4px 16px rgba(30,20,70,.08);--ok:#16A34A;--warn:#D98A00;--hdr:rgba(255,255,255,.9)}
+.dark{--bg:#0F1117;--card:#171A23;--tx:#F4F5F8;--hint:#8A90A3;--link:#8B6CFF;--sep:rgba(255,255,255,.07);--chip:#232838;--sh:0 4px 16px rgba(0,0,0,.35);--ok:#3DDC84;--warn:#FFC14D;--hdr:rgba(15,17,23,.9)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.4 Inter,system-ui,sans-serif}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--link)}
+.search{display:flex;align-items:center;gap:8px;height:44px;padding:0 13px;border-radius:14px;background:var(--card);border:1px solid var(--sep)}
+.search input{flex:1;border:0;background:none;outline:0;color:var(--tx);font:inherit;font-size:15px}
+.chips{display:flex;gap:7px;overflow-x:auto;margin:10px -14px 4px;padding:0 14px 4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;height:32px;padding:0 12px;border-radius:16px;border:1px solid var(--sep);background:var(--card);font-weight:600;font-size:13px}
+.chip.on{background:var(--grad);color:#fff;border-color:transparent}
+.item{display:block;text-decoration:none;color:inherit;background:var(--card);box-shadow:0 1px 0 var(--sep) inset;border-radius:16px;padding:13px 14px;margin-top:9px}
+.item b{display:block;font-size:15px;line-height:1.3}
+.item .m{color:var(--hint);font-size:13px;margin-top:3px}
+.item .pay{color:var(--ok);font-weight:600;font-size:13px;margin-top:4px}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 7px;border-radius:7px;background:var(--chip);color:var(--hint);margin:5px 4px 0 0}
+.empty{text-align:center;color:var(--hint);padding:40px 16px}
+.empty .em{font-size:42px;display:block;margin-bottom:8px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;height:50px;border-radius:15px;border:0;background:var(--grad);color:#fff;font-weight:700;font-size:15.5px;text-decoration:none;width:100%;margin-top:12px}
+.btn.sec{background:var(--chip);color:var(--tx)}
+.note{font-size:12.5px;color:var(--hint);margin-top:12px;line-height:1.45}
+.warnbox{background:rgba(255,176,32,.12);border:1px solid rgba(255,176,32,.35);color:var(--tx);border-radius:14px;padding:11px 13px;font-size:13px;margin-bottom:10px}
+.kv{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--sep)}
+.kv:last-child{border:0}
+.kv span{color:var(--hint)}
+.kv b{text-align:right}
+.ok{color:var(--ok)}
+.bad{color:#EF4444}
+.old{color:var(--warn)}
+.compass{position:relative;width:260px;height:260px;margin:20px auto 10px;border-radius:50%;background:var(--card);border:1px solid var(--sep);box-shadow:var(--sh)}
+.dial{position:absolute;inset:0;transition:transform .15s linear}
+.dial span{position:absolute;left:50%;transform:translateX(-50%);font-weight:800;color:var(--hint)}
+.needle{position:absolute;left:50%;top:50%;width:6px;height:112px;margin-left:-3px;margin-top:-112px;transform-origin:50% 100%;background:var(--grad);border-radius:3px}
+.needle:after{content:"🕋";position:absolute;top:-30px;left:50%;transform:translateX(-50%);font-size:26px}
+.sel{width:100%;height:44px;border-radius:13px;border:1px solid var(--sep);background:var(--card);color:var(--tx);font:inherit;padding:0 10px}
+.sheet{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.45);display:none;align-items:flex-end}
+.sheet.on{display:flex}
+.sheet>div{background:var(--bg);width:100%;max-height:75vh;overflow:auto;border-radius:22px 22px 0 0;padding:16px 16px 28px}
+.more{display:block;margin:14px auto 0}
+.ttl{min-width:0}.ttl b,.ttl small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.ib{min-width:40px;height:40px;flex:none}
+.grid4{grid-template-columns:repeat(4,minmax(0,1fr))}.ru .grid4,.big .grid4{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid4 .tile b{line-height:1.2;min-height:2.4em;display:flex;align-items:center;justify-content:center;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:anywhere}
+.tile{cursor:pointer}.tile .new{z-index:2}.tile.adm{box-shadow:0 0 0 1.5px rgba(242,99,61,.5) inset}
+.ht{cursor:pointer;text-align:left}.ht .js{cursor:text}.sl div{cursor:pointer}
+.pray .meth{position:relative;display:flex;justify-content:space-between;gap:8px;margin-top:10px;font-size:12px;color:var(--hint)}
+.city{cursor:pointer}.seg span{cursor:pointer}
+.sbar input{flex:1;border:0;background:none;outline:0;color:var(--tx);font:inherit;font-size:15px;min-width:0}
+.fl{overflow-x:auto;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding:0 16px 2px}.fl::-webkit-scrollbar{display:none}.fl span{cursor:pointer;white-space:nowrap}
+.hs{overflow-x:auto;scrollbar-width:none;margin-right:-16px;padding-right:16px}.hs::-webkit-scrollbar{display:none}.ic2{cursor:pointer}
+.jc{display:block;color:inherit;text-decoration:none}
+.st b .u{font-size:12px}
+h2{font-size:20px;margin:4px 0 10px}h3{font-size:13px;margin:20px 4px 8px;color:var(--hint);text-transform:uppercase;letter-spacing:.06em}
+.card{background:var(--card);border-radius:20px;box-shadow:0 1px 0 var(--sep) inset;padding:16px;margin-top:12px}
+.seg2{display:flex;gap:6px;flex-wrap:wrap}
+</style></head><body>
+<div id="main"></div><div class="sheet" id="sheet"><div id="sheetb"></div></div>
+<script>
+const STATIC=__STATIC__;
+const I={
+jobs:'<rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7"/><path d="M3 12.5h18"/><path d="M11 12.5v1.5h2v-1.5"/>',
+intern:'<path d="M2.5 9L12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c0 1.4 2.5 2.8 5.5 2.8s5.5-1.4 5.5-2.8V11"/><path d="M21.5 9v5"/>',
+grants:'<circle cx="12" cy="12" r="8.5"/><path d="M14.8 8.8c-.5-.8-1.5-1.3-2.8-1.3-1.7 0-2.8.9-2.8 2.1 0 2.9 5.8 1.6 5.8 4.6 0 1.2-1.2 2.2-3 2.2-1.4 0-2.5-.6-3-1.5"/><path d="M12 6v1.5M12 16.5V18"/>',
+vol:'<path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/><path d="M8.5 12h2l1-2 1.5 4 1-2h1.5"/>',
+exams:'<rect x="5" y="3.5" width="14" height="17" rx="2.5"/><path d="M9 3.5V5h6V3.5"/><path d="M8.5 11l1.5 1.5 3-3"/><path d="M8.5 16.5h7"/>',
+ai:'<path d="M12 3.5l1.7 4.3 4.3 1.7-4.3 1.7L12 15.5l-1.7-4.3L6 9.5l4.3-1.7z"/><path d="M18.5 14.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/><path d="M5.5 15.5l.6 1.4 1.4.6-1.4.6-.6 1.4-.6-1.4-1.4-.6 1.4-.6z"/>',
+halal:'<path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><path d="M9.5 6.8v3.4a1.4 1.4 0 0 0 2.8 0V6.8M10.9 6.8v7.4M14.6 14.2V6.8c-1.2.5-1.7 1.8-1.7 3.6h1.7"/>',
+mosque:'<path d="M7 11a5 5 0 0 1 10 0"/><path d="M12 3.5V6"/><path d="M5.5 11h13v9h-13z"/><path d="M10.2 20v-3a1.8 1.8 0 0 1 3.6 0v3"/><path d="M3 20V12.5M21 20V12.5M2.5 20h19"/>',
+qibla:'<circle cx="12" cy="12" r="8.5"/><path d="M14.8 9.2l-1.6 4-4 1.6 1.6-4z"/><path d="M12 3.5v1.5M12 19v1.5M3.5 12H5M19 12h1.5"/>',
+links:'<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
+saved:'<path d="M6.5 4h11a1 1 0 0 1 1 1v15.5L12 16.5l-6.5 4V5a1 1 0 0 1 1-1z"/>',
+profile:'<circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c.8-3.6 3.8-5.6 7.5-5.6s6.7 2 7.5 5.6"/>',
+about:'<circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5"/><circle cx="12" cy="7.8" r=".6" fill="#fff"/>'};
+I.news='<rect x="4" y="4.5" width="16" height="15" rx="2.5"/><path d="M8 9h8M8 12.5h8M8 16h5"/>';I.groups='<circle cx="9" cy="9" r="3.2"/><circle cx="16.5" cy="10" r="2.6"/><path d="M3.5 19c.6-3 2.8-4.6 5.5-4.6s4.9 1.6 5.5 4.6M14.5 14.6c2.6-.3 5 1 5.8 4.4"/>';
+const ic=(p,w,c="currentColor")=>`<svg width=${w} height=${w} viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+const sv=(p,w=26)=>`<svg width=${w} height=${w} viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+const SUN='<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>',MOON='<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>',CHEV='<path d="M9 6l6 6-6 6"/>',BACK='<path d="M15 6l-6 6 6 6"/>',SRCH='<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>',PIN='<path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/>',DOWN='<path d="M7 10l5 5 5-5"/>';
+const ORN=`<svg class=orn viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="1.2" aria-hidden="true"><path d="M50 5l12 26 26 12-26 12-12 26-12-26-26-12 26-12z"/><path d="M50 20l7 16 16 7-16 7-7 16-7-16-16-7 16-7z"/><circle cx="50" cy="43" r="6"/><circle cx="50" cy="43" r="40"/></svg>`;
+const BOT="mehnatkash_korea_bot",OWNER="mehnatkash_korea_bot",OWNER_TEL="+821000000000";
+const tg=window.Telegram?.WebApp;tg?.ready();tg?.expand();try{if(tg?.isVersionAtLeast?.("8.0")&&["ios","android"].includes(tg.platform)&&!tg.isFullscreen)tg.requestFullscreen()}catch{}
+const LS={g:k=>{try{return localStorage.getItem("mk_"+k)}catch{return null}},s:(k,v)=>{try{localStorage.setItem("mk_"+k,v)}catch{}}};
+const qs=new URLSearchParams(location.search);
+const LANGS=["uz","ru","en","ko"];
+let lang=qs.get("lang")||LS.g("lang")||(tg?.initDataUnsafe?.user?.language_code||"uz").slice(0,2);if(!LANGS.includes(lang))lang=["kk","ky","tg","be","uk"].includes(lang)?"ru":"uz";
+let theme=qs.get("theme")||LS.g("theme")||tg?.colorScheme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+let TS=LS.g("ts")||"M",HC=LS.g("hc")==="1";
+const applyTheme=()=>{document.documentElement.className=theme+(HC?" hc":"")+(lang==="ru"?" ru":"")+(TS==="L"||TS==="XL"?" big":"");document.documentElement.style.setProperty("--zoom",{S:.9,M:1,L:1.15,XL:1.3}[TS]||1);try{tg?.setHeaderColor?.(theme==="dark"?"#0F1117":"#FFFFFF");tg?.setBackgroundColor?.(theme==="dark"?"#0F1117":"#F3F4F8")}catch{}};applyTheme();
+const L10N={
+en:{app:"Mehnatkash Korea",sub:"Help for foreigners in Korea",jobs:"Jobs",intern:"Internships",grants:"Grants",volunteer:"Volunteering",exams:"Exams",ai:"AI help",halal:"Halal map",mosques:"Mosques & prayer rooms",qibla:"Qibla",links:"Useful links",saved:"Saved",profile:"Profile & settings",about:"About / contact",admin:"Admin panel",new:"NEW",
+ fajr:"Fajr",sunrise:"Sunrise",dhuhr:"Dhuhr",asr:"Asr",maghrib:"Maghrib",isha:"Isha",until:"until {p}",method:"Method",asrm:"Asr",hanafi:"Hanafi",shafi:"Shafi'i",pick_city:"Choose city",my_loc:"📍 Use my location",calc_note:"Times are calculated on your phone ({m}). Your local mosque may differ by a few minutes.",
+ search:"Search…",all:"All",full:"Full-time",part:"Part-time",daily:"Daily",empty:"Nothing found",empty_h:"Try another word or region.",more:"Show more",loading:"Loading…",offline:"Open this app from the bot in Telegram to see live data.",forbidden:"This app is in testing. It will open for everyone soon.",err:"Could not load. Pull to retry.",
+ deadline:"until {d}",open_src:"Open the original post",grants_h:"Scholarships & grants",uni_g:"University scholarships",exams_h:"Exams",topik_next:"Next TOPIK sessions",reg:"Registration",test:"Test",result:"Results",fee:"Fee",kiip:"KIIP (social integration)",kiip_t:"Classes and the test are booked on Socinet.",eps:"EPS-TOPIK (E-9 workers)",
+ ai_h:"Ask the AI assistant",ai_t:"Write any question in the chat with the bot — visas, part-time permits, TOPIK, wages, documents. It answers in your language.",ai_b:"Open chat with the bot",ai_n:"AI answers can be wrong. For legal questions call 1345.",
+ qibla_h:"Qibla direction",qibla_t:"Hold the phone flat. The 🕋 arrow points to the Kaaba.",qibla_bearing:"Qibla bearing: {b}° from north",qibla_start:"Start compass",qibla_nocomp:"No compass on this device — use the bearing: turn {b}° clockwise from north.",dist_mecca:"{km} km to Makkah",
+ links_h:"Useful links",legal:"This is not legal advice. Rules change — always check the official site or call 1345.",
+ saved_h:"Saved searches",saved_e:"No saved searches yet",saved_et:"In the bot, open a job search and tap “Save” to get alerts.",open_bot:"Open the bot",alerts_on:"alerts on",alerts_off:"alerts off",
+ prof_h:"Profile",edit_bot:"Edit profile in the bot",visa:"Visa",region:"Region",lng:"Language",korean:"Korean level",settings:"App settings",theme:"Theme",light:"Light",dark:"Dark",noprof:"Profile not set up yet",
+ about_h:"About Mehnatkash Korea",about_t:"Free helper for foreigners in Korea: jobs, internships, grants, exams, halal food.",owner:"Owner",call:"Call",write:"Write on Telegram",never:"We never take money from job seekers and never apply on your behalf.",
+ adm_users:"Users",adm_dau:"Active today",adm_wau:"Active 7 days",adm_saved:"Saved searches",adm_halal:"Halal views",adm_fresh:"Data freshness",adm_runs:"Collector runs",adm_flags:"Feature flags (read-only)",adm_bc:"Broadcast / channel",nt:"not tracked",ago:"{h} h ago",agod:"{d} d ago",listings:"{n} active",students:"Students",students_s:"Internships · grants · TOPIK · volunteering",jobs_s:"{n} fresh jobs · search",jobs_s0:"Search jobs across Korea",visa_all:"Any visa",stud_note:"D-2/D-4: jobs in restricted sectors (factory, construction…) are hidden. Check your part-time permit.",fresh_new:"new",fresh_d:"{d} d ago",deadlines:"Upcoming deadlines",dn:"D-{n}",dday:"D-day",topik_reg:"TOPIK #{n} registration closes",topik_test:"TOPIK #{n} test",intern_dl:"Internships closing soon",more_tools:"More",next_p:"Next prayer",remaining:"remaining",fresh_cnt:"{n} fresh posts",jobs_desc:"Factory, café, delivery, office — official sources, with visa checks",search_jobs:"Search jobs…",exams_t:"Exams · TOPIK",n_services:"{n} services",mosques_s:"Mosques",profile_s:"Profile",about_s:"About",back:"Back",posts:"{n} posts",search_ph:"Search title, company, city",visa_w:"visa",type_all:"Job type",results:"Results",newest:"Newest first",fresh_h:"New · {h}h",upd_d:"Updated {d}d",topik:"TOPIK",see_all:"See all",dn_note:"D-3 or less shown in red · dates from official sources",social:"Events",static_d:"bundled",adm_ro:"Read-only. Changes are made by the operator.",news:"News",groups:"Groups by city",n_visa:"Visa & immigration",n_labor:"Jobs & labor",n_students:"Students",visa_note:"Not legal advice — confirm with 1345 or HiKorea.",read_src:"Source",news_note:"Headlines from Yonhap News Agency (RSS). Summaries are automatic — read the original.",checked_at:"updated {d}",news_empty:"No news yet",news_empty_h:"The board refreshes every 3 hours.",grp_note:"Only public, open-join, community-run Telegram groups. We are not responsible for their content.",members:"{n} members",checked_d:"checked {d}",grp_empty:"No group for this city yet.",grp_foot:"Know a good open community group? Tell us via About → Write on Telegram.",nationwide:"All Korea",a11y:"Accessibility",tsize:"Text size",hc:"High contrast",on:"On",off:"Off",listen:"Read aloud"},
+uz:{app:"Mehnatkash Korea",sub:"Koreyadagi chet elliklar uchun yordam",jobs:"Ish",intern:"Amaliyot",grants:"Grantlar",volunteer:"Koʻngillilik",exams:"Imtihonlar",ai:"AI yordam",halal:"Halol xarita",mosques:"Masjid va namozxonalar",qibla:"Qibla",links:"Foydali havolalar",saved:"Saqlangan",profile:"Profil va sozlamalar",about:"Biz haqimizda",admin:"Admin panel",new:"YANGI",
+ fajr:"Bomdod",sunrise:"Quyosh",dhuhr:"Peshin",asr:"Asr",maghrib:"Shom",isha:"Xufton",until:"{p}gacha",method:"Usul",asrm:"Asr",hanafi:"Hanafiy",shafi:"Shofiʼiy",pick_city:"Shaharni tanlang",my_loc:"📍 Joylashuvim",calc_note:"Vaqtlar telefoningizda hisoblanadi ({m}). Mahalliy masjid bir necha daqiqa farq qilishi mumkin.",
+ search:"Qidirish…",all:"Hammasi",full:"Toʻliq stavka",part:"Yarim stavka",daily:"Kunlik",empty:"Hech narsa topilmadi",empty_h:"Boshqa soʻz yoki hududni sinab koʻring.",more:"Yana koʻrsatish",loading:"Yuklanmoqda…",offline:"Jonli maʼlumot uchun ilovani Telegramdagi botdan oching.",forbidden:"Ilova sinovda. Tez orada hamma uchun ochiladi.",err:"Yuklab boʻlmadi. Qayta urinib koʻring.",
+ deadline:"{d} gacha",open_src:"Asl eʼlonni ochish",grants_h:"Grantlar va stipendiyalar",uni_g:"Universitet stipendiyalari",exams_h:"Imtihonlar",topik_next:"Keyingi TOPIK sessiyalari",reg:"Roʻyxat",test:"Imtihon",result:"Natija",fee:"Toʻlov",kiip:"KIIP (ijtimoiy integratsiya)",kiip_t:"Darslar va test Socinet orqali band qilinadi.",eps:"EPS-TOPIK (E-9 ishchilar)",
+ ai_h:"AI yordamchidan soʻrang",ai_t:"Bot bilan chatda istalgan savolni yozing — viza, yarim stavka ruxsati, TOPIK, maosh, hujjatlar. U sizning tilingizda javob beradi.",ai_b:"Bot bilan chatni ochish",ai_n:"AI javoblari xato boʻlishi mumkin. Huquqiy savollar uchun 1345 ga qoʻngʻiroq qiling.",
+ qibla_h:"Qibla yoʻnalishi",qibla_t:"Telefonni tekis ushlang. 🕋 strelka Kaʼbaga qaraydi.",qibla_bearing:"Qibla: shimoldan {b}°",qibla_start:"Kompasni yoqish",qibla_nocomp:"Bu qurilmada kompas yoʻq — shimoldan soat yoʻnalishida {b}° buriling.",dist_mecca:"Makkagacha {km} km",
+ links_h:"Foydali havolalar",legal:"Bu huquqiy maslahat emas. Qoidalar oʻzgaradi — doim rasmiy saytni tekshiring yoki 1345 ga qoʻngʻiroq qiling.",
+ saved_h:"Saqlangan qidiruvlar",saved_e:"Hali saqlangan qidiruv yoʻq",saved_et:"Botda ish qidiruvini oching va xabarnoma uchun “Saqlash”ni bosing.",open_bot:"Botni ochish",alerts_on:"xabarnoma yoqilgan",alerts_off:"xabarnoma oʻchiq",
+ prof_h:"Profil",edit_bot:"Profilni botda tahrirlash",visa:"Viza",region:"Hudud",lng:"Til",korean:"Koreys tili",settings:"Ilova sozlamalari",theme:"Mavzu",light:"Yorugʻ",dark:"Qorongʻi",noprof:"Profil hali toʻldirilmagan",
+ about_h:"Mehnatkash Korea haqida",about_t:"Koreyadagi chet elliklar uchun bepul yordamchi: ish, amaliyot, grantlar, imtihonlar, halol taomlar.",owner:"Egasi",call:"Qoʻngʻiroq",write:"Telegramda yozish",never:"Ish izlovchilardan hech qachon pul olmaymiz va siz uchun ariza topshirmaymiz.",
+ adm_users:"Foydalanuvchilar",adm_dau:"Bugun faol",adm_wau:"7 kunda faol",adm_saved:"Saqlangan qidiruvlar",adm_halal:"Halol koʻrishlar",adm_fresh:"Maʼlumot yangiligi",adm_runs:"Yigʻuvchi ishga tushishlari",adm_flags:"Funksiya bayroqlari (faqat oʻqish)",adm_bc:"Tarqatma / kanal",nt:"kuzatilmaydi",ago:"{h} soat oldin",agod:"{d} kun oldin",listings:"{n} ta faol",students:"Talabalar",students_s:"Amaliyot · grantlar · TOPIK · koʻngillilik",jobs_s:"{n} ta yangi ish · qidirish",jobs_s0:"Koreya boʻylab ish qidirish",visa_all:"Istalgan viza",stud_note:"D-2/D-4: taqiqlangan sohalardagi ishlar (zavod, qurilish…) yashirildi. Yarim stavka ruxsatingizni tekshiring.",fresh_new:"yangi",fresh_d:"{d} kun oldin",deadlines:"Yaqin muddatlar",dn:"D-{n}",dday:"Bugun",topik_reg:"TOPIK #{n} roʻyxati tugaydi",topik_test:"TOPIK #{n} imtihoni",intern_dl:"Tez yopiladigan amaliyotlar",more_tools:"Boshqalar",next_p:"Keyingi namoz",remaining:"qoldi",fresh_cnt:"{n} ta yangi eʼlon",jobs_desc:"Zavod, kafe, yetkazish, ofis — rasmiy manbalar, viza tekshiruvi bilan",search_jobs:"Ish qidirish…",exams_t:"Imtihonlar · TOPIK",n_services:"{n} ta xizmat",mosques_s:"Masjidlar",profile_s:"Profil",about_s:"Biz haqimizda",back:"Orqaga",posts:"{n} ta eʼlon",search_ph:"Lavozim, kompaniya, shahar",visa_w:"viza",type_all:"Ish turi",results:"Natijalar",newest:"Avval yangilari",fresh_h:"Yangi · {h} soat",upd_d:"{d} kun oldin",topik:"TOPIK",see_all:"Hammasi",dn_note:"D-3 va kamroq qizil · sanalar rasmiy manbalardan",social:"Tadbirlar",static_d:"ilovada",adm_ro:"Faqat oʻqish. Oʻzgarishlarni operator kiritadi.",news:"Yangiliklar",groups:"Shahar guruhlari",n_visa:"Viza va migratsiya",n_labor:"Ish va mehnat",n_students:"Talabalar",visa_note:"Bu huquqiy maslahat emas — 1345 yoki HiKorea orqali tasdiqlang.",read_src:"Manba",news_note:"Sarlavhalar Yonhap News Agency (RSS) dan. Qisqacha mazmun avtomatik — asl matnni oʻqing.",checked_at:"yangilangan {d}",news_empty:"Hozircha yangilik yoʻq",news_empty_h:"Taxta har 3 soatda yangilanadi.",grp_note:"Faqat ochiq, hamjamiyat yuritadigan Telegram guruhlari. Ularning mazmuni uchun javobgar emasmiz.",members:"{n} aʼzo",checked_d:"tekshirilgan {d}",grp_empty:"Bu shahar uchun hali guruh yoʻq.",grp_foot:"Yaxshi ochiq guruhni bilasizmi? Biz haqimizda → Telegramda yozish orqali xabar bering.",nationwide:"Butun Koreya",a11y:"Qulaylik",tsize:"Matn oʻlchami",hc:"Yuqori kontrast",on:"Yoqilgan",off:"Oʻchiq",listen:"Ovoz bilan oʻqish"},
+ru:{app:"Mehnatkash Korea",sub:"Помощь иностранцам в Корее",jobs:"Работа",intern:"Стажировки",grants:"Гранты",volunteer:"Волонтёрство",exams:"Экзамены",ai:"AI-помощь",halal:"Халяль-карта",mosques:"Мечети и молельные",qibla:"Кибла",links:"Полезные ссылки",saved:"Сохранённое",profile:"Профиль и настройки",about:"О нас / контакты",admin:"Админ-панель",new:"NEW",
+ fajr:"Фаджр",sunrise:"Восход",dhuhr:"Зухр",asr:"Аср",maghrib:"Магриб",isha:"Иша",until:"до: {p}",method:"Метод",asrm:"Аср",hanafi:"Ханафи",shafi:"Шафии",pick_city:"Выберите город",my_loc:"📍 Моё местоположение",calc_note:"Время рассчитывается на вашем телефоне ({m}). В местной мечети может отличаться на несколько минут.",
+ search:"Поиск…",all:"Все",full:"Полный день",part:"Подработка",daily:"Подённо",empty:"Ничего не найдено",empty_h:"Попробуйте другое слово или регион.",more:"Показать ещё",loading:"Загрузка…",offline:"Откройте приложение из бота в Telegram, чтобы увидеть данные.",forbidden:"Приложение на тестировании. Скоро откроется для всех.",err:"Не удалось загрузить. Попробуйте ещё раз.",
+ deadline:"до {d}",open_src:"Открыть объявление",grants_h:"Стипендии и гранты",uni_g:"Стипендии университетов",exams_h:"Экзамены",topik_next:"Ближайшие сессии TOPIK",reg:"Регистрация",test:"Экзамен",result:"Результаты",fee:"Взнос",kiip:"KIIP (социальная интеграция)",kiip_t:"Занятия и тест бронируются на Socinet.",eps:"EPS-TOPIK (рабочие E-9)",
+ ai_h:"Спросите AI-помощника",ai_t:"Напишите любой вопрос в чате с ботом — визы, разрешение на подработку, TOPIK, зарплата, документы. Ответ на вашем языке.",ai_b:"Открыть чат с ботом",ai_n:"AI может ошибаться. По юридическим вопросам звоните 1345.",
+ qibla_h:"Направление киблы",qibla_t:"Держите телефон горизонтально. Стрелка 🕋 указывает на Каабу.",qibla_bearing:"Кибла: {b}° от севера",qibla_start:"Включить компас",qibla_nocomp:"На устройстве нет компаса — повернитесь на {b}° по часовой от севера.",dist_mecca:"{km} км до Мекки",
+ links_h:"Полезные ссылки",legal:"Это не юридическая консультация. Правила меняются — проверяйте официальный сайт или звоните 1345.",
+ saved_h:"Сохранённые поиски",saved_e:"Пока нет сохранённых поисков",saved_et:"В боте откройте поиск работы и нажмите «Сохранить», чтобы получать уведомления.",open_bot:"Открыть бота",alerts_on:"уведомления вкл.",alerts_off:"уведомления выкл.",
+ prof_h:"Профиль",edit_bot:"Изменить профиль в боте",visa:"Виза",region:"Регион",lng:"Язык",korean:"Корейский",settings:"Настройки приложения",theme:"Тема",light:"Светлая",dark:"Тёмная",noprof:"Профиль ещё не заполнен",
+ about_h:"О Mehnatkash Korea",about_t:"Бесплатный помощник для иностранцев в Корее: работа, стажировки, гранты, экзамены, халяль-еда.",owner:"Владелец",call:"Позвонить",write:"Написать в Telegram",never:"Мы никогда не берём деньги с соискателей и не подаём заявки за вас.",
+ adm_users:"Пользователи",adm_dau:"Активны сегодня",adm_wau:"Активны за 7 дн.",adm_saved:"Сохранённые поиски",adm_halal:"Просмотры халяль",adm_fresh:"Свежесть данных",adm_runs:"Запуски сборщиков",adm_flags:"Флаги функций (только чтение)",adm_bc:"Рассылка / канал",nt:"не отслеживается",ago:"{h} ч назад",agod:"{d} дн назад",listings:"активных: {n}",students:"Студентам",students_s:"Стажировки · гранты · TOPIK · волонтёрство",jobs_s:"{n} свежих вакансий · поиск",jobs_s0:"Поиск работы по Корее",visa_all:"Любая виза",stud_note:"D-2/D-4: вакансии в запрещённых сферах (завод, стройка…) скрыты. Проверьте разрешение на подработку.",fresh_new:"новая",fresh_d:"{d} дн назад",deadlines:"Ближайшие дедлайны",dn:"D-{n}",dday:"Сегодня",topik_reg:"TOPIK #{n}: конец регистрации",topik_test:"TOPIK #{n}: экзамен",intern_dl:"Стажировки, скоро закрытие",more_tools:"Ещё",next_p:"Следующий намаз",remaining:"осталось",fresh_cnt:"{n} свежих вакансий",jobs_desc:"Завод, кафе, доставка, офис — официальные источники, с проверкой визы",search_jobs:"Поиск работы…",exams_t:"Экзамены · TOPIK",n_services:"Сервисов: {n}",mosques_s:"Мечети",profile_s:"Профиль",about_s:"О нас",back:"Назад",posts:"{n} вакансий",search_ph:"Должность, компания, город",visa_w:"виза",type_all:"Тип работы",results:"Результаты",newest:"Сначала новые",fresh_h:"Новая · {h} ч",upd_d:"{d} дн назад",topik:"TOPIK",see_all:"Все",dn_note:"D-3 и меньше — красным · даты из официальных источников",social:"События",static_d:"в приложении",adm_ro:"Только чтение. Изменения вносит оператор.",news:"Новости",groups:"Группы по городам",n_visa:"Визы и миграция",n_labor:"Работа и труд",n_students:"Студентам",visa_note:"Это не юридическая консультация — уточняйте в 1345 или HiKorea.",read_src:"Источник",news_note:"Заголовки Yonhap News Agency (RSS). Краткое содержание автоматическое — читайте оригинал.",checked_at:"обновлено {d}",news_empty:"Пока нет новостей",news_empty_h:"Лента обновляется каждые 3 часа.",grp_note:"Только публичные открытые группы, которые ведёт сообщество. Мы не отвечаем за их содержание.",members:"{n} участников",checked_d:"проверено {d}",grp_empty:"Для этого города пока нет группы.",grp_foot:"Знаете хорошую открытую группу? Напишите нам: О нас → Написать в Telegram.",nationwide:"Вся Корея",a11y:"Доступность",tsize:"Размер текста",hc:"Высокий контраст",on:"Вкл.",off:"Выкл.",listen:"Прочитать вслух"},
+ko:{app:"Mehnatkash Korea",sub:"한국 거주 외국인 도우미",jobs:"일자리",intern:"인턴십",grants:"장학금",volunteer:"봉사",exams:"시험",ai:"AI 도움",halal:"할랄 지도",mosques:"모스크·기도실",qibla:"키블라",links:"유용한 링크",saved:"저장됨",profile:"프로필·설정",about:"소개·문의",admin:"관리자",new:"NEW",
+ fajr:"파즈르",sunrise:"일출",dhuhr:"두흐르",asr:"아스르",maghrib:"마그립",isha:"이샤",until:"{p}까지",method:"계산법",asrm:"아스르",hanafi:"하나피",shafi:"샤피이",pick_city:"도시 선택",my_loc:"📍 내 위치 사용",calc_note:"시간은 휴대폰에서 계산됩니다 ({m}). 지역 모스크와 몇 분 차이가 날 수 있습니다.",
+ search:"검색…",all:"전체",full:"정규직",part:"파트타임",daily:"일용직",empty:"결과 없음",empty_h:"다른 단어나 지역으로 검색해 보세요.",more:"더 보기",loading:"불러오는 중…",offline:"실시간 데이터를 보려면 텔레그램 봇에서 앱을 여세요.",forbidden:"앱 테스트 중입니다. 곧 모두에게 공개됩니다.",err:"불러오지 못했습니다. 다시 시도하세요.",
+ deadline:"{d}까지",open_src:"원문 공고 열기",grants_h:"장학금·지원금",uni_g:"대학 장학금",exams_h:"시험",topik_next:"다가오는 TOPIK 일정",reg:"접수",test:"시험",result:"발표",fee:"응시료",kiip:"KIIP (사회통합프로그램)",kiip_t:"수업과 시험은 사회통합정보망(Socinet)에서 신청합니다.",eps:"EPS-TOPIK (E-9 근로자)",
+ ai_h:"AI 도우미에게 질문",ai_t:"봇 채팅에 질문을 쓰세요 — 비자, 시간제 취업 허가, TOPIK, 임금, 서류. 사용자 언어로 답합니다.",ai_b:"봇 채팅 열기",ai_n:"AI 답변은 틀릴 수 있습니다. 법률 문제는 1345에 전화하세요.",
+ qibla_h:"키블라 방향",qibla_t:"휴대폰을 평평하게 들어 주세요. 🕋 화살표가 카바를 가리킵니다.",qibla_bearing:"키블라: 북쪽 기준 {b}°",qibla_start:"나침반 시작",qibla_nocomp:"나침반이 없는 기기입니다 — 북쪽에서 시계 방향으로 {b}° 돌리세요.",dist_mecca:"메카까지 {km} km",
+ links_h:"유용한 링크",legal:"법률 자문이 아닙니다. 규정은 바뀔 수 있으니 공식 사이트를 확인하거나 1345에 문의하세요.",
+ saved_h:"저장한 검색",saved_e:"저장한 검색이 없습니다",saved_et:"봇에서 일자리 검색 후 ‘저장’을 누르면 알림을 받습니다.",open_bot:"봇 열기",alerts_on:"알림 켜짐",alerts_off:"알림 꺼짐",
+ prof_h:"프로필",edit_bot:"봇에서 프로필 수정",visa:"비자",region:"지역",lng:"언어",korean:"한국어",settings:"앱 설정",theme:"테마",light:"라이트",dark:"다크",noprof:"프로필이 아직 없습니다",
+ about_h:"Mehnatkash Korea 소개",about_t:"한국 거주 외국인을 위한 무료 도우미: 일자리, 인턴십, 장학금, 시험, 할랄 음식.",owner:"운영자",call:"전화",write:"텔레그램으로 문의",never:"구직자에게 절대 돈을 받지 않으며 대신 지원하지 않습니다.",
+ adm_users:"사용자",adm_dau:"오늘 활성",adm_wau:"7일 활성",adm_saved:"저장 검색",adm_halal:"할랄 조회",adm_fresh:"데이터 최신성",adm_runs:"수집기 실행",adm_flags:"기능 플래그 (읽기 전용)",adm_bc:"방송 / 채널",nt:"집계 안 함",ago:"{h}시간 전",agod:"{d}일 전",listings:"활성 {n}건",students:"학생",students_s:"인턴십 · 장학금 · TOPIK · 봉사",jobs_s:"새 일자리 {n}건 · 검색",jobs_s0:"전국 일자리 검색",visa_all:"모든 비자",stud_note:"D-2/D-4: 제한 업종(공장, 건설 등) 공고는 숨겨집니다. 시간제 취업 허가를 확인하세요.",fresh_new:"신규",fresh_d:"{d}일 전",deadlines:"다가오는 마감",dn:"D-{n}",dday:"D-day",topik_reg:"TOPIK {n}회 접수 마감",topik_test:"TOPIK {n}회 시험",intern_dl:"곧 마감되는 인턴십",more_tools:"더 보기",next_p:"다음 기도",remaining:"남음",fresh_cnt:"새 공고 {n}건",jobs_desc:"공장, 카페, 배달, 사무 — 공식 출처, 비자 확인 포함",search_jobs:"일자리 검색…",exams_t:"시험 · TOPIK",n_services:"서비스 {n}개",mosques_s:"모스크",profile_s:"프로필",about_s:"소개",back:"뒤로",posts:"공고 {n}건",search_ph:"직무, 회사, 도시 검색",visa_w:"비자",type_all:"근무 형태",results:"결과",newest:"최신순",fresh_h:"신규 · {h}시간",upd_d:"{d}일 전",topik:"TOPIK",see_all:"전체",dn_note:"D-3 이하는 빨간색 · 공식 출처 날짜",social:"행사",static_d:"앱 내장",adm_ro:"읽기 전용. 변경은 운영자가 합니다.",news:"뉴스",groups:"도시별 그룹",n_visa:"비자·출입국",n_labor:"일자리·노동",n_students:"학생",visa_note:"법률 자문이 아닙니다 — 1345 또는 하이코리아에서 확인하세요.",read_src:"원문",news_note:"연합뉴스(RSS) 헤드라인. 요약은 자동 생성 — 원문을 확인하세요.",checked_at:"{d} 업데이트",news_empty:"아직 뉴스가 없습니다",news_empty_h:"3시간마다 업데이트됩니다.",grp_note:"공개·자유 가입·커뮤니티 운영 텔레그램 그룹만 표시합니다. 그룹 내용에 대한 책임은 없습니다.",members:"멤버 {n}명",checked_d:"{d} 확인",grp_empty:"이 도시의 그룹이 아직 없습니다.",grp_foot:"좋은 공개 그룹을 알고 계신가요? 소개 → 텔레그램으로 문의.",nationwide:"전국",a11y:"접근성",tsize:"글자 크기",hc:"고대비",on:"켜짐",off:"꺼짐",listen:"소리 내어 읽기"}};
+const T=(k,p={})=>(L10N[lang][k]??L10N.en[k]??k).replace(/\{(\w+)\}/g,(_,x)=>p[x]??"");
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const LOC={uz:"uz-Latn-UZ",ru:"ru-RU",en:"en-GB",ko:"ko-KR"};
+const open=u=>tg?(/^https:\/\/t\.me\//.test(u)?tg.openTelegramLink(u):tg.openLink(u)):window.open(u,"_blank");
+const hap=()=>tg?.HapticFeedback?.selectionChanged?.();
+const SPK={uz:"uz-UZ",ru:"ru-RU",en:"en-US",ko:"ko-KR"};
+const say=t=>"speechSynthesis" in window?`<button class="say" data-say="${esc(t)}" aria-label="${esc(T("listen"))}">🔊</button>`:"";
+function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=SPK[lang];const v=speechSynthesis.getVoices().find(v=>v.lang.startsWith(lang))||speechSynthesis.getVoices().find(v=>v.lang.startsWith(lang==="uz"?"tr":lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch{}}
+const bindSay=r=>(r||document).querySelectorAll("[data-say]").forEach(b=>b.onclick=e=>{e.preventDefault();e.stopPropagation();speak(b.dataset.say)});
+
+// ---------- API (every call carries signed initData; server validates HMAC) ----------
+let ME=null,API_STATE="init";
+async function api(p){if(!tg?.initData){const e=new Error("offline");e.code="offline";throw e}
+  const r=await fetch("/api/app/"+p,{headers:{"x-telegram-init-data":tg.initData}});const j=await r.json().catch(()=>({}));
+  if(!r.ok){const e=new Error(j.error||r.status);e.code=r.status===403?"forbidden":r.status===401?"offline":"err";throw e}return j}
+const errBox=e=>`<div class="empty"><span class="em">${e.code==="forbidden"?"🧪":e.code==="offline"?"📱":"⚠️"}</span>${T(e.code==="forbidden"?"forbidden":e.code==="offline"?"offline":"err")}</div>`;
+
+// ---------- prayer times (local astronomical calc, adhan-style) ----------
+const CITIES={Seoul:[37.6,127.0],Busan:[35.1796,129.0756],Incheon:[37.4563,126.7052],Daegu:[35.8714,128.6014],Daejeon:[36.3504,127.3845],Gwangju:[35.1595,126.8526],Ulsan:[35.5384,129.3114],Suwon:[37.2636,127.0286],Ansan:[37.3219,126.8309],Hwaseong:[37.1995,126.8312],Pyeongtaek:[36.9921,127.1129],Cheonan:[36.8151,127.1139],Gimhae:[35.2285,128.8894],Gimpo:[37.6153,126.7156],Changwon:[35.2280,128.6811],Cheongju:[36.6424,127.489],Jeonju:[35.8242,127.148],Jeju:[33.4996,126.5312],Gumi:[36.1195,128.3446],Pohang:[36.019,129.3435]};
+const PROV_CITY={seoul:"Seoul",busan:"Busan",incheon:"Incheon",daegu:"Daegu",daejeon:"Daejeon",gwangju:"Gwangju",ulsan:"Ulsan",gyeonggi:"Suwon",gyeongnam:"Changwon",chungbuk:"Cheongju",chungnam:"Cheonan",jeonbuk:"Jeonju",jeju:"Jeju",gyeongbuk:"Pohang",sejong:"Daejeon",gangwon:"Seoul",jeonnam:"Gwangju"};
+__PRAYER__
+const KAABA=[21.4225,39.8262];
+const bearing=(a,b)=>{const p1=a*rad,p2=KAABA[0]*rad,dl=(KAABA[1]-b)*rad;return fix(Math.atan2(Math.sin(dl)*Math.cos(p2),Math.cos(p1)*Math.sin(p2)-Math.sin(p1)*Math.cos(p2)*Math.cos(dl))/rad,360)};
+const hav=(a,b,c,d)=>{const x=Math.sin((c-a)*rad/2)**2+Math.cos(a*rad)*Math.cos(c*rad)*Math.sin((d-b)*rad/2)**2;return 12742*Math.asin(Math.sqrt(x))};
+let PS={method:LS.g("method")||"MWL",asr:LS.g("asr")||"shafi",city:LS.g("city")||null,geo:null};
+const where=()=>PS.geo?{name:"📍",ll:PS.geo}:PS.city&&CITIES[PS.city]?{name:PS.city,ll:CITIES[PS.city]}:ME?.profile?.lat?{name:PROV_CITY[ME.profile.prov]||"📍",ll:[ME.profile.lat,ME.profile.lng]}:ME?.profile?.prov&&PROV_CITY[ME.profile.prov]?{name:PROV_CITY[ME.profile.prov],ll:CITIES[PROV_CITY[ME.profile.prov]]}:{name:"Seoul",ll:CITIES.Seoul};
+const kstNow=()=>{const n=new Date(Date.now()+9*3600e3);return{d:new Date(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate()),min:n.getUTCHours()*60+n.getUTCMinutes()+n.getUTCSeconds()/60}};
+const ORDER=["fajr","sunrise","dhuhr","asr","maghrib","isha"];
+function prayerState(){const w=where(),n=kstNow(),af=PS.asr==="hanafi"?2:1;const t=prayerTimes(n.d,w.ll[0],w.ll[1],PS.method,af);
+  let nx=ORDER.find(k=>k!=="sunrise"&&t[k]>n.min),target,prev;if(nx){target=t[nx]}else{nx="fajr";const tm=new Date(n.d);tm.setDate(tm.getDate()+1);target=prayerTimes(tm,w.ll[0],w.ll[1],PS.method,af).fajr+1440}
+  const pi=ORDER.indexOf(nx);prev=nx==="fajr"&&target>1440?t.isha:pi>0?t[ORDER[pi-1]]:t.isha-1440;
+  return{w,t,nx,left:target-n.min,frac:Math.min(1,Math.max(0,(n.min-prev)/(target-prev))),n}}
+const hijri=d=>{try{return new Intl.DateTimeFormat((lang==="uz"?"en":LOC[lang]||"en")+"-u-ca-islamic-umalqura",{day:"numeric",month:"long",year:"numeric"}).format(d)}catch{return""}};
+function prayerCard(){const s=prayerState(),sec=Math.max(0,Math.floor(s.left*60)),cityN=s.w.name==="📍"?T("my_loc").replace("📍 ",""):s.w.name;
+  return `<div class="pray soft" id="pcard" style="margin-top:12px" role="region" aria-label="${esc(T("next_p"))}">${ORN}<div class=ptop><div style="min-width:0"><div class=lab>${esc(T("next_p"))} · ${esc(cityN)}</div><div class=nx>${esc(T(s.nx))} · ${hm(s.left>0&&s.nx==="fajr"&&s.t.fajr<s.n.min?s.t.fajr:s.t[s.nx])}</div><div style="font-size:12px;color:var(--hint);margin-top:2px">${esc(hijri(new Date()))}</div></div><div class=cd><span id="cdn">${String(Math.floor(sec/3600)).padStart(2,"0")}:${String(Math.floor(sec/60)%60).padStart(2,"0")}:${String(sec%60).padStart(2,"0")}</span><small>${esc(T("remaining"))}</small></div></div>
+  <div class=bar><i style="width:${Math.round(s.frac*100)}%"></i></div>
+  <div class=times>${ORDER.map(k=>`<div class="${k===s.nx?"on":s.t[k]<s.n.min&&!(s.nx==="fajr"&&s.t.isha>s.n.min)?"past":""}"><span>${esc(T(k))}</span><b>${hm(s.t[k])}</b></div>`).join("")}</div>
+  <div class="meth"><span>${PS.method==="MWL"?"Source: KMF method (MWL)":esc(METHODS[PS.method].n)} · ${T("asrm")}: ${T(PS.asr)}</span><a href="#" id="methb">${T("method")} ›</a></div></div>`}
+let tick=null;
+function startTick(){clearInterval(tick);tick=setInterval(()=>{const el=document.getElementById("cdn");if(!el)return clearInterval(tick);const s=prayerState();if(s.left<=0.02){clearInterval(tick);return setTimeout(render,1500)}const sec=Math.max(0,Math.floor(s.left*60));el.textContent=`${String(Math.floor(sec/3600)).padStart(2,"0")}:${String(Math.floor(sec/60)%60).padStart(2,"0")}:${String(sec%60).padStart(2,"0")}`},1000)}
+function sheet(html,bind){document.getElementById("sheetb").innerHTML=html;document.getElementById("sheet").classList.add("on");bind?.()}
+const closeSheet=()=>document.getElementById("sheet").classList.remove("on");document.getElementById("sheet").onclick=e=>{if(e.target.id==="sheet")closeSheet()};
+function cityPicker(){sheet(`<h2>${T("pick_city")}</h2><button class="btn" id="geo">${T("my_loc")}</button><div class="seg" style="margin-top:14px">${Object.keys(CITIES).map(c=>`<button class="chip${PS.city===c&&!PS.geo?" on":""}" data-c="${c}">${c}</button>`).join("")}</div>`,()=>{
+  document.querySelectorAll("#sheetb [data-c]").forEach(b=>b.onclick=()=>{PS.city=b.dataset.c;PS.geo=null;LS.s("city",PS.city);closeSheet();render()});
+  document.getElementById("geo").onclick=()=>getGeo(ll=>{PS.geo=ll;closeSheet();render()})})}
+function methodPicker(){sheet(`<h2>${T("method")}</h2><div class="seg">${Object.entries(METHODS).map(([k,v])=>`<button class="chip${PS.method===k?" on":""}" data-m="${k}">${esc(v.n)}</button>`).join("")}</div><h3>${T("asrm")}</h3><div class="seg">${["hanafi","shafi"].map(k=>`<button class="chip${PS.asr===k?" on":""}" data-a="${k}">${T(k)}</button>`).join("")}</div><div class="note">${T("calc_note",{m:METHODS[PS.method].n})}</div>`,()=>{
+  document.querySelectorAll("#sheetb [data-m]").forEach(b=>b.onclick=()=>{PS.method=b.dataset.m;LS.s("method",PS.method);methodPicker();render()});
+  document.querySelectorAll("#sheetb [data-a]").forEach(b=>b.onclick=()=>{PS.asr=b.dataset.a;LS.s("asr",PS.asr);methodPicker();render()})})}
+function getGeo(cb){const lm=tg?.LocationManager,br=()=>navigator.geolocation?.getCurrentPosition(p=>cb([p.coords.latitude,p.coords.longitude]),()=>{},{timeout:8000});
+  if(lm&&tg.isVersionAtLeast?.("8.0"))lm.init(()=>{if(!lm.isLocationAvailable)return br();lm.getLocation(d=>d?cb([d.latitude,d.longitude]):(lm.isAccessRequested&&!lm.isAccessGranted?lm.openSettings():br()))});else br()}
+
+// ---------- screens ----------
+const TILES=[["news","📰",1],["groups","👥",1],["ai","🤖",1],["halal","🍽️",1],["mosques","🕌"],["qibla","🧭"],["links","🔗"],["saved","⭐"],["profile","👤"],["about","ℹ️"]];
+const TI={mosques:"mosque",volunteer:"vol",sch:"grants",topik:"exams",mydl:"cal",intern:"intern",prayer:"prayer"},TL={mosques:"mosques_s",profile:"profile_s",about:"about_s",uni:"st_uni",sch:"st_sch",lang:"st_lang",topik:"st_topik",visa:"st_visa",mydl:"mydl",intern:"intern",volunteer:"volunteer"};
+const STU_T={uni:"uni",sch:"sch",lang:"lang",topik:"topik",visa:"visa"};
+const HGROUPS=[["stu",["uni","sch","lang","topik","visa","mydl","intern","volunteer"]],["isl",["prayer","mosques","qibla","halal"]],["gen",["news","groups","ai","links","saved","profile","about"]]];
+const STUD=[["intern","🎓",1],["grants","💰",1],["exams","📝",1],["volunteer","🤝",1]];
+let stack=[{s:qs.get("screen")||"home",kind:qs.get("kind")||"job"}];
+const cur=()=>stack[stack.length-1];
+function go(s,p={}){hap();if(s==="halal"||s==="mosques")return location.href=`/app/halal/?lang=${lang}&from=app${s==="mosques"?"&f=mosque":""}`;stack.push({s,...p});render();scrollTo(0,0)}
+function back(){if(stack.length>1){stack.pop();render()}else stack=[{s:"home"}],render()}
+tg?.BackButton?.onClick(back);
+function header(){const c=cur(),s=c.s,home=s==="home";const title=T(s==="list"?c.kind==="job"?"jobs":c.kind:s);
+  const sub=home?"MK App":s==="list"&&c.kind==="job"&&ME?.counts?.job?`Mehnatkash Korea · ${T("posts",{n:ME.counts.job.toLocaleString()})}`:s==="admin"?"MK App · Admin":"Mehnatkash Korea";
+  document.getElementById("hd").innerHTML=`<div class=hdr>${home?`<div class=mono><span>MK</span></div>`:`<button class=ib id="bk" aria-label="${T("back")}">${ic(BACK,19)}</button>`}<div class=ttl style="flex:1"><b>${esc(home?"Mehnatkash Korea":title)}</b><small>${esc(sub)}</small></div><button class=ib id="thb" aria-label="${T("theme")}">${ic(theme==="dark"?SUN:MOON,19)}</button></div>
+  ${home?`<div class=row2><div class=seg role="tablist" aria-label="${T("lng")}">${LANGS.map(l=>`<span role="tab" tabindex="0" aria-selected="${l===lang}" class="${l===lang?"on":""}" data-l="${l}">${l.toUpperCase()}</span>`).join("")}</div><div class=city id="cityb" role="button" tabindex="0">${ic(PIN,16,"var(--link)")}${esc(where().name==="📍"?T("my_loc").replace("📍 ",""):where().name)}${ic(DOWN,14,"var(--hint)")}</div></div>`:""}`;
+  document.getElementById("bk")&&(document.getElementById("bk").onclick=back);
+  document.getElementById("thb").onclick=()=>{theme=theme==="dark"?"light":"dark";LS.s("theme",theme);applyTheme();header()};
+  document.querySelectorAll("#hd [data-l]").forEach(b=>b.onclick=()=>{lang=b.dataset.l;LS.s("lang",lang);hap();render()});
+  document.getElementById("cityb")&&(document.getElementById("cityb").onclick=cityPicker);
+  if(tg?.BackButton){home?tg.BackButton.hide():tg.BackButton.show()}}
+const M=()=>document.getElementById("body");
+function render(){applyTheme();document.getElementById("main").innerHTML=`<div class=wrap><div id="hd"></div><div id="body"></div></div>`;header();const c=cur();(SCREENS[c.s]||SCREENS.home)(c)}
+const SCREENS={
+home(){const n=ME?.counts?.job,today=new Date(Date.now()+9*3600e3).toISOString().slice(0,10),nextReg=STATIC.topik.sessions.find(x=>x.reg[1]>=today),dd=nextReg?Math.round((new Date(nextReg.reg[1])-new Date(today))/864e5):null;
+  M().innerHTML=`<div class=heroes><div class="ht jobs" id="hjb" role="button" tabindex="0" aria-label="${T("jobs")}">${ORN}<div class=hic>${sv(I.jobs,24)}</div><h4>${T("jobs")}</h4><div class=cnt><i></i>${n?esc(T("fresh_cnt",{n:n.toLocaleString()})):esc(T("jobs_s0"))}</div><div style="font-size:12.5px;opacity:.85;margin-top:8px;line-height:1.35">${esc(T("jobs_desc"))}</div><div class=js style="margin-top:12px">${ic(SRCH,15,"#6B7186")}${esc(T("search_jobs"))}</div></div>
+  <div class="ht stu"><div class=hic>${sv(I.intern,24)}</div><h4 id="hsb" role="button" tabindex="0">${T("students")}</h4><div class=sl>${["uni","sch","lang","topik"].map(k=>{const m=window.stuMin?.(k);return `<div data-st="${k}" role="button" tabindex="0">${esc(T("st_"+k))}${m!=null&&m<=14?`<em>D-${m}</em>`:ic(CHEV,14,"var(--hint)")}</div>`}).join("")}</div></div></div>`+(window.stuStripHtml?.()||"")+prayerCard()+`
+  ${HGROUPS.map(([g,ks])=>`<div class=tgrp><span>${T("hg_"+g)}</span></div><div class="grid grid4">${ks.map(k=>{const nw=(TILES.find(t=>t[0]===k)||[])[2]||["uni","sch","lang","visa","mydl"].includes(k);return `<div class=tile data-t="${k}" role="button" tabindex="0" aria-label="${esc(T(TL[k]||k))}">${nw?`<span class=new>${T("new")}</span>`:""}<div class=ic>${sv(I[TI[k]||k]||I.links,22)}</div><b>${esc(T(TL[k]||k))}</b></div>`}).join("")}${g==="gen"&&ME?.admin?`<div class="tile adm" data-t="admin" role="button" tabindex="0"><div class=ic>${sv('<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/>',22)}</div><b>${T("admin")}</b></div>`:""}</div>`).join("")}
+  <div class=foot>MK App · @${BOT}</div>`;
+  document.getElementById("hjb").onclick=()=>go("list",{kind:"job"});document.getElementById("hsb").onclick=()=>go("students");
+  document.querySelectorAll("[data-st]").forEach(b=>b.onclick=e=>{e.stopPropagation();const k=b.dataset.st;go("students",{tab:k})});
+  document.querySelector(".ht.stu").onclick=e=>{if(!e.target.closest("[data-st]"))go("students")};
+  document.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{const t=b.dataset.t;STU_T[t]?go("students",{tab:STU_T[t]}):t==="mydl"?go("mydl"):t==="intern"||t==="volunteer"?go("list",{kind:t}):t==="prayer"?document.querySelector(".pc,.prayer")?.scrollIntoView({behavior:"smooth"}):go(t)});
+  document.querySelectorAll(".heroes~.hs [data-d],.hs [data-d]").forEach(a=>a.onclick=()=>go("stud",{id:a.dataset.d}));document.getElementById("mydl")&&(document.getElementById("mydl").onclick=e=>{e.preventDefault();go("mydl")});
+  document.getElementById("methb").onclick=e=>{e.preventDefault();methodPicker()};startTick()},
+list(c){c.q??="";c.prov??="";c.emp??="";c.visa??=(c.kind==="job"&&["D-2","D-4"].includes(ME?.profile?.visa)?ME.profile.visa:"");c.items??=null;
+  const provs=["seoul","busan","incheon","gyeonggi","daegu","daejeon","gwangju","ulsan","gyeongnam","gyeongbuk","chungbuk","chungnam","jeonbuk","jeonnam","gangwon","jeju","sejong"];
+  M().innerHTML=`${c.kind==="volunteer"?`<div class="warnbox">${STATIC.volunteer.slice(0,2).map(v=>`<a href="#" data-u="${esc(v.url)}">${esc(v.name[lang])}</a>`).join(" · ")}</div>`:""}
+  <div class=sbar>${ic(SRCH,18,"var(--hint)")}<input id="q" type="search" aria-label="${T("search")}" placeholder="${T(c.kind==="job"?"search_ph":"search")}" value="${esc(c.q)}"></div>
+  <div class="fl">${["",...provs].map(p=>`<span role="button" tabindex="0" class="${c.prov===p?"on":""}" data-p="${p}">${p?p[0].toUpperCase()+p.slice(1):"📍 "+T("all")}</span>`).join("")}</div>
+  ${c.kind==="job"?`<div class="fl">${["","D-2","D-4","E-9","H-2","E-7","F-4","F-2","F-5","F-6"].map(v=>`<span role="button" tabindex="0" class="${c.visa===v?"on":""}" data-v="${v}">${v?v+" "+T("visa_w"):T("visa_all")}</span>`).join("")}</div><div class="fl">${["","full","part","daily"].map(e=>`<span role="button" tabindex="0" class="${c.emp===e?"on":""}" data-e="${e}">${T(e||"type_all")}</span>`).join("")}<span role="button" tabindex="0" id="svb">⭐ ${T("saved")}</span></div>${["D-2","D-4"].includes(c.visa)?`<div class="warnbox">🎓 ${T("stud_note")}</div>`:""}`:""}<div class=sect style="margin-top:16px"><b>${T("results")}</b><span>${T(c.kind==="job"?"newest":"empty_h").slice(0,0)||T("newest")}</span></div><div id="res"><div class="empty">${T("loading")}</div></div>`;
+  let tm;document.getElementById("q").oninput=e=>{clearTimeout(tm);tm=setTimeout(()=>{c.q=e.target.value;c.items=null;load(c)},350)};
+  document.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{c.prov=b.dataset.p;c.items=null;hap();SCREENS.list(c)});
+  document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>{c.visa=b.dataset.v;c.items=null;hap();SCREENS.list(c)});document.getElementById("svb")&&(document.getElementById("svb").onclick=()=>go("saved"));
+  document.querySelectorAll("[data-e]").forEach(b=>b.onclick=()=>{c.emp=b.dataset.e;c.items=null;hap();SCREENS.list(c)});
+  document.querySelectorAll("[data-u]").forEach(a=>a.onclick=e=>{e.preventDefault();open(a.dataset.u)});
+  c.items?draw(c):load(c)},
+students(c){c.tab??="all";const today=new Date(Date.now()+9*3600e3).toISOString().slice(0,10),dnum=d=>Math.round((new Date(d)-new Date(today))/864e5),dd=d=>{const n=dnum(d);return `<span class="dd ${n<=3?"hot":""}">${n<=0?T("dday"):"D-"+n}</span>`};
+  const ex=[];STATIC.topik.sessions.forEach(x=>{if(x.reg[1]>=today)ex.push({d:x.reg[1],t:T("topik_reg",{n:x.n}),p:`TOPIK ${x.type} · topik.go.kr`,x:T("reg"),u:STATIC.topik.url});if(x.test>=today)ex.push({d:x.test,t:T("topik_test",{n:x.n}),p:`TOPIK ${x.type}`,x:T("test"),u:STATIC.topik.url})});ex.sort((a,b)=>a.d<b.d?-1:1);
+  const gr=STATIC.grants.map(g=>({t:g.name[lang],p:g.org,x:g.win[lang],u:g.url}));
+  const sec=(k,ttl,body,all)=>`<div class=ss><div class=sect><b style="display:flex;align-items:center;gap:8px"><span class=ic style="width:28px;height:28px;border-radius:9px;background:var(--tile-ic);display:inline-flex;align-items:center;justify-content:center">${sv(I[k],16)}</span>${esc(ttl)}</b><a href="#" data-all="${all}">${T("see_all")}</a></div><div class=hs id="hs_${k}">${body}</div></div>`;
+  const card=(o,i,g)=>`<div class=ic2 data-g="${g}" data-i="${i}" role="button" tabindex="0"><div class=t>${o.d?dd(o.d):`<span class=dd>${esc(o.x||"")}</span>`}<span style="font-size:12px;color:var(--hint);font-weight:600">${o.d?esc(o.x||""):""}</span></div><h6>${esc(o.t)}</h6><p>${esc(o.p||"")}</p></div>`;
+  const tabs=[["all","all"],["intern","intern"],["grants","grants"],["exams","topik"]];
+  M().innerHTML=`<div class=stabs><div class=seg style="width:100%">${tabs.map(([k,l])=>`<span style="flex:1" class="${c.tab===k?"on":""}" data-tab="${k}" role="tab">${esc(T(l))}</span>`).join("")}</div></div>
+   ${["all","intern"].includes(c.tab)?sec("intern",T("intern"),`<div class="empty" style="padding:20px">${T("loading")}</div>`,"intern"):""}
+   ${["all","grants"].includes(c.tab)?sec("grants",T("grants"),gr.map((o,i)=>card(o,i,"gr")).join(""),"grants"):""}
+   ${["all","exams"].includes(c.tab)?sec("exams",T("exams_t"),ex.slice(0,6).map((o,i)=>card(o,i,"ex")).join("")||`<div class=empty>—</div>`,"exams"):""}
+   ${c.tab==="all"?sec("vol",T("volunteer"),STATIC.volunteer.map((v,i)=>card({t:v.name[lang],p:v.url.replace(/^https?:\/\/(www\.)?/,""),x:v.prov||"🇰🇷"},i,"vo")).join(""),"volunteer"):""}
+   <div class=foot>${T("dn_note")}</div>`;
+  document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{c.tab=b.dataset.tab;hap();SCREENS.students(c)});
+  document.querySelectorAll("[data-all]").forEach(a=>a.onclick=e=>{e.preventDefault();const k=a.dataset.all;["intern","volunteer"].includes(k)?go("list",{kind:k}):go(k)});
+  const bind=()=>document.querySelectorAll("[data-g]").forEach(b=>b.onclick=()=>{const g=b.dataset.g,i=+b.dataset.i;open(g==="gr"?gr[i].u:g==="ex"?ex[i].u:g==="vo"?STATIC.volunteer[i].url:c.interns[i].url)});bind();
+  const box=document.getElementById("hs_intern");if(box)api("list?kind=intern&sort=deadline").then(j=>{c.interns=j.items;box.innerHTML=j.items.slice(0,8).map((l,i)=>card({d:l.deadline,t:l.title,p:[l.company,l.place].filter(Boolean).join(" · "),x:l.emp?T(l.emp):""},i,"in")).join("")||`<div class=empty>${T("empty")}</div>`;bind()}).catch(e=>box.innerHTML=errBox(e))},
+async news(c){c.topic??="";const TP=[["","all"],["visa","n_visa"],["labor","n_labor"],["students","n_students"]];
+  M().innerHTML=`<div class="fl" role="tablist">${TP.map(([k,l])=>`<span role="tab" tabindex="0" aria-selected="${c.topic===k}" class="${c.topic===k?"on":""}" data-tp="${k}">${esc(T(l))}</span>`).join("")}</div><div id="res"><div class="empty">${T("loading")}</div></div>`;
+  document.querySelectorAll("[data-tp]").forEach(b=>b.onclick=()=>{c.topic=b.dataset.tp;hap();SCREENS.news(c)});
+  try{const j=await api("news?topic="+c.topic),box=document.getElementById("res");if(!box)return;
+   box.innerHTML=j.items.length?j.items.map((n,i)=>{const sm=n.sum?.[lang]||n.sum?.en||"",d=new Date(n.pub*1000).toLocaleDateString(LOC[lang],{day:"numeric",month:"short",timeZone:"Asia/Seoul"});
+    return `<article class="jc" aria-label="${esc(n.title)}"><div class=r1><div style="flex:1;min-width:0"><span class="tg ${n.topic==="visa"?"visa":""}" style="margin-bottom:6px">${esc(T("n_"+n.topic))}</span><h5 style="margin-top:6px">${esc(n.title)}</h5>${sm?`<div class=co style="margin-top:6px;color:var(--tx);opacity:.85">${esc(sm)}</div>`:""}</div>${say(n.title+". "+sm)}</div>
+    ${n.topic==="visa"?`<div class="warnbox" style="margin:10px 0 0">⚠️ ${T("visa_note")}</div>`:""}<div class=tags><span class=tg>📰 ${esc(n.src)}</span><span class=tg>📅 ${esc(d)}</span><a class="fr upd" href="#" data-u="${esc(n.url)}" style="text-decoration:none">${T("read_src")} ›</a></div></article>`}).join("")+`<div class=foot>${T("news_note")}${j.checked?" · "+T("checked_at",{d:new Date(j.checked*1000).toLocaleString(LOC[lang],{timeZone:"Asia/Seoul",hour:"2-digit",minute:"2-digit",day:"numeric",month:"short"})}):""}</div>`
+    :`<div class="empty"><span class="em">📰</span><b>${T("news_empty")}</b><div>${T("news_empty_h")}</div></div>`;
+   bindSay(box);box.querySelectorAll("[data-u]").forEach(a=>a.onclick=e=>{e.preventDefault();open(a.dataset.u)})}catch(e){const b=document.getElementById("res");if(b)b.innerHTML=errBox(e)}},
+groups(c){c.city??="";const G=STATIC.groups,cities=["",...new Set(G.map(g=>g.city))];const f=G.filter(g=>!c.city||g.city===c.city||g.city==="Nationwide");
+  M().innerHTML=`<div class="warnbox">👥 ${T("grp_note")}</div><div class="fl">${cities.map(x=>`<span role="button" tabindex="0" class="${c.city===x?"on":""}" data-c="${esc(x)}">${x?esc(x==="Nationwide"?T("nationwide"):x):"📍 "+T("all")}</span>`).join("")}</div>
+  ${f.length?f.map((g,i)=>`<a class=jc href="#" data-u="https://t.me/${esc(g.u)}" aria-label="${esc(g.title)}"><div class=r1><div class=logo style="background:linear-gradient(145deg,#2AABEE,#229ED9)" aria-hidden="true">${ic(I.groups,22,"#fff")}</div><div style="flex:1;min-width:0"><h5>${esc(g.title)}</h5><div class=co>@${esc(g.u)} · ${esc(g.city==="Nationwide"?T("nationwide"):g.city)} · ${esc(g.lang.toUpperCase())}</div></div></div>
+   <div class=tags><span class="tg pay">👥 ${T("members",{n:g.members.toLocaleString()})}</span><span class=tg>${esc(g.community)}</span><span class="fr upd">${T("checked_d",{d:g.checked})}</span></div></a>`).join(""):`<div class="empty"><span class="em">👥</span><b>${T("empty")}</b><div>${T("grp_empty")}</div></div>`}
+  <div class=foot>${T("grp_foot")}</div>`;
+  document.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{c.city=b.dataset.c;hap();SCREENS.groups(c)});
+  document.querySelectorAll("[data-u]").forEach(a=>a.onclick=e=>{e.preventDefault();open(a.dataset.u)})},
+grants(){const draw=(q="")=>{const f=STATIC.grants.filter(g=>!q||(g.name[lang]+g.org).toLowerCase().includes(q.toLowerCase()));
+  document.getElementById("res").innerHTML=(f.length?f.map(g=>`<a class="item" href="#" data-u="${esc(g.url)}"><b>${esc(g.name[lang])}</b><div class="m">${esc(g.org)} · ${esc(g.win[lang])}</div>${g.level.map(l=>`<span class="tag">${esc(l)}</span>`).join("")}</a>`).join(""):`<div class="empty"><span class="em">🔍</span>${T("empty")}</div>`)
+   +`<h3>${T("uni_g")}</h3>`+STATIC.uniGrants.filter(g=>!q||g.org.toLowerCase().includes(q.toLowerCase())).map(g=>`<a class="item" href="#" data-u="${esc(g.url)}"><b>${esc(g.org)}</b><div class="m">TOPIK · GPA</div></a>`).join("")+`<div class="note">${T("legal")} · ${STATIC.checked}</div>`;
+  document.querySelectorAll("#res [data-u]").forEach(a=>a.onclick=e=>{e.preventDefault();open(a.dataset.u)})};
+  M().innerHTML=`<div class="search">🔎<input id="q" type="search" placeholder="${T("search")}"></div><div id="res"></div>`;document.getElementById("q").oninput=e=>draw(e.target.value);draw()},
+exams(){const today=new Date(Date.now()+9*3600e3).toISOString().slice(0,10),ss=STATIC.topik.sessions.filter(s=>s.test>=today).slice(0,5),fd=d=>d?new Intl.DateTimeFormat(LOC[lang],{day:"numeric",month:"short"}).format(new Date(d)):"—";
+  M().innerHTML=`<h3>${T("topik_next")}</h3>${ss.length?ss.map(s=>`<div class="item"><b>TOPIK ${s.type} #${s.n}${s.expected?" *":""}</b><div class="m">${T("reg")}: ${fd(s.reg[0])}–${fd(s.reg[1])}${s.reg[1]<today?" ✓":""}</div><div class="m">${T("test")}: <b style="display:inline">${fd(s.test)}</b> · ${T("result")}: ${fd(s.result)}</div></div>`).join(""):`<div class="empty"><span class="em">📅</span>${T("empty")}</div>`}
+  <div class="note">${T("fee")}: TOPIK I ₩${STATIC.topik.fee.topik1.toLocaleString()} · TOPIK II ₩${STATIC.topik.fee.topik2.toLocaleString()}</div>
+  <a class="btn" href="#" data-u="${STATIC.topik.url}">topik.go.kr</a>
+  <h3>${T("kiip")}</h3><div class="item"><div class="m">${T("kiip_t")}</div></div><a class="btn sec" href="#" data-u="${STATIC.kiip.url}">socinet.go.kr</a>
+  <h3>${T("eps")}</h3><a class="btn sec" href="#" data-u="${STATIC.eps.topik_url}">epstopik.hrdkorea.or.kr</a><div class="note">${T("legal")} · ${STATIC.checked}</div>`;
+  document.querySelectorAll("[data-u]").forEach(a=>a.onclick=e=>{e.preventDefault();open(a.dataset.u)})},
+ai(){M().innerHTML=`<div class="card" style="text-align:center"><div style="font-size:52px">🤖</div><h2>${T("ai_h")}</h2><div>${T("ai_t")}</div><a class="btn" href="#" id="aib">${T("ai_b")}</a><div class="note">${T("ai_n")}</div></div>`;
+  document.getElementById("aib").onclick=e=>{e.preventDefault();open(`https://t.me/${BOT}`);tg?.close?.()}},
+qibla(){const w=where(),b=Math.round(bearing(w.ll[0],w.ll[1])),km=Math.round(hav(w.ll[0],w.ll[1],KAABA[0],KAABA[1]));
+  M().innerHTML=`<div class="card" style="text-align:center"><h2>${T("qibla_h")}</h2><div class="note" style="margin:0">${T("qibla_t")}</div>
+  <div class="compass"><div class="dial" id="dial"><span style="top:8px">N</span><span style="bottom:8px">S</span><span style="top:50%;left:14px;transform:translateY(-50%)">W</span><span style="top:50%;left:auto;right:14px;transform:translateY(-50%)">E</span><div class="needle" style="transform:rotate(${b}deg)"></div></div></div>
+  <b>${T("qibla_bearing",{b})}</b><div class="note">📍 ${esc(w.name)} · ${T("dist_mecca",{km:km.toLocaleString()})}</div><button class="btn" id="cmp">${T("qibla_start")}</button><div class="note" id="cmpn"></div></div>`;
+  document.getElementById("cmp").onclick=async()=>{let got=false;const on=e=>{const h=e.webkitCompassHeading??(e.absolute&&e.alpha!=null?360-e.alpha:null);if(h==null)return;got=true;document.getElementById("dial")&&(document.getElementById("dial").style.transform=`rotate(${-h}deg)`)};
+    try{if(typeof DeviceOrientationEvent!=="undefined"&&DeviceOrientationEvent.requestPermission&&(await DeviceOrientationEvent.requestPermission())!=="granted")throw 0;addEventListener("deviceorientationabsolute",on);addEventListener("deviceorientation",on)}catch{}
+    setTimeout(()=>{if(!got&&document.getElementById("cmpn"))document.getElementById("cmpn").textContent=T("qibla_nocomp",{b})},2500)}},
+links(){const L=[["☎️","1345","Immigration Contact Center (20+ languages)","tel:1345"],["🛂","HiKorea","hikorea.go.kr — visa, ARC, extensions","https://www.hikorea.go.kr"],["💼","Work24","work24.go.kr — official job portal","https://www.work24.go.kr"],["🏭","EPS","eps.go.kr — E-9 employment permit","https://www.eps.go.kr"],["📚","Socinet (KIIP)","socinet.go.kr","https://www.socinet.go.kr"],["📝","TOPIK","topik.go.kr","https://www.topik.go.kr"],["⚖️","1350","Ministry of Employment & Labor (unpaid wages)","tel:1350"],["🏥","1339","Medical / disease info (KDCA)","tel:1339"],["🚓","112 / 🚑 119","Police / fire & ambulance","tel:112"],["🤝","1365","Volunteer portal","https://www.1365.go.kr"],["🌏","Danuri 1577-1366","Multicultural family helpline","tel:15771366"]];
+  M().innerHTML=`<div class="warnbox">⚠️ ${T("legal")}</div>`+L.map(([e,n,d,u])=>`<a class="item" href="#" data-u="${u}"><b>${e} ${esc(n)}</b><div class="m">${esc(d)}</div></a>`).join("")+`<div class="note">${STATIC.checked}</div>`;
+  document.querySelectorAll("[data-u]").forEach(a=>a.onclick=e=>{e.preventDefault();a.dataset.u.startsWith("tel:")?location.href=a.dataset.u:open(a.dataset.u)})},
+saved(){if(!ME)return M().innerHTML=errBox(API_ERR||{code:"offline"});const s=ME.saved||[];
+  M().innerHTML=s.length?s.map(x=>`<div class="item"><b>⭐ ${esc(x.label||x.q)}</b><div class="m">${x.alerts?"🔔 "+T("alerts_on"):"🔕 "+T("alerts_off")} · ${new Date(x.ts*1000).toLocaleDateString(LOC[lang])}</div></div>`).join("")+`<a class="btn sec" href="#" id="ob">${T("open_bot")}</a>`:`<div class="empty"><span class="em">⭐</span><b>${T("saved_e")}</b><div>${T("saved_et")}</div></div><a class="btn" href="#" id="ob">${T("open_bot")}</a>`;
+  document.getElementById("ob").onclick=e=>{e.preventDefault();open(`https://t.me/${BOT}`)}},
+profile(){const p=ME?.profile;
+  M().innerHTML=`<h3>${T("prof_h")}</h3><div class="card">${p?[["visa",p.visa],["region",ME.profile.place||p.prov],["lng",p.lang],["korean",p.korean!=null?"TOPIK "+p.korean:null]].map(([k,v])=>`<div class="kv"><span>${T(k)}</span><b>${esc(v||"—")}</b></div>`).join(""):`<div class="empty" style="padding:16px">${ME?T("noprof"):T("offline")}</div>`}</div>
+  <a class="btn" href="#" id="eb">${T("edit_bot")}</a>
+  <h3>${T("settings")}</h3><div class="card"><div class="kv"><span>${T("lng")}</span><b>${lang.toUpperCase()}</b></div><div class="kv"><span>${T("theme")}</span><b>${T(theme)}</b></div><div class="kv"><span>${T("method")}</span><b>${esc(METHODS[PS.method].n)}</b></div><div class="kv"><span>${T("asrm")}</span><b>${T(PS.asr)}</b></div></div>
+  <button class="btn sec" id="mb">${T("method")}</button>
+  <h3>${T("a11y")}</h3><div class="card"><div class="kv"><span>${T("tsize")}</span><div class="seg" role="radiogroup" aria-label="${T("tsize")}">${["S","M","L","XL"].map(z=>`<span role="radio" tabindex="0" aria-checked="${TS===z}" class="${TS===z?"on":""}" data-ts="${z}">${z}</span>`).join("")}</div></div><div class="kv"><span>${T("hc")}</span><div class="seg" role="radiogroup" aria-label="${T("hc")}">${[[1,"on"],[0,"off"]].map(([v,l])=>`<span role="radio" tabindex="0" aria-checked="${+HC===v}" class="${+HC===v?"on":""}" data-hc="${v}">${T(l)}</span>`).join("")}</div></div><div class="kv"><span>${T("listen")}</span>${say(T("prof_h")+". "+T("a11y"))||"—"}</div></div>`;
+  document.getElementById("eb").onclick=e=>{e.preventDefault();open(`https://t.me/${BOT}?start=settings`)};document.getElementById("mb").onclick=methodPicker;
+  document.querySelectorAll("[data-ts]").forEach(b=>b.onclick=()=>{TS=b.dataset.ts;LS.s("ts",TS);render()});document.querySelectorAll("[data-hc]").forEach(b=>b.onclick=()=>{HC=b.dataset.hc==="1";LS.s("hc",HC?"1":"0");render()});bindSay(M())},
+about(){M().innerHTML=`<div class="card" style="text-align:center"><div class="logo" style="width:64px;height:64px;margin:0 auto;font-size:22px;border-radius:20px">MK</div><h2 style="margin-top:12px">${T("about_h")}</h2><div>${T("about_t")}</div>
+  <div class="kv" style="margin-top:12px"><span>${T("owner")}</span><b>Mehnatkash</b></div><div class="kv"><span>📞</span><b>010-0000-0000</b></div><div class="kv"><span>✈️</span><b>@${OWNER}</b></div>
+  <a class="btn" href="tel:${OWNER_TEL}">📞 ${T("call")}</a><a class="btn sec" href="#" id="wb">✈️ ${T("write")}</a><div class="note">${T("never")}</div></div>`;
+  document.getElementById("wb").onclick=e=>{e.preventDefault();open(`https://t.me/${OWNER}`)}},
+async admin(){if(!ME?.admin)return M().innerHTML=errBox({code:"forbidden"});M().innerHTML=`<div class="empty">${T("loading")}</div>`;
+  try{const a=await api("admin"),hrs=ts=>(a.now-ts)/3600,age=ts=>{const h=hrs(ts);return h<48?T("ago",{h:Math.max(0,Math.round(h))}):T("agod",{d:Math.round(h/24)})},cls=(ok,ts)=>!ok?"err":hrs(ts)<26?"ok":"stale",pill=(ok,ts)=>{const c=cls(ok,ts);return `<span class="pill ${c}"><i></i>${c==="ok"?"OK":c==="err"?"Error":"Stale"}</span>`};
+  const KI={job:"jobs",intern:"intern",volunteer:"vol",social:"links"},cnt={ok:0,stale:0,err:0},stTs=Date.parse(STATIC.checked)/1000;
+  const rows=[...a.kinds.map(k=>({n:T(k.kind==="job"?"jobs":k.kind==="social"?"social":k.kind),k:KI[k.kind]||"links",s:`${age(k.last)} · ${T("listings",{n:k.n.toLocaleString()})}`,ok:1,ts:k.last})),
+    {n:T("halal")+" / "+T("mosques_s"),k:"halal",s:"2026-10-20 · "+T("static_d"),ok:1,ts:a.now},{n:T("grants")+" / "+T("exams"),k:"exams",s:STATIC.checked+" · "+T("static_d"),ok:1,ts:a.now-(a.now-stTs>7*86400?100*3600:0)}];
+  rows.forEach(r=>cnt[cls(r.ok,r.ts)]++);
+  const st=[[T("adm_users"),a.stats.users],[T("adm_dau"),a.stats.dau],[T("adm_wau"),a.stats.wau],[T("adm_saved"),a.stats.saved],[T("adm_halal"),a.stats.halal_views??"—",a.stats.halal_views==null?T("nt"):""],[T("jobs"),(a.kinds.find(k=>k.kind==="job")?.n||0).toLocaleString()]];
+  M().innerHTML=`<div class=stats>${st.map(([n,v,x])=>`<div class=st><span>${esc(n)}</span><b>${esc(v)}</b>${x?`<span style="font-size:11px">${esc(x)}</span>`:""}</div>`).join("")}</div>
+  <div class=sect><b>${T("adm_fresh")}</b><span>${cnt.ok} ok · ${cnt.stale} stale · ${cnt.err} error</span></div><div class=list>${rows.map(r=>`<div class=li><div class=lic>${ic(I[r.k],20)}</div><div class=lt><b>${esc(r.n)}</b><small>${esc(r.s)}</small></div>${pill(r.ok,r.ts)}</div>`).join("")}</div>
+  <div class=sect><b>${T("adm_runs")}</b><span>${a.runs.length}</span></div><div class=list>${a.runs.slice(0,12).map(r=>`<div class=li><div class=lt><b style="font-size:14px">${esc(r.source)} · ${esc(r.task)}</b><small>${age(r.ts)}${r.n!=null?" · "+r.n:""}${r.error?" · "+esc(r.error):""}</small></div>${pill(r.ok,r.ts)}</div>`).join("")}</div>
+  <div class=sect><b>${T("adm_flags")}</b></div><div class=list>${Object.entries(a.flags).map(([k,v])=>`<div class=li><div class=lt><b style="font-size:13.5px">${esc(k)}</b></div><span class="pill ${v==="true"?"ok":"stale"}"><i></i>${esc(v??"—")}</span></div>`).join("")}</div>
+  <div class=sect><b>${T("adm_bc")}</b></div>${a.channel?`<a class="btn sec" href="#" id="chb">t.me/c/${esc(a.channel)}</a>`:"<div class=card>—</div>"}<div class=foot>${T("adm_ro")}</div>`;
+  document.getElementById("chb")&&(document.getElementById("chb").onclick=e=>{e.preventDefault();open(`https://t.me/c/${a.channel}`)})}catch(e){M().innerHTML=errBox(e)}}};
+let API_ERR=null;
+async function load(c){const box=document.getElementById("res");if(!box)return;if(!c.items)box.innerHTML=`<div class="empty">${T("loading")}</div>`;
+  try{const off=c.items?c.next||0:0,j=await api(`list?kind=${c.kind}&q=${encodeURIComponent(c.q)}&prov=${c.prov}&emp=${c.emp}&visa=${c.visa||""}&offset=${off}`);c.items=(c.items||[]).concat(j.items);c.next=j.next;c.done=!j.more;if(cur()===c)draw(c)}catch(e){box.innerHTML=errBox(e)}}
+const COLS=["#7A3CF5","#F2533D","#14B88A","#FFB020","#2F7BFF","#C2378F"];
+const initials=s=>{s=String(s||"?").replace(/\(주\)|㈜|주식회사|\(유\)/g," ").trim();const w=s.split(/\s+/).filter(Boolean);return (w.length>1?w[0][0]+w[1][0]:s.slice(0,2)).toUpperCase()};
+function draw(c){const box=document.getElementById("res");if(!box)return;const now=Date.now()/1000;
+  box.innerHTML=c.items.length?c.items.map((l,i)=>{const h=(now-(l.first_seen||l.last_seen))/3600,isNew=h<24,col=COLS[[...String(l.company||l.title)].reduce((a,ch)=>a+ch.charCodeAt(0),0)%COLS.length];
+   const vis=(()=>{try{const v=JSON.parse(l.visas||"[]");return v.length?v.slice(0,2).join(" / "):""}catch{return ""}})();
+   return `<a class=jc href="#" data-i="${i}"><div class=r1><div class=logo style="background:linear-gradient(145deg,${col},${col}AA)" aria-hidden="true">${esc(initials(l.company||l.title))}</div><div style="flex:1;min-width:0"><h5>${esc(l.title)}</h5><div class=co>${esc([l.company,l.place].filter(Boolean).join(" · "))}</div></div>${say([l.title,l.company,l.place,l.pay_text].filter(Boolean).join(". "))}</div>
+   <div class=tags>${l.pay_text?`<span class="tg pay">${esc(l.pay_text)}</span>`:""}${vis?`<span class="tg visa">${esc(vis)}</span>`:""}${l.emp?`<span class=tg>${esc(T(l.emp))}</span>`:""}${l.deadline?`<span class=tg>⏳ ${esc(l.deadline.slice(5))}</span>`:""}<span class="fr ${isNew?"new":"upd"}">${isNew?"<i></i>"+T("fresh_h",{h:Math.max(1,Math.round(h))}):T("upd_d",{d:Math.max(1,Math.round(h/24))})}</span></div></a>`}).join("")+(c.done?"":`<button class="chip more" id="mr">${T("more")}</button>`)
+   :`<div class="empty"><span class="em">🔍</span><b>${T("empty")}</b><div>${T("empty_h")}</div></div>`;
+  bindSay(box);box.querySelectorAll("[data-i]").forEach(a=>a.onclick=e=>{e.preventDefault();open(c.items[+a.dataset.i].url)});
+  document.getElementById("mr")&&(document.getElementById("mr").onclick=()=>load(c))}
+/*__STUDENTS__*/
+document.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches?.("[role=button],[role=tab]")){e.preventDefault();e.target.click()}});
+render();
+api("me").then(j=>{ME=j;if(!qs.get("lang")&&!LS.g("lang")&&j.profile?.lang&&LANGS.includes(j.profile.lang))lang=j.profile.lang;render();
+  const c=document.getElementById("jobcnt");}).catch(e=>{API_ERR=e});
+</script></body></html>

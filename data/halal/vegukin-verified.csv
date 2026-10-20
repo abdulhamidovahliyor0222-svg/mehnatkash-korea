@@ -1,0 +1,144 @@
+﻿lead_name,kind,duplicate_of,name,city,district,address_ko,lat,lng,coord_source,status,source_url,last_checked
+BSJ Chicken (Korean),food,,BSJ CHICKEN & WOK 명동,Seoul,중구,"서울특별시 중구 명동9길 7 1,2층",37.564242,126.984876,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=wEjJThKicXeZ (open_status: 영업 중),2026-10-20
+Uygur Restaurant,food,,Uygur Restaurant,Seoul,중구,"서울 중구 명동8가길 48, 3층",37.561730,126.987859,Photon/OSM geocode of address_ko (house-number match),unconfirmed,,2026-10-20
+Fortuna,food,Fortune / 파르투내레스토랑 동대문,파르투내레스토랑 동대문,Seoul,중구,"서울특별시 중구 마른내로 154 1,2층",,,,,existing: agee-halal-deep.csv: KTO Muslim friendly,2026-10-20
+Atlas,food,,Atlas,Seoul,중구,서울시 중구 광희동1가 108-1,37.564940,127.004420,"Nominatim geocode of ""서울시 중구 광희동1가 108-1"" (district)",unconfirmed,,2026-10-20
+Star Samarqand,food,,Star Samarqand,Seoul,중구,서울 중구 을지로42길 14 1층 (을지로6가),37.565213,127.005493,Photon/OSM geocode of address_ko (house-number match),unconfirmed,,2026-10-20
+Tashkent kebab oshxonasi,food,,Tashkent kebab oshxonasi,Seoul,중구,서울 중구 을지로42길 8 1층 (을지로6가),37.567403,127.007454,Photon/OSM geocode of address_ko (house-number match),unconfirmed,,2026-10-20
+Tandor,food,,Tandor,Seoul,중구,서울 중구 을지로42길 15,37.564978,127.005634,Photon/OSM geocode of address_ko (house-number match),unconfirmed,,2026-10-20
+Taksim kebab oshxonasi,food,,탁심 케밥 이태원,Seoul,용산구,서울특별시 용산구 이태원로 176-1 1층 TAKSIM KEBAB,37.534313,126.993564,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=NHKjEoYqGMlE (open_status: 영업 중),2026-10-20
+Petra (Arab oshxonasi),food,,Petra 이태원,Seoul,용산구,서울특별시 용산구 녹사평대로40길 33 2층,37.534686,126.987713,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=MNonYJykvjkQ (open_status: 영업 중),2026-10-20
+Hoji bobo restorani,food,,호지보보 이태원,Seoul,용산구,서울특별시 용산구 이태원로 140-1 3층,37.533975,126.989457,Diningcode listing,self-declared,https://www.diningcode.com/profile.php?rid=RoK4Y6uJtp2c (open_status: 영업 중),2026-10-20
+Sultan kebab oshxonasi,food,,술탄 케밥 이태원,Seoul,용산구,서울특별시 용산구 보광로 126,37.533996,126.994194,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=Gi9Umk5YXnlj (open_status: 영업 중),2026-10-20
+Kervan turk oshxonasi,food,Kervan (Itaewon Branch) / 케르반 레스토랑 이태원,케르반 레스토랑 이태원,Seoul,용산구,서울특별시 용산구 이태원로 192 1층,,,,,existing: agee-halal-deep.csv: KTO halal-certified,2026-10-20
+Troy,food,,트로이 이태원,Seoul,용산구,서울특별시 용산구 보광로 125 트로이 TROY,37.533907,126.994001,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=gAPtzYq1BBRF (open_status: 영업 중),2026-10-20
+Mersin Kebab Tantuni,food,,메르신케밥 해방촌,Seoul,용산구,서울특별시 용산구 신흥로 84 1층,37.545572,126.985988,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=j7EMvOD5grWi (open_status: 마지막 주문 마감),2026-10-20
+Adana Kebab,food,,Adana Kebab,Seoul,성동구,서울특별시 성동구 마조로 17,37.559556,127.040470,Photon/OSM geocode of address_ko (house-number match),unconfirmed,,2026-10-20
+Adana Kebab,food,,아다나케밥 본점,Seoul,성북구,서울특별시 성북구 개운사길 31,37.587798,127.029165,Diningcode listing,self-declared,https://www.diningcode.com/profile.php?rid=DPQ05zVYhZqN (open_status: 영업 중),2026-10-20
+Gold Kebab,food,,골드케밥 외대,Seoul,동대문구,서울특별시 동대문구 휘경로 12,37.595882,127.061291,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=xT4PjGmZu7gp (open_status: 확인필요),2026-10-20
+Vodiy,food,,Vodiy,Busan,부산진구,"부산광역시 부산진구 부전동 405-41, 1층",35.156999,129.058582,"Nominatim geocode of ""부산광역시 부산진구 부전동 405-41"" (district)",unconfirmed,,2026-10-20
+Turkish Kebab,food,Turkish Kebab Gwangan (Halal) / unverified,Turkish Kebab Gwangan (Halal),Busan,Suyeong-gu,"unverified (EN: 60 Gwangan-ro 61beon-gil, Suyeong-gu, Busan, South Korea)",,,,,existing: agee-halal-deep.csv: self-declared (Halal Navi),2026-10-20
+Hello India,food,,Hello India,Busan,남구,부산 남구 용소로8번길 6,35.136565,129.099953,Photon/OSM geocode of address_ko (house-number match),unconfirmed,,2026-10-20
+Asl Kebab,food,ASL Kebab (아슬케밥),ASL Kebab (아슬케밥),Busan,Nam-gu (Daeyeon),부산광역시 남구 용소로28번길 10,,,,,existing: places-final.csv: unknown,2026-10-20
+Ayla Kebab,food,unverified / 아일라케밥,아일라케밥,Busan,남구,부산광역시 남구 용소로28번길 8 1층,,,,,existing: agee-halal-deep.csv: directory: Diningcode halal tag,2026-10-20
+Qadrdonlar,food,,Qadrdonlar,Busan,남구,부산 남구 대연동 511-1,35.134382,129.093840,"Nominatim geocode of ""부산 남구 대연동"" (district)",unconfirmed,,2026-10-20
+Kaymak Cafe,food,,Kaymak Cafe,Busan,금정구,부산광역시 금정구 수림로71번길 43,35.242900,129.092600,"Photon geocode of ""부산광역시 금정구 수림로71번길"" (street)",unconfirmed,,2026-10-20
+Mr. Bilo Fast Food,food,,미스터비로 김해,Gimhae,,경상남도 김해시 분성로 337,35.233734,128.882855,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=AQ30dpbe4HUl (open_status: 확인필요),2026-10-20
+Otash Qassob,food,,Otash Qassob,Gimhae,,경남 김해시 서상동 94-12,35.234290,128.880610,"Nominatim geocode of ""경남 김해시 서상동"" (district)",unconfirmed,,2026-10-20
+Chayhana,food,Samarikant Chaykhana (Samarkand) / 사마리칸트차이하나 김해,사마리칸트차이하나 김해,Gimhae,김해시,경상남도 김해시 분성로335번길 3,,,,,existing: agee-halal-deep.csv: self-declared,2026-10-20
+Urgut Osh Markazi,food,,Urgut Osh Markazi,Gimhae,,경상남도 김해시 분성로335번길 5,35.235832,128.882597,"Photon/OSM geocode of address_ko (street-level only, approximate)",unconfirmed,,2026-10-20
+Milliy somsa,food,,밀리언솜사하우스 김해,Gimhae,,경상남도 김해시 분성로 345-25,35.234977,128.883514,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=3YN3xcyVRM1l (open_status: 확인필요),2026-10-20
+Turkiston oshxonasi,food,,Turkiston oshxonasi,Gimhae,,경남 김해시 분성로335번길 12-1 2층 (동상동),35.235858,128.882250,"Nominatim geocode of ""경남 김해시 분성로335번길 12-1"" (street)",unconfirmed,,2026-10-20
+Jamol Market Somsaxonasi,food,,Jamol Market Somsaxonasi,Gimhae,,경남 김해시 분성로335번길 12-1,35.235858,128.882250,"Nominatim geocode of ""경남 김해시 분성로335번길 12-1"" (street)",unconfirmed,,2026-10-20
+Rayhon oshxonasi,food,,RAYHON 안산,Ansan,상록구,경기도 안산시 상록구 학사1길 2,37.300615,126.840487,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=T889UyVYjYl9 (open_status: 확인필요),2026-10-20
+Rayyan oshxonasi,food,,Rayyan oshxonasi,Ansan,상록구,경기도 안산시 상록구 서암로3길 7,37.302467,126.850599,Photon/OSM geocode of address_ko (house-number match),unconfirmed,,2026-10-20
+Lagman House,food,,락만하우스 안산본점,Ansan,상록구,경기도 안산시 상록구 석호공원로 77,37.301542,126.851862,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=DXq1IiazgZI7 (open_status: 확인필요),2026-10-20
+Tashkent city oshxonasi,food,,Tashkent city oshxonasi,Ansan,단원구,경기 안산시 단원구 원곡동 748-7,37.331180,126.794722,"Photon geocode of ""경기 안산시 단원구 원곡동 748-7"" (district)",unconfirmed,,2026-10-20
+Troy Kebab,food,,트로이케밥 안산,Ansan,단원구,경기도 안산시 단원구 다문화길 13 101호,37.329406,126.790091,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=A5eMipWuh5ei (open_status: 영업 중),2026-10-20
+Samarqand oshxonasi,food,,후르셰다사마르칸트 안산,Ansan,단원구,경기도 안산시 단원구 다문화2길 3,37.329035,126.789631,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=uDDgfeNhZSQ1 (open_status: 영업 중),2026-10-20
+Al-Fayz oshxonasi (address in Siheung),food,,알파이즈 정왕동,Ansan,,경기도 시흥시 정왕천로355번길 62 2층,37.343856,126.742784,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=AB12JnKebamc (open_status: 영업 중),2026-10-20
+Chayxana oshxonasi,food,,차이하나 인천연수구,Incheon,연수구,인천광역시 연수구 함박로 76 1층,37.425280,126.685659,Diningcode listing,self-declared,https://www.diningcode.com/profile.php?rid=I4mI1a3WuGpG (open_status: 영업 중),2026-10-20
+Kebab house oshxonasi,food,,케밥하우스 인천연수구,Incheon,연수구,인천광역시 연수구 함박로 63,37.425618,126.684382,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=esd3oDqHqL3q (open_status: 오늘 휴무),2026-10-20
+Salom kafesi,food,Salom (살롬),Salom (살롬),Incheon,Yeonsu-gu (Hambak Village),인천광역시 연수구 함박로 72 1층 102호,,,,,existing: places-final.csv: unknown,2026-10-20
+Karavan oshxonasi,food,,Karavan oshxonasi,Incheon,연수구,인천 연수구 함박로 60-1 1층 (연수동),37.423751,126.678237,"Photon geocode of ""인천 연수구 함박로 60-1"" (street)",unconfirmed,,2026-10-20
+Shosh restarani,food,,Shosh restarani,Incheon,연수구,인천 연수구 함박로92번길 4,37.424477,126.684737,"Photon/OSM geocode of address_ko (street-level only, approximate)",unconfirmed,,2026-10-20
+Baraka oshxonasi,food,,Baraka oshxonasi,Incheon,연수구,인천 연수구 함박로 49-1,37.423751,126.678237,"Photon geocode of ""인천 연수구 함박로 49-1"" (street)",unconfirmed,,2026-10-20
+Vodiy somsa somsaxonasi,food,,Vodiy somsa somsaxonasi,Incheon,연수구,인천 연수구 함박로 41,37.425649,126.682675,"Nominatim geocode of ""인천 연수구 함박로 41"" (street)",unconfirmed,,2026-10-20
+Istanbul Kebab,food,,Istanbul Kebab,Hwaseong,만세구,경기도 화성시 만세구 남양읍 남양성지로 139-1,37.211796,126.823780,"Photon/OSM geocode of address_ko (street-level only, approximate)",unconfirmed,,2026-10-20
+Fortuna,food,,파르투내레스토랑 남양,Hwaseong,,경기 화성시 만세구 남양읍 남양시장로 88,37.209977,126.818946,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=lDi888TmbFxy (open_status: 확인필요),2026-10-20
+Kavsar,food,,Kavsar,Hwaseong,,경기 화성시 남양읍 남양시장로66번길 9-3,37.208483,126.816836,"Nominatim geocode of ""경기 화성시 남양읍 남양시장로66번길 9-3"" (street)",unconfirmed,,2026-10-20
+O'zbek choyxona,food,,O'zbek choyxona,Hwaseong,,경기 화성시 남양읍 남양시장로55번길 37,37.209827,126.817063,"Photon/OSM geocode of address_ko (street-level only, approximate)",unconfirmed,,2026-10-20
+Turkiston restarant,food,,Turkiston restarant,Hwaseong,,경기 화성시 향남읍 3.1만세로 1109-3 3층 302호,,,,unconfirmed,,2026-10-20
+Kosonsoy,food,,Kosonsoy,Hwaseong,,경기도 화성시 향남읍 3.1만세로 1126 2F,,,,unconfirmed,,2026-10-20
+Halal Food,food,,Halal Food,Hwaseong,,경기 화성시 향남읍 평리 35-14,37.129402,126.932517,"Photon geocode of ""경기 화성시 향남읍 평리"" (district)",unconfirmed,,2026-10-20
+Al-Baraka,food,,Al-Baraka,Suwon,영통구,경기 수원시 영통구 매여울로61번길 17,37.273694,127.043442,"Photon/OSM geocode of address_ko (street-level only, approximate)",unconfirmed,,2026-10-20
+Ixlos Halal Foods,food,,이흐로시인터네셔널 수원,Suwon,영통구,경기도 수원시 영통구 매여울로 58,37.273057,127.044451,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=lv49yRCyvAAU (open_status: 확인필요),2026-10-20
+The Kebab,food,,더케밥 아주대,Suwon,영통구,경기도 수원시 영통구 아주로 10-1 1층,37.275677,127.044162,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=hKGagTxf9CG5 (open_status: 영업 중),2026-10-20
+YD Kebab House,food,unverified / YD 케밥하우스,YD 케밥하우스,Suwon,팔달구,경기도 수원시 팔달구 매산로 51 동일트루빌 107호,,,,,existing: agee-halal-deep.csv: directory: Diningcode halal tag,2026-10-20
+Efendi Kebab,food,,Efendi Kebab,Suwon,팔달구,경기 수원시 팔달구 아주로 37,37.278211,127.043562,Photon/OSM geocode of address_ko (house-number match),unconfirmed,,2026-10-20
+Istanbul Kebab,food,,이스탄불케밥804 수원역,Suwon,팔달구,경기도 수원시 팔달구 매산로 7 2층,37.267203,127.002276,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=JlZaa4THfGlY (open_status: 확인필요),2026-10-20
+Troy Kebab,food,unverified / 트로이케밥,트로이케밥,Suwon,영통구,경기도 수원시 영통구 덕영대로 1689 102호,,,,,existing: agee-halal-deep.csv: directory: Diningcode halal tag,2026-10-20
+Afiya Halal Restaurant,food,unverified / 아피야 할랄레스토랑,아피야 할랄레스토랑,Daejeon,유성구,대전 유성구 대학로 169,,,,,existing: agee-halal-deep.csv: directory: Diningcode halal tag,2026-10-20
+KAIST student cafeteria,food,unverified / 풀빛마루,풀빛마루,Daejeon,유성구,대전광역시 유성구 대학로 291 N12 1층,,,,,existing: agee-halal-deep.csv: directory: Diningcode halal tag,2026-10-20
+Ansor,food,unverified / 안써르,안써르,Daejeon,유성구,대전광역시 유성구 대학로141번길 18 지상1층,,,,,existing: agee-halal-deep.csv: directory: Diningcode halal tag,2026-10-20
+Turkiye Kebab,food,unverified / 튀르키예 케밥,튀르키예 케밥,Daejeon,중구,대전광역시 중구 대종로488번길 46 1층,,,,,existing: agee-halal-deep.csv: directory: Diningcode halal tag,2026-10-20
+Fergana,food,,페르가나 대전역,Daejeon,동구,대전광역시 동구 대전로 770,36.328564,127.434351,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=paj3006NJnUy (open_status: 확인필요),2026-10-20
+Turon oshxonasi,food,,Turon oshxonasi,Daejeon,동구,대전 동구 동대전로131번길 22,36.334726,127.445010,"Photon/OSM geocode of address_ko (street-level only, approximate)",unconfirmed,,2026-10-20
+Medina Chayhana,food,,Medina Chayhana,Daejeon,동구,대전 동구 대동로 4 2층,36.333319,127.448244,"Photon/OSM geocode of address_ko (street-level only, approximate)",unconfirmed,,2026-10-20
+Mr. Istanbul Kebab,food,,Mr. Istanbul Kebab,Daegu,중구,대구광역시 중구 동성로6길 72,35.868481,128.595436,"Photon/OSM geocode of address_ko (street-level only, approximate)",unconfirmed,,2026-10-20
+Toshkent,food,,타슈켄트 대구서구,Daegu,대구,대구광역시 서구 서대구로 296-1,35.884208,128.556872,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=QAb9HaBkWY7T (open_status: 확인필요),2026-10-20
+Kebab King,food,,Kebab King,Daegu,대구,대구 서구 서대구로 300,35.884188,128.556330,"Photon/OSM geocode of address_ko (street-level only, approximate)",unconfirmed,,2026-10-20
+Uzbekistan oshxonasi,food,,Uzbekistan oshxonasi,Daegu,대구,대구 서구 서대구로63길 1 (비산동),35.888436,128.556159,"Photon/OSM geocode of address_ko (street-level only, approximate)",unconfirmed,,2026-10-20
+Sevinch oshxonasi,food,,Sevinch oshxonasi,Daegu,대구,대구 달서구 서당로7길 16,35.854523,128.493383,"Photon/OSM geocode of address_ko (street-level only, approximate)",unconfirmed,,2026-10-20
+Al Said restarani,food,ALSAID (ALSAID),ALSAID (ALSAID),Daegu,Dalseo-gu,대구광역시 달서구 계대동문로 10,,,,,existing: places-final.csv: unknown,2026-10-20
+Mimi Indian Pakistan Restaurant,food,,Mimi Indian Pakistan Restaurant,Daegu,달서구,대구광역시 달서구 서당로9길 47,35.856631,128.494889,"Photon/OSM geocode of address_ko (street-level only, approximate)",unconfirmed,,2026-10-20
+Rijal,food,,Rijal,Gwangju,,경기도 광주시 역동26-20,37.414541,127.262342,"Photon geocode of ""경기도 광주시 역동26-20"" (district)",unconfirmed,,2026-10-20
+Anhor oshxonasi,food,,안허르 경기광주,Gwangju,,경기도 광주시 역동로 23,37.405460,127.258645,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=rCn4l0xJEYvb (open_status: 확인필요),2026-10-20
+Muslima,food,,무슬리마 경기광주,Gwangju,,경기도 광주시 역동로34번길 6,37.405201,127.257636,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=LbbHvcN0nKbX (open_status: 확인필요),2026-10-20
+Marvarid Restaurant,food,,MARVARID 경기광주,Gwangju,,경기도 광주시 역동로 47,37.404033,127.256516,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=A78pAwAr3QZP (open_status: 확인필요),2026-10-20
+Bek's Kebab,food,unverified / 벡스케밥,벡스케밥,Seongnam,수정구,경기도 성남시 수정구 성남대로1250번길 5-2 1층 102호,,,,,existing: agee-halal-deep.csv: directory: Diningcode halal tag,2026-10-20
+Muslima Cafe,food,,Muslima Cafe,Seongnam,수정구,"경기 성남시 수정구 성남대로 1334, 2층",37.442062,127.126707,"Photon/OSM geocode of address_ko (street-level only, approximate)",unconfirmed,,2026-10-20
+Mazza Milliy Taomlari,food,,MAZZA 곤지암,Gwangju,,경기도 광주시 경충대로 617 1층,37.350134,127.340167,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=YXenWQ1eSdft (open_status: 영업 중),2026-10-20
+Uzbek Diyor,food,,우즈벡디여르 울산동구,Ulsan,동구,울산광역시 동구 문현로 36 1층,35.485265,129.413520,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=OutfTu1Ey8lU (open_status: 영업 중),2026-10-20
+Navro'z oshxonasi,food,,나부르즈 울산동구,Ulsan,동구,울산광역시 동구 문현로 79 1층 1호,35.481701,129.411633,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=4YW4tDPfpimO (open_status: 확인필요),2026-10-20
+Baraka,food,,Baraka,Ulsan,동구,울산광역시 동구 방어진순환도로 833,35.503402,129.429326,"Photon/OSM geocode of address_ko (street-level only, approximate)",unconfirmed,,2026-10-20
+Central Cafe,food,,Central Cafe,Ulsan,동구,울산광역시 동구 전하동 668-21,35.504666,129.417011,"Photon geocode of ""울산광역시 동구 전하동"" (district)",unconfirmed,,2026-10-20
+Tashkent oshxonasi,food,,타쉬켄트 울주군,Ulsan,울주군,울산 울주군 온산읍 덕신1길 7,35.434682,129.311878,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=2VFzzyOcOHEH (open_status: 영업 중),2026-10-20
+Al-Faiz,food,,Al-Faiz,Yangsan,,경상남도 양산시 연호로 41,35.416185,129.174948,"Photon/OSM geocode of address_ko (street-level only, approximate)",unconfirmed,,2026-10-20
+O'zgen oshxonasi,food,,O'zgen oshxonasi,Yangsan,,경남 양산시 북부동 487-10,35.347619,129.037650,"Nominatim geocode of ""경남 양산시 북부동"" (district)",unconfirmed,,2026-10-20
+Ashgabad Cafe,food,,Ashgabad Cafe,Changwon,성산구,경남 창원시 성산구 용지로117번길 16,35.227305,128.677941,"Nominatim geocode of ""경남 창원시 성산구 용지로117번길 16"" (street)",unconfirmed,,2026-10-20
+Bismillah choyxonasi,food,,Bismillah choyxonasi,Gimhae,,경상남도 김해시 진영읍 김해대로 407 번길 8-6,35.307422,128.733568,"Photon/OSM geocode of address_ko (street-level only, approximate)",unconfirmed,,2026-10-20
+Diydor oshxonasi,food,,Diydor oshxonasi,Gimhae,,경남 김해시 진영읍 김해대로407번길 40-18,35.306858,128.733290,"Nominatim geocode of ""경남 김해시 진영읍 김해대로407번길 40-18"" (street)",unconfirmed,,2026-10-20
+Uzbekistan,food,,Uzbekistan,Miryang,,경남 밀양시 하남읍 수산리 814-85,35.375393,128.711098,"Photon geocode of ""경남 밀양시 하남읍 수산리"" (district)",unconfirmed,,2026-10-20
+Navro'z oshxonasi,food,,Navro'z oshxonasi,Gimhae,,경남 김해시 가락로86번길 6,35.234352,128.881976,"Nominatim geocode of ""경남 김해시 가락로86번길 6"" (street)",unconfirmed,,2026-10-20
+Aliya Kafe,food,,Aliya Kafe,Cheonan,동남구,충청남도 천안시 동남구 대흥로 290-1,36.797340,127.156492,"Nominatim geocode of ""충청남도 천안시 동남구 대흥로 290-1"" (street)",unconfirmed,,2026-10-20
+Star Kebab,food,unverified / 스타케밥,스타케밥,Cheonan,동남구,충청남도 천안시 동남구 먹거리11길 47 1층,,,,,existing: agee-halal-deep.csv: directory: Diningcode halal tag,2026-10-20
+Turan Kebab,food,,투란케밥 천안,Cheonan,동남구,충청남도 천안시 동남구 터미널2로 29 1층,36.821599,127.158040,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=WmWElvkMNcQn (open_status: 영업 중),2026-10-20
+Karavan,food,Karavan (카라반),Karavan (카라반),Cheonan,Dongnam-gu (Sinbu-dong),충청남도 천안시 동남구 터미널4길 4-1 2층,,,,,existing: places-final.csv: unknown,2026-10-20
+Milliy,food,,밀리 천안,Cheonan,동남구,충청남도 천안시 동남구 터미널5길 5 1층,36.820384,127.159457,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=t1pM9cQE5vmd (open_status: 영업 중),2026-10-20
+Zomin oshxonasi,food,,조민 신부동,Cheonan,동남구,충청남도 천안시 동남구 터미널4길 26 1층,36.822020,127.159281,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=iZkgGhBvxAi6 (open_status: 영업 중),2026-10-20
+Kavsar,food,,Kavsar,Asan,,충남 아산시 배방읍 배방로187번길 24-6 1층,,,,unconfirmed,,2026-10-20
+HALO Kebab Chicken,food,,HALO Kebab Chicken,Siheung,,경기도 시흥시 봉우재로23번길 3-14,37.344532,126.742405,"Nominatim geocode of ""경기도 시흥시 봉우재로23번길 3-14"" (house)",unconfirmed,,2026-10-20
+Toshkent,food,,Toshkent,Siheung,,경기 시흥시 중심상가1길 3-6,37.343413,126.735274,"Nominatim geocode of ""경기 시흥시 중심상가1길 3-6"" (street)",unconfirmed,,2026-10-20
+King hamburger oshxonasi,food,킹햄버거 / 킹햄버거 평택,킹햄버거 평택,Pyeongtaek,팽성읍,"경기 평택시 팽성읍 안정쇼핑로 4 1층, 킹햄버거",,,,,existing: agee-halal-deep.csv: halal per reviews (Halal Navi),2026-10-20
+Choyxona Khiva,food,,Choyxona Khiva,Cheonan,서북구,충남 천안시 서북구 성환읍 성환중앙로 43-1,36.918301,127.130973,"Nominatim geocode of ""충남 천안시 서북구 성환읍 성환중앙로 43-1"" (street)",unconfirmed,,2026-10-20
+Jasmin oshxonasi,food,,Jasmin oshxonasi,Asan,,충남 아산시 둔포면 아산밸리중앙로 89,,,,unconfirmed,,2026-10-20
+Tandir xona,food,,탄디르호나베이커리 아산,Asan,,충청남도 아산시 둔포면 둔포중앙로 125,36.929536,127.038505,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=a065M4UHfOn3 (open_status: 확인필요),2026-10-20
+Barakat Cafe,food,,Barakat Cafe,Asan,,충청남도 아산시 둔포면 둔포중앙로161번길 21-2,36.915892,127.038365,"Photon geocode of ""충청남도 아산시 둔포면 둔포중앙로161번길"" (street)",unconfirmed,,2026-10-20
+Al-Fayz Restaurant,food,,코비즈알파이즈 아산,Asan,,충청남도 아산시 둔포면 둔포면로 9,36.927778,127.036709,Diningcode listing,unconfirmed,https://www.diningcode.com/profile.php?rid=RfPiYEQMMFyg (open_status: 확인필요),2026-10-20
+Samarkand,food,,Samarkand,Anseong,,경기 안성시 대덕면 내리 682-4,37.004400,127.221660,"Nominatim geocode of ""경기 안성시 대덕면 내리"" (district)",unconfirmed,,2026-10-20
+Bagdad,food,Bagdad / 바그다드 동문시장,바그다드 동문시장,Jeju,제주시,제주특별자치도 제주시 관덕로8길 34 1층,,,,,existing: agee-halal-deep.csv: KTO Muslim friendly,2026-10-20
+Assalom arab oshxonasi,food,Asalam Restaurant (restaurant prayer room),Asalam Restaurant (restaurant prayer room),Jeju,Jeju-si,,,,,,existing: mosques.csv: verified=no,2026-10-20
+Fayzli oshxona,food,unverified / 파이즐리 어시허나,파이즐리 어시허나,Yeongam,삼호읍,전라남도 영암군 삼호읍 신항로 106 1층,,,,,existing: agee-halal-deep.csv: directory: Diningcode halal tag,2026-10-20
+Surqash,food,,Surqash,Yeongam,영암군,전남 영암군 삼호읍 대불주거 1로7길31,,,,unconfirmed,,2026-10-20
+Al-Kawthar,food,,Al-Kawthar,Yeongam,영암군,전남 영암군 삼호읍 신항로 135-29,,,,unconfirmed,,2026-10-20
+Registon Cafe,food,,Registon Cafe,Yeongam,영암군,전남 영암군 삼호읍 신항로 120-16 1층,,,,unconfirmed,,2026-10-20
+Bahor kafe,food,,Bahor kafe,Yeongam,영암군,전남 영암군 삼호읍 신항로 135-36,,,,unconfirmed,,2026-10-20
+Adnan Kebab,food,adnan Kebab / unverified,adnan Kebab,Seoul,Jung-gu,unverified (EN: 57 Toegye-ro),,,,,existing: agee-halal-deep.csv: directory: Halal Navi Muslim friendly,2026-10-20
+Namozxona,mosque,,Namozxona,Seoul,중구,서울 중구 퇴계로 57,37.559115,126.978315,Photon/OSM geocode of address_ko (house-number match),unconfirmed,,2026-10-20
+Sinchon Masjid and Islamic Center,mosque,,Sinchon Masjid and Islamic Center,Seoul,마포구,서울 마포구 노고산동 4-7,37.555545,126.942549,exa.ai place listing (Google-derived),self-declared,https://localkorea.net/b/sinchon-masjid-and-islamic-center-mapo; https://prayersconnect.com/mosques/41048192-sinchon-masjid-islamic-center-mapo-gu-seoul-south-korea,2026-10-20
+Seul markaziy masjidi (Seoul Central Mosque),mosque,Seoul Central Masjid (서울중앙성원),Seoul Central Masjid (서울중앙성원),Seoul,Yongsan-gu,서울특별시 용산구 우사단로10길 39,37.533249,126.997615,existing row,,existing: mosques.csv: verified=yes,2026-10-20
+Al-Tavhid masjidi,mosque,,Al-Tavhid masjidi,Seoul,동대문구,서울특별시 동대문구 장안동 237-38,37.571050,127.068060,"Nominatim geocode of ""서울특별시 동대문구 장안동 237-38"" (district)",unconfirmed,,2026-10-20
+Al-Falah islamic mosque,mosque,,Al-Falah islamic mosque,Seoul,영등포구,"서울 영등포구 신길로60다길 21 1, 2층",37.514367,126.913286,"Photon/OSM geocode of address_ko (street-level only, approximate)",self-declared,https://pray.zone/yeongdeungpo-district/mosques/masjid-al-falah-seoul; https://www.zabihah.com/mosques/0f2f129d-8761-4253-bf80-fdde52a42c4e/masjid-al-falah-singil-ro-60da-gil-seoul,2026-10-20
+Masjid Noor,mosque,,Masjid Noor,Seoul,광진구,서울 광진구 동일로56길 11 지하층,37.555735,127.073742,"Photon/OSM geocode of address_ko (street-level only, approximate)",self-declared,https://www.havehalalwilltravel.com/prayer-places/detail/masjid-noor-sejong-university; https://prayersconnect.com/mosques/41039939-masjid-noor-gwangjin-gu-seoul-south-korea,2026-10-20
+Masjid al-Aqso,mosque,,Masjid al-Aqso,Busan,남구,부산 남구 수영로298번길 37 B01층,35.135309,129.099914,Photon/OSM geocode of address_ko (house-number match),self-declared,"https://pray.zone/busan/mosques (lists Masjid Al-Aqsa, Nam-gu)",2026-10-20
+Fezzan e Madina,mosque,,Fezzan e Madina,Busan,사상구,부산 사상구 괘법동 525-69 B1호,35.163545,128.985521,"Nominatim geocode of ""부산 사상구 괘법동"" (district)",unconfirmed,,2026-10-20
+Pusan markaziy masjidi (Busan Central Mosque),mosque,Busan Al-Fatah Masjid (부산성원),Busan Al-Fatah Masjid (부산성원),Busan,Geumjeong-gu,부산광역시 금정구 금단로 113-13,35.259980,129.092223,existing row,,existing: mosques.csv: verified=yes,2026-10-20
+Masjid Bahrul Hidayah,mosque,,Masjid Bahrul Hidayah,Busan,중구,부산시 중구 중구로 6 번길 6-1,35.098397,129.028579,"Photon/OSM geocode of address_ko (street-level only, approximate)",self-declared,"https://pray.zone/busan/mosques (lists Masjid Bahrul Hidayah, Jung-gu)",2026-10-20
+Al-Madina Masjid,mosque,,Al-Madina Masjid,Busan,사하구,부산 사하구 장평로145번길 47,35.079905,128.970235,pray.zone/exa listing (Google-derived; listed address 장림동 349-29),self-declared,https://pray.zone/saha-gu/mosques/al-madina-masjid-busan (listed at 장림동 349-29),2026-10-20
+Masjid Hidayatullah,mosque,,Masjid Hidayatullah,Busan,사하구,부산 사하구 장림동 328-16 3층,35.075828,128.968480,"Nominatim geocode of ""부산 사하구 장림동"" (district)",self-declared,"https://pray.zone/busan/mosques (lists Masjid Hidayatullah Jangnim, Saha-gu)",2026-10-20
+Al-Hidayah masjidi,mosque,,Al-Hidayah masjidi,Gimhae,,경상남도 김해시 안동 203-1 2층,35.234010,128.916620,"Nominatim geocode of ""경상남도 김해시 안동 203-1"" (district)",unconfirmed,,2026-10-20
+Inchon (부평구) masjidi,mosque,Bupyeong Masjid / Faizan-e-Madinah (부평성원),Bupyeong Masjid / Faizan-e-Madinah (부평성원),Incheon,Bupyeong-gu,인천광역시 부평구 마장로 5,37.479528,126.710080,existing row,,existing: mosques.csv: verified=yes,2026-10-20
+Masjid al-Tauba,mosque,,Masjid al-Tauba,Incheon,연수구,"인천 연수구 함박로92번길3, 2층",37.424477,126.684737,"Nominatim geocode of ""인천 연수구 함박로92번길 3"" (street)",unconfirmed,,2026-10-20
+Inchon (미추홀구) masjidi,mosque,Incheon Gajwa Masjid (인천가좌성원),Incheon Gajwa Masjid (인천가좌성원),Incheon,Seo-gu,인천광역시 서구 가정로126번길 23-6,37.495783,126.673240,existing row,,existing: mosques.csv: verified=yes,2026-10-20
+Incheon Sadanji Masjidi,mosque,,Incheon Sadanji Masjidi,Incheon,연수구,인천 연수구 비류대로433번길 12 4층,37.424918,126.682874,"Photon/OSM geocode of address_ko (street-level only, approximate)",unconfirmed,,2026-10-20
+Asrafia,mosque,,Asrafia,Incheon,미추홀구,인천 미추홀구 용현동 172-19,37.450894,126.649246,"Nominatim geocode of ""인천 미추홀구 용현동 172-19"" (district)",self-declared,https://www.havehalalwilltravel.com/prayer-places/detail/al-ashrafia-mosque (reviews Dec 2025),2026-10-20
+Inchon (서구) masjidi,mosque,Incheon Gajwa Masjid (인천가좌성원),Incheon Gajwa Masjid (인천가좌성원),Incheon,Seo-gu,인천광역시 서구 가정로126번길 23-6,37.495783,126.673240,existing row,,existing: mosques.csv: verified=yes,2026-10-20
+Baitul Mamur South East Masjid,mosque,,Baitul Mamur South East Masjid,Incheon,남동구,인천 남동구 고잔동 629,37.4077,126.6925,"pray.zone listing (4-decimal, approx)",self-declared,https://pray.zone/namdong-gu/mosques/baitul-mamur-masjidnamdongkorea,2026-10-20
+Masjid al-Bukhari,mosque,,Masjid al-Bukhari,Ansan,상록구,경기 안산시 상록구 학사1길 2,37.300622,126.840458,"Nominatim geocode of ""경기 안산시 상록구 학사1길 2"" (house)",unconfirmed,,2026-10-20
+Bilol Masjidi,mosque,,Bilol Masjidi,Ansan,단원구,경기도 안산시 단원구 원곡동 753-15 지하1층,37.327047,126.788797,"Photon geocode of ""경기도 안산시 단원구 원곡동 753-15"" (district)",unconfirmed,,2026-10-20
+Ansan Masjid,mosque,Ansan Masjid (안산성원),Ansan Masjid (안산성원),Ansan,Danwon-gu,경기도 안산시 단원구 원곡공원로 16-1,37.333162,126.793109,existing row,,existing: mosques.csv: verified=yes,2026-10-20
+Jeongwang Islamic Center,mosque,,Jeongwang Islamic Center,Siheung,,경기도 시흥시 큰솔로46번길 8-1,37.326899,126.760503,exa.ai place listing (Google-derived),self-declared,https://exa.ai/library/place/yrc8ph9yxdy (listed at 큰솔로46번길 28-1),2026-10-20
+Al Madina Masjid Minhaj Islamic Center Sihwa,mosque,,Al Madina Masjid Minhaj Islamic Center Sihwa,Siheung,,경기 시흥시 정왕동 1284-10,37.32881,126.728467,exa.ai place listing (Google-derived; address differs from lead),self-declared,https://exa.ai/library/place/5h7ftt6m6qg (listed at 경기과기대로 146),2026-10-20
+Namyang Islam,mosque,,Namyang Islam,Hwaseong,,경기 화성시 남양읍 남양시장로 81 3F,37.208436,126.812101,"Nominatim geocode of ""경기 화성시 남양읍 남양시장로 81"" (street)",unconfirmed,,2026-10-20
+Namozxona,mosque,,Namozxona,Siheung,,경기도 시흥시 정왕동 2041-8 1층,37.343924,126.730880,"Nominatim geocode of ""경기도 시흥시 정왕동 2041-8"" (district)",unconfirmed,,2026-10-20

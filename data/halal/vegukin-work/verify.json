@@ -1,0 +1,3606 @@
+[
+{
+"kind": "food",
+"lead": "BSJ Chicken (Korean)",
+"city": "Seoul",
+"address": "서울시 중구 명동9길 7",
+"phone": "0507-1331-0288",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "wEjJThKicXeZ",
+"nm": "BSJ CHICKEN & WOK",
+"branch": "명동",
+"addr": "서울특별시 중구 명동1가 32",
+"road_addr": "서울특별시 중구 명동9길 7 1,2층",
+"phone": null,
+"distance": "",
+"category": "",
+"keyword": [
+{
+"term": "포장",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.5642421,
+"lng": 126.9848762,
+"open_status": "영업 중",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Uygur Restaurant",
+"city": "Seoul",
+"address": "서울 중구 명동8가길 48, 3층",
+"phone": "010-5653-4183",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Fortuna",
+"city": "Seoul",
+"address": "서울 중구 마른내로 154 1,2층 (광희동1가)",
+"phone": "02-2278-7770",
+"dup": "Fortune / 파르투내레스토랑 동대문",
+"why": "addr",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Atlas",
+"city": "Seoul",
+"address": "서울시 중구 광희동1가 108-1",
+"phone": "010-8326-6717",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Star Samarqand",
+"city": "Seoul",
+"address": "서울 중구 을지로42길 14 1층 (을지로6가)",
+"phone": "0222797780",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Tashkent kebab oshxonasi",
+"city": "Seoul",
+"address": "서울 중구 을지로42길 8 1층 (을지로6가)",
+"phone": "01056481552",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Tandor",
+"city": "Seoul",
+"address": "서울 중구 을지로42길 15",
+"phone": "010-8437-1771",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Taksim kebab oshxonasi",
+"city": "Seoul (Itaewon query)",
+"address": "서울 용산구 이태원로 176-1 1층 (이태원동)",
+"phone": "02-790-1282",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "NHKjEoYqGMlE",
+"nm": "탁심 케밥",
+"branch": "이태원",
+"addr": "서울특별시 용산구 이태원동 128-2",
+"road_addr": "서울특별시 용산구 이태원로 176-1 1층 TAKSIM KEBAB",
+"phone": null,
+"distance": "",
+"category": "케밥, 터키",
+"keyword": [
+{
+"term": "혼밥",
+"mark": 0
+},
+{
+"term": "이국적/이색적",
+"mark": 0
+},
+{
+"term": "매장식사",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.5343133,
+"lng": 126.9935637,
+"open_status": "영업 중",
+"score": 78,
+"image": "https://d12zq4w4guyljn.cloudfront.net/300_300_20260920092016_photo5_78726f0fe519.webp",
+"image_list": [
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20260920092016_photo5_78726f0fe519.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20260920092016_photo1_78726f0fe519.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20260920092016_photo4_78726f0fe519.webp"
+],
+"user_score": 4.3,
+"review_cnt": 10,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Petra (Arab oshxonasi)",
+"city": "Seoul (Itaewon query)",
+"address": "서울 용산구 녹사평대로40길 33 2층",
+"phone": "+82-2790-4433",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "MNonYJykvjkQ",
+"nm": "Petra",
+"branch": "이태원",
+"addr": "서울특별시 용산구 이태원동 552 2층",
+"road_addr": "서울특별시 용산구 녹사평대로40길 33 2층",
+"phone": null,
+"distance": "",
+"category": "중동음식, 요르단",
+"keyword": [
+{
+"term": "다코숨은맛집",
+"mark": 0
+},
+{
+"term": "데이트",
+"mark": 0
+},
+{
+"term": "이국적/이색적",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.5346857,
+"lng": 126.9877129,
+"open_status": "영업 중",
+"score": 75,
+"image": "https://d12zq4w4guyljn.cloudfront.net/300_300_20250823013221999_photo_4235de07db15.webp",
+"image_list": [
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20250823013221999_photo_4235de07db15.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20250823013222313_photo_4235de07db15.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20250823013222611_photo_4235de07db15.webp"
+],
+"user_score": 3.9,
+"review_cnt": 21,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Hoji bobo restorani",
+"city": "Seoul (Itaewon query)",
+"address": "서울 용산구 이태원로 140-1",
+"phone": "027922010; 01059301707",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "RoK4Y6uJtp2c",
+"nm": "호지보보",
+"branch": "이태원",
+"addr": "서울특별시 용산구 이태원동 56-30 3층",
+"road_addr": "서울특별시 용산구 이태원로 140-1 3층",
+"phone": null,
+"distance": "",
+"category": "러시아음식, 우즈베키스탄",
+"keyword": [
+{
+"term": "생방송투데이",
+"mark": 0
+},
+{
+"term": "데이트장소",
+"mark": 0
+},
+{
+"term": "예약",
+"mark": 0
+},
+{
+"term": "포장",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.5339749,
+"lng": 126.9894568,
+"open_status": "영업 중",
+"score": 51,
+"image": "https://d12zq4w4guyljn.cloudfront.net/300_300_20200609051203088_photo_d3d4932a4fc6.webp",
+"image_list": [
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20200609051203088_photo_d3d4932a4fc6.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20200609051203558_photo_d3d4932a4fc6.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20200609051204016_photo_d3d4932a4fc6.webp"
+],
+"user_score": 5,
+"review_cnt": 1,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Sultan kebab oshxonasi",
+"city": "Seoul (Itaewon query)",
+"address": "서울 용산구 이태원동 127-28",
+"phone": "027493890",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "Gi9Umk5YXnlj",
+"nm": "술탄 케밥",
+"branch": "이태원",
+"addr": "서울특별시 용산구 이태원동 127-28",
+"road_addr": "서울특별시 용산구 보광로 126",
+"phone": null,
+"distance": "",
+"category": "케밥, 터키",
+"keyword": [
+{
+"term": "혼밥",
+"mark": 0
+},
+{
+"term": "배달",
+"mark": 0
+},
+{
+"term": "이국적/이색적",
+"mark": 0
+},
+{
+"term": "테이크아웃",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.533996,
+"lng": 126.9941944,
+"open_status": "영업 중",
+"score": 78,
+"image": "https://d12zq4w4guyljn.cloudfront.net/300_300_20260208203314_photo1_f7cdb16ee59c.webp",
+"image_list": [
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20260208203314_photo1_f7cdb16ee59c.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20251118101633_photo1_8b368fc54b39.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20260208203314_photo2_f7cdb16ee59c.webp"
+],
+"user_score": 4.3,
+"review_cnt": 22,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Kervan turk oshxonasi",
+"city": "Seoul (Itaewon query)",
+"address": "서울 용산구 이태원로 192 1층 (이태원동)",
+"phone": "027924767",
+"dup": "Kervan (Itaewon Branch) / 케르반 레스토랑 이태원",
+"why": "addr",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Troy",
+"city": "Seoul (Itaewon query)",
+"address": "서울 용산구 보광로 125 2층 (이태원동)",
+"phone": "02-792-2599",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "gAPtzYq1BBRF",
+"nm": "트로이",
+"branch": "이태원",
+"addr": "서울특별시 용산구 이태원동 130-1",
+"road_addr": "서울특별시 용산구 보광로 125 트로이 TROY",
+"phone": null,
+"distance": "",
+"category": "케밥, 터키",
+"keyword": [
+{
+"term": "혼밥",
+"mark": 0
+},
+{
+"term": "캐주얼한",
+"mark": 0
+},
+{
+"term": "바테이블",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.5339069,
+"lng": 126.9940013,
+"open_status": "영업 중",
+"score": 64,
+"image": "https://d12zq4w4guyljn.cloudfront.net/300_300_20250423025918_photo1_1b42e304259c.webp",
+"image_list": [
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20250423025918_photo1_1b42e304259c.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20250126091821_photo1_1f3629126da3.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20250423025918_photo2_1b42e304259c.webp"
+],
+"user_score": 3.9,
+"review_cnt": 6,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Mersin Kebab Tantuni",
+"city": "Seoul (Itaewon query)",
+"address": "서울 용산구 신흥로 84 1층",
+"phone": "0507-1440-3321",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "j7EMvOD5grWi",
+"nm": "메르신케밥",
+"branch": "해방촌",
+"addr": "서울특별시 용산구 용산동2가 16-16",
+"road_addr": "서울특별시 용산구 신흥로 84 1층",
+"phone": null,
+"distance": "",
+"category": "케밥, 요거트",
+"keyword": [
+{
+"term": "혼밥",
+"mark": 0
+},
+{
+"term": "배달",
+"mark": 0
+},
+{
+"term": "이국적/이색적",
+"mark": 0
+},
+{
+"term": "바테이블",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.545572,
+"lng": 126.9859876,
+"open_status": "마지막 주문 마감",
+"score": 72,
+"image": "https://d12zq4w4guyljn.cloudfront.net/300_300_20261005011729_photo6_34494f571343.webp",
+"image_list": [
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20261005011729_photo6_34494f571343.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20261005011729_photo3_34494f571343.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20261005011729_photo2_34494f571343.webp"
+],
+"user_score": 4.8,
+"review_cnt": 6,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Adana Kebab",
+"city": "Seoul (Dongdaemun query)",
+"address": "서울특별시 성동구 마조로 17",
+"phone": "010-4647-4411",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "Rh4z6YncoGIv",
+"nm": "장어구이",
+"branch": "본점",
+"addr": "서울특별시 성동구 행당동 19-54",
+"road_addr": "서울특별시 성동구 마조로 17",
+"phone": null,
+"distance": "",
+"category": "김치찌개",
+"keyword": [
+{
+"term": "최자로드",
+"mark": 0
+},
+{
+"term": "술모임",
+"mark": 0
+},
+{
+"term": "서민적인",
+"mark": 0
+},
+{
+"term": "야외자리",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.5594699,
+"lng": 127.0405517,
+"open_status": "영업 중",
+"score": 77,
+"image": "https://d12zq4w4guyljn.cloudfront.net/300_300_20260421023446_photo1_1e29f9d4fd31.webp",
+"image_list": [
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20260421023446_photo1_1e29f9d4fd31.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20260421023446_photo2_1e29f9d4fd31.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20260421023446_photo3_1e29f9d4fd31.webp"
+],
+"user_score": 4.4,
+"review_cnt": 30,
+"display_review": null
+},
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Adana Kebab",
+"city": "Seoul (Dongdaemun query)",
+"address": "서울 성북구 안암동5가 15-102",
+"phone": "010-4496-9707",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "DPQ05zVYhZqN",
+"nm": "아다나케밥",
+"branch": "본점",
+"addr": "서울특별시 성북구 안암동5가 15-102",
+"road_addr": "서울특별시 성북구 개운사길 31",
+"phone": null,
+"distance": "",
+"category": "케밥",
+"keyword": [
+{
+"term": "이국적인분위기",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.5877981,
+"lng": 127.0291651,
+"open_status": "영업 중",
+"score": 61,
+"image": "https://d12zq4w4guyljn.cloudfront.net/300_300_20251224101721_menu1_e4885f69084c.webp",
+"image_list": [
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20251224101721_menu1_e4885f69084c.webp"
+],
+"user_score": 4,
+"review_cnt": 1,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Gold Kebab",
+"city": "Seoul (Dongdaemun query)",
+"address": "서울특별시 동대문구 이문동 305-59",
+"phone": "010-9211-6659",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "xT4PjGmZu7gp",
+"nm": "골드케밥",
+"branch": "외대",
+"addr": "서울특별시 동대문구 이문동 305-59",
+"road_addr": "서울특별시 동대문구 휘경로 12",
+"phone": null,
+"distance": "",
+"category": "케밥, 카이막",
+"keyword": [
+{
+"term": "혼밥",
+"mark": 0
+},
+{
+"term": "배달",
+"mark": 0
+},
+{
+"term": "깔끔한",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.5958817,
+"lng": 127.0612911,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Vodiy",
+"city": "Busan",
+"address": "부산광역시 부산진구 부전동 405-41, 1층",
+"phone": "010-8007-6787",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Turkish Kebab",
+"city": "Busan",
+"address": "부산광역시 수영구 광안로61번길60, 3층 상가 305호",
+"phone": "051-758-9195",
+"dup": "Turkish Kebab Gwangan (Halal) / unverified",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Hello India",
+"city": "Busan",
+"address": "부산 남구 용소로8번길 6",
+"phone": "051-621-6527",
+"dup": "",
+"why": "name",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Asl Kebab",
+"city": "Busan",
+"address": "부산광역시 남구 용소로28번길 10",
+"phone": "0502-5550-6465; 051-623-9996",
+"dup": "ASL Kebab (아슬케밥)",
+"why": "name",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Ayla Kebab",
+"city": "Busan",
+"address": "부산 남구 용소로28번길 8 1층",
+"phone": "070-4099-0009",
+"dup": "unverified / 아일라케밥",
+"why": "addr",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Qadrdonlar",
+"city": "Busan",
+"address": "부산 남구 대연동 511-1",
+"phone": "010-8337-4454; 051-715-4434",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "SC9c7JXW2nEM",
+"nm": "피자에땅",
+"branch": "대연점",
+"addr": "부산광역시 남구 대연동 511-1",
+"road_addr": "부산광역시 남구 용소로40번길 10",
+"phone": null,
+"distance": "",
+"category": "수제피자, 피자",
+"keyword": [
+{
+"term": "야식",
+"mark": 0
+},
+{
+"term": "배달",
+"mark": 0
+},
+{
+"term": "편안한",
+"mark": 0
+},
+{
+"term": "포장",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 35.1339047,
+"lng": 129.1003648,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Kaymak Cafe",
+"city": "Busan",
+"address": "부산광역시 금정구 수림로71번길 43",
+"phone": "010-6461-4852; 0503-7152-5476",
+"dup": "",
+"why": "",
+"cat": "cafe",
+"dc": {
+"v_rid": "EfoNmrGF85al",
+"nm": "1986옛날돈가스",
+"branch": "",
+"addr": "부산광역시 금정구 장전동 153-4",
+"road_addr": "부산광역시 금정구 수림로71번길 43 1층, 1986옛날돈가스",
+"phone": "0507-1337-1986",
+"distance": "",
+"category": "옛날돈까스",
+"keyword": [
+{
+"term": "혼밥",
+"mark": 0
+},
+{
+"term": "푸짐한",
+"mark": 0
+},
+{
+"term": "매장식사",
+"mark": 0
+}
+],
+"area": [
+"부산대"
+],
+"lat": 35.2379229,
+"lng": 129.0847949,
+"open_status": "라스트 오더 7분 전",
+"score": 63,
+"image": "https://d12zq4w4guyljn.cloudfront.net/300_300_20250223094824756_photo_9f0c35fec356.webp",
+"image_list": [
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20250223094824756_photo_9f0c35fec356.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20241204045707454_photo_b910b89c6f27.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20241123093502_photo1_9abc16494b5b.webp"
+],
+"user_score": 4.5,
+"review_cnt": 6,
+"display_review": {
+"user_nm": "죠롱이",
+"review_cont": "부산대에서 맛있는데 가성비 메뉴를 찾는다? 여기!! 보통인데도 양 많았음, 사장님 친절함",
+"review_reg_dt": "1년 전",
+"user_level": {
+"cd": "NORMAL_TASTER",
+"text": "일반회원",
+"icon": ""
+}
+}
+},
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Mr. Bilo Fast Food",
+"city": "Gimhae",
+"address": "경남 김해시 동상동 992-12",
+"phone": "070-7543-2645",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "AQ30dpbe4HUl",
+"nm": "미스터비로",
+"branch": "김해",
+"addr": "경상남도 김해시 동상동 992-12",
+"road_addr": "경상남도 김해시 분성로 337",
+"phone": null,
+"distance": "",
+"category": "케밥, 터키햄",
+"keyword": [
+{
+"term": "이색맛집",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 35.2337339,
+"lng": 128.8828545,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Otash Qassob",
+"city": "Gimhae",
+"address": "경남 김해시 서상동 94-12",
+"phone": "070-4101-0022",
+"dup": "",
+"why": "",
+"cat": "shop",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Chayhana",
+"city": "Gimhae",
+"address": "경남 김해시 분성로335번길 3 (서상동)",
+"phone": "010-2267-5778",
+"dup": "Samarikant Chaykhana (Samarkand) / 사마리칸트차이하나 김해",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Urgut Osh Markazi",
+"city": "Gimhae",
+"address": "경상남도 김해시 분성로335번길 5",
+"phone": "010-8690-7442; 055-333-5071",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Milliy somsa",
+"city": "Gimhae",
+"address": "경남 김해시 분성로 345-25",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "3YN3xcyVRM1l",
+"nm": "밀리언솜사하우스",
+"branch": "김해",
+"addr": "경상남도 김해시 동상동 965-8",
+"road_addr": "경상남도 김해시 분성로 345-25",
+"phone": null,
+"distance": "",
+"category": "빵, 우즈베키스탄",
+"keyword": [],
+"area": [
+null
+],
+"lat": 35.2349774,
+"lng": 128.8835144,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Turkiston oshxonasi",
+"city": "Gimhae",
+"address": "경남 김해시 분성로335번길 12-1 2층 (동상동)",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Jamol Market Somsaxonasi",
+"city": "Gimhae",
+"address": "경남 김해시 분성로335번길 12-1",
+"phone": "010-5955-0770",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Rayhon oshxonasi",
+"city": "Ansan",
+"address": "경기 안산시 상록구 사동 1169",
+"phone": "0314061914; 01065922118",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "T889UyVYjYl9",
+"nm": "RAYHON",
+"branch": "안산",
+"addr": "경기도 안산시 상록구 사동 1169",
+"road_addr": "경기도 안산시 상록구 학사1길 2",
+"phone": null,
+"distance": "",
+"category": "러시아음식, 우즈베키스탄",
+"keyword": [
+{
+"term": "현지인",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.3006151,
+"lng": 126.8404873,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Rayyan oshxonasi",
+"city": "Ansan",
+"address": "경기도 안산시 상록구 서암로3길 7",
+"phone": "010-2894-7444",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "BFBd3LOMlJYh",
+"nm": "둥근상시골집",
+"branch": null,
+"addr": "경기도 안산시 상록구 사동 1199-12",
+"road_addr": "경기도 안산시 상록구 서암로3길 7-1",
+"phone": "0507-1315-4080",
+"distance": "",
+"category": "갈치, 갈치구이",
+"keyword": [
+{
+"term": "단체예약",
+"mark": 0
+},
+{
+"term": "깔끔한",
+"mark": 0
+},
+{
+"term": "좌식",
+"mark": 0
+}
+],
+"area": [
+"안산"
+],
+"lat": 37.3024712,
+"lng": 126.8507336,
+"open_status": "영업 중",
+"score": 53,
+"image": "https://d12zq4w4guyljn.cloudfront.net/300_300_20231004074954_photo1_496638295bc5.webp",
+"image_list": [
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20231004074954_photo1_496638295bc5.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20231004074956_menu1_496638295bc5.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20231004074954_photo2_496638295bc5.webp"
+],
+"user_score": 3,
+"review_cnt": 1,
+"display_review": {
+"user_nm": "도도",
+"review_cont": "출장 왔다가 숙소 근처에 들린 식당\n1인 갈치구이 정식",
+"review_reg_dt": "3년 전",
+"user_level": {
+"cd": "NORMAL_TASTER",
+"text": "일반회원",
+"icon": ""
+}
+}
+},
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Lagman House",
+"city": "Ansan",
+"address": "경기도 안산시 상록구 석호공원로 77, 1층",
+"phone": "010-8060-1415",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "DXq1IiazgZI7",
+"nm": "락만하우스",
+"branch": "안산본점",
+"addr": "경기도 안산시 상록구 사동 1203-7",
+"road_addr": "경기도 안산시 상록구 석호공원로 77",
+"phone": null,
+"distance": "",
+"category": "러시아음식, 우즈베키스탄",
+"keyword": [
+{
+"term": "철판",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.3015419,
+"lng": 126.851862,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Tashkent city oshxonasi",
+"city": "Ansan",
+"address": "경기 안산시 단원구 원곡동 748-7",
+"phone": "01059580921",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "KBBJzA393a5H",
+"nm": "맘스피자",
+"branch": "안산다문화점",
+"addr": "경기도 안산시 단원구 원곡동 748-7",
+"road_addr": "경기도 안산시 단원구 원곡로 43 1층",
+"phone": null,
+"distance": "",
+"category": "피자, 햄버거",
+"keyword": [
+{
+"term": "배달",
+"mark": 0
+},
+{
+"term": "숯불",
+"mark": 0
+},
+{
+"term": "포장",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.3310477,
+"lng": 126.7930995,
+"open_status": "영업 중",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Troy Kebab",
+"city": "Ansan",
+"address": "경기 안산시 단원구 다문화길 13",
+"phone": "070-7576-3870",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "A5eMipWuh5ei",
+"nm": "트로이케밥",
+"branch": "안산",
+"addr": "경기도 안산시 단원구 원곡동 789-3",
+"road_addr": "경기도 안산시 단원구 다문화길 13 101호",
+"phone": null,
+"distance": "",
+"category": "북미음식, 케밥",
+"keyword": [
+{
+"term": "배달",
+"mark": 0
+},
+{
+"term": "깔끔한",
+"mark": 0
+},
+{
+"term": "포장",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.3294055,
+"lng": 126.7900907,
+"open_status": "영업 중",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Samarqand oshxonasi",
+"city": "Ansan",
+"address": "경기 안산시 단원구 원곡동 788-7",
+"phone": "0314926984",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "uDDgfeNhZSQ1",
+"nm": "후르셰다사마르칸트",
+"branch": "안산",
+"addr": "경기도 안산시 단원구 원곡동 788-7",
+"road_addr": "경기도 안산시 단원구 다문화2길 3",
+"phone": null,
+"distance": "",
+"category": "러시아음식, 우즈베키스탄",
+"keyword": [
+{
+"term": "맛있는녀석들",
+"mark": 0
+},
+{
+"term": "데이트",
+"mark": 0
+},
+{
+"term": "이국적/이색적",
+"mark": 0
+},
+{
+"term": "아기의자",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.3290354,
+"lng": 126.7896312,
+"open_status": "영업 중",
+"score": 69,
+"image": "https://d12zq4w4guyljn.cloudfront.net/300_300_20260503122836613_photo_c08dbdf1d53b.webp",
+"image_list": [
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20260503122836613_photo_c08dbdf1d53b.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20260105095001_photo1_239e0ac70529.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20260503122836760_photo_c08dbdf1d53b.webp"
+],
+"user_score": 4.1,
+"review_cnt": 6,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Al-Fayz oshxonasi (address in Siheung)",
+"city": "Ansan",
+"address": "경기 시흥시 정왕동 1594-12",
+"phone": "010-8126-0990",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "AB12JnKebamc",
+"nm": "알파이즈",
+"branch": "정왕동",
+"addr": "경기도 시흥시 정왕동 1594-12",
+"road_addr": "경기도 시흥시 정왕천로355번길 62 2층",
+"phone": null,
+"distance": "",
+"category": "아시아음식",
+"keyword": [
+{
+"term": "배달",
+"mark": 0
+},
+{
+"term": "포장",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.3438558,
+"lng": 126.7427841,
+"open_status": "영업 중",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Chayxana oshxonasi",
+"city": "Incheon",
+"address": "인천 연수구 함박로 76 (연수동)",
+"phone": "010-5949-7681; 0318177681",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "I4mI1a3WuGpG",
+"nm": "차이하나",
+"branch": "인천연수구",
+"addr": "인천광역시 연수구 연수동 522-4",
+"road_addr": "인천광역시 연수구 함박로 76 1층",
+"phone": null,
+"distance": "",
+"category": "우즈베키스탄, 케밥",
+"keyword": [
+{
+"term": "데이트코스",
+"mark": 0
+},
+{
+"term": "배달",
+"mark": 0
+},
+{
+"term": "이국적인",
+"mark": 0
+},
+{
+"term": "포장",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.4252801,
+"lng": 126.6856593,
+"open_status": "영업 중",
+"score": 58,
+"image": "https://d12zq4w4guyljn.cloudfront.net/300_300_20241205115343_photo1_e936d4e52fec.webp",
+"image_list": [
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20241205115343_photo1_e936d4e52fec.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20241205115343_photo2_e936d4e52fec.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20241205115343_photo3_e936d4e52fec.webp"
+],
+"user_score": 4,
+"review_cnt": 1,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Kebab house oshxonasi",
+"city": "Incheon",
+"address": "인천 연수구 함박로 63 (연수동)",
+"phone": "01023581214",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "esd3oDqHqL3q",
+"nm": "케밥하우스",
+"branch": "인천연수구",
+"addr": "인천광역시 연수구 연수동 513-12",
+"road_addr": "인천광역시 연수구 함박로 63",
+"phone": null,
+"distance": "",
+"category": "케밥",
+"keyword": [
+{
+"term": "저렴한",
+"mark": 0
+},
+{
+"term": "테이크아웃",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.4256177,
+"lng": 126.6843825,
+"open_status": "오늘 휴무",
+"score": 47,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Salom kafesi",
+"city": "Incheon",
+"address": "인천 연수구 함박로 72 1층",
+"phone": "010-5822-2022",
+"dup": "Salom (살롬)",
+"why": "phone",
+"cat": "cafe"
+},
+{
+"kind": "food",
+"lead": "Karavan oshxonasi",
+"city": "Incheon",
+"address": "인천 연수구 함박로 60-1 1층 (연수동)",
+"phone": "0328138122",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Shosh restarani",
+"city": "Incheon",
+"address": "인천 연수구 함박로92번길 4",
+"phone": "010-2207-7771",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Baraka oshxonasi",
+"city": "Incheon",
+"address": "인천 연수구 함박로 49-1",
+"phone": "010-8099-3226",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Vodiy somsa somsaxonasi",
+"city": "Incheon",
+"address": "인천 연수구 함박로 41",
+"phone": "010-3769-8919",
+"dup": "",
+"why": "addr",
+"cat": "restaurant",
+"dc": {
+"v_rid": "0Quz6ZP5Cd42",
+"nm": "알라딘케밥",
+"branch": "인천연수구",
+"addr": "인천광역시 연수구 연수동 502-14",
+"road_addr": "인천광역시 연수구 함박로 41",
+"phone": null,
+"distance": "",
+"category": "",
+"keyword": [],
+"area": [
+null
+],
+"lat": 37.4258014,
+"lng": 126.681904,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Istanbul Kebab",
+"city": "Hwaseong",
+"address": "경기도 화성시 만세구 남양읍 남양성지로 139-1",
+"phone": "031-356-1233",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "h3GLIY3rc72f",
+"nm": "삼송떡볶이",
+"branch": "남양",
+"addr": "경기도 화성시 만세구 남양읍 남양리 1197",
+"road_addr": "경기 화성시 만세구 남양읍 남양성지로 139-1",
+"phone": null,
+"distance": "",
+"category": "떡볶이, 분식점",
+"keyword": [
+{
+"term": "매콤한",
+"mark": 0
+},
+{
+"term": "포장전문",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.208953,
+"lng": 126.8183068,
+"open_status": "확인필요",
+"score": 57,
+"image": "https://d12zq4w4guyljn.cloudfront.net/300_300_20250201075414176_photo_tWPMh0i8m0ba.webp",
+"image_list": [
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20250201075414176_photo_tWPMh0i8m0ba.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20250201075414263_photo_tWPMh0i8m0ba.webp"
+],
+"user_score": 2,
+"review_cnt": 1,
+"display_review": null
+},
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Fortuna",
+"city": "Hwaseong",
+"address": "경기 화성시 남양읍 남양시장로 88 2층",
+"phone": "010-8248-7766; 010-8380-2723",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "lDi888TmbFxy",
+"nm": "파르투내레스토랑",
+"branch": "남양",
+"addr": "경기도 화성시 만세구 남양읍 남양리 1267-2",
+"road_addr": "경기 화성시 만세구 남양읍 남양시장로 88",
+"phone": null,
+"distance": "",
+"category": "러시아음식",
+"keyword": [
+{
+"term": "데이트",
+"mark": 0
+},
+{
+"term": "예약",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.2099769,
+"lng": 126.8189459,
+"open_status": "확인필요",
+"score": 47,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Kavsar",
+"city": "Hwaseong",
+"address": "경기 화성시 남양읍 남양시장로66번길 9-3",
+"phone": "010-8426-7076",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "O'zbek choyxona",
+"city": "Hwaseong",
+"address": "경기 화성시 남양읍 남양시장로55번길 37",
+"phone": "010-6261-0774",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Turkiston restarant",
+"city": "Hwaseong",
+"address": "경기 화성시 향남읍 3.1만세로 1109-3 3층 302호",
+"phone": "031-353-3445",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "Bo8uufiqU5oW",
+"nm": "한베푸드",
+"branch": "",
+"addr": "경기도 화성시 만세구 향남읍 평리 89-15",
+"road_addr": "경기도 화성시 만세구 3.1만세로 1109-3",
+"phone": null,
+"distance": "",
+"category": "베트남음식, 베트남쌀국수",
+"keyword": [
+{
+"term": "현지인",
+"mark": 0
+}
+],
+"area": [
+"향남"
+],
+"lat": 37.1327401,
+"lng": 126.9083486,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Kosonsoy",
+"city": "Hwaseong",
+"address": "경기도 화성시 향남읍 3.1만세로 1126 2F",
+"phone": "010-9518-4466",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Halal Food",
+"city": "Hwaseong",
+"address": "경기 화성시 향남읍 평리 35-14",
+"phone": "010-9861-5553; 031-354-9297",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "mwyKmOLkhkb6",
+"nm": "왕감자탕설렁탕",
+"branch": "",
+"addr": "경기도 화성시 만세구 향남읍 평리 35-14",
+"road_addr": "경기도 화성시 만세구 3.1만세로 1124 왕감자탕설렁탕",
+"phone": "031-352-7393",
+"distance": "",
+"category": "감자탕, 뼈해장국",
+"keyword": [
+{
+"term": "회식장소",
+"mark": 0
+},
+{
+"term": "배달",
+"mark": 0
+},
+{
+"term": "참숯",
+"mark": 0
+},
+{
+"term": "셀프바",
+"mark": 0
+}
+],
+"area": [
+"향남"
+],
+"lat": 37.1333566,
+"lng": 126.9099129,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Al-Baraka",
+"city": "Suwon",
+"address": "경기 수원시 영통구 매여울로61번길 17",
+"phone": "010-2307-8322",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Ixlos Halal Foods",
+"city": "Suwon",
+"address": "경기 수원시 영통구 매여울로 58",
+"phone": "070-4189-1505",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "lv49yRCyvAAU",
+"nm": "이흐로시인터네셔널",
+"branch": "수원",
+"addr": "경기도 수원시 영통구 매탄동 101-30",
+"road_addr": "경기도 수원시 영통구 매여울로 58",
+"phone": null,
+"distance": "",
+"category": "러시아음식, 우즈베키스탄",
+"keyword": [],
+"area": [
+null
+],
+"lat": 37.2730568,
+"lng": 127.0444511,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "The Kebab",
+"city": "Suwon",
+"address": "경기 수원시 영통구 아주로 10-1",
+"phone": "0507-1331-1764",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "hKGagTxf9CG5",
+"nm": "더케밥",
+"branch": "아주대",
+"addr": "경기도 수원시 영통구 원천동 27-3",
+"road_addr": "경기도 수원시 영통구 아주로 10-1 1층",
+"phone": null,
+"distance": "",
+"category": "케밥, 터키",
+"keyword": [
+{
+"term": "혼밥",
+"mark": 0
+},
+{
+"term": "배달",
+"mark": 0
+},
+{
+"term": "저렴한가격",
+"mark": 0
+},
+{
+"term": "포장",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.2756771,
+"lng": 127.0441618,
+"open_status": "영업 중",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "YD Kebab House",
+"city": "Suwon",
+"address": "경기 수원시 팔달구 매산로 51 동일트루빌 107호",
+"phone": "031-257-9292",
+"dup": "unverified / YD 케밥하우스",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Efendi Kebab",
+"city": "Suwon",
+"address": "경기 수원시 팔달구 아주로 37",
+"phone": "031-271-1009",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "gUxsjJHCb48W",
+"nm": "샹츠마라",
+"branch": "아주대직영점",
+"addr": "경기도 수원시 팔달구 우만동 575-1",
+"road_addr": "경기도 수원시 팔달구 아주로 37 1층 106호",
+"phone": null,
+"distance": "",
+"category": "마라탕, 마라샹궈",
+"keyword": [
+{
+"term": "혼밥",
+"mark": 0
+},
+{
+"term": "배달",
+"mark": 0
+},
+{
+"term": "깔끔한",
+"mark": 0
+},
+{
+"term": "셀프바",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.2781127,
+"lng": 127.0436299,
+"open_status": "영업 중",
+"score": 71,
+"image": "https://d12zq4w4guyljn.cloudfront.net/300_300_20260814014640_photo5_a3594e08f69e.webp",
+"image_list": [
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20260814014640_photo5_a3594e08f69e.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20260814014640_photo7_a3594e08f69e.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20260814014640_photo4_a3594e08f69e.webp"
+],
+"user_score": 4.5,
+"review_cnt": 5,
+"display_review": null
+},
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Istanbul Kebab",
+"city": "Suwon",
+"address": "경기 수원시 팔달구 매산로 7",
+"phone": "010-7381-1129",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "JlZaa4THfGlY",
+"nm": "이스탄불케밥804",
+"branch": "수원역",
+"addr": "경기도 수원시 팔달구 매산로1가 54-7",
+"road_addr": "경기도 수원시 팔달구 매산로 7 2층",
+"phone": null,
+"distance": "",
+"category": "케밥, 터키",
+"keyword": [
+{
+"term": "매콤",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.2672027,
+"lng": 127.0022762,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Troy Kebab",
+"city": "Suwon",
+"address": "수원시 영통구 덕영대로 1689 102호",
+"phone": "010-3714-9508",
+"dup": "unverified / 트로이케밥",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Afiya Halal Restaurant",
+"city": "Daejeon",
+"address": "대전 유성구 대학로 169 (궁동)",
+"phone": "042-825-9937",
+"dup": "unverified / 아피야 할랄레스토랑",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "KAIST student cafeteria",
+"city": "Daejeon",
+"address": "대전 유성구 대학로 291 N12 building 1F",
+"phone": "",
+"dup": "unverified / 풀빛마루",
+"why": "addr",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Ansor",
+"city": "Daejeon",
+"address": "대전 유성구 대학로141번길 18",
+"phone": "010-4689-3937; 010-8158-6446",
+"dup": "unverified / 안써르",
+"why": "addr",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Turkiye Kebab",
+"city": "Daejeon",
+"address": "대전 중구 대종로488번길 46 1층",
+"phone": "042-222-4777",
+"dup": "unverified / 튀르키예 케밥",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Fergana",
+"city": "Daejeon",
+"address": "대전 동구 대전로 770 (원동) 2층",
+"phone": "010-5883-0889; 010-3966-5094",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "paj3006NJnUy",
+"nm": "페르가나",
+"branch": "대전역",
+"addr": "대전광역시 동구 원동 20-19",
+"road_addr": "대전광역시 동구 대전로 770",
+"phone": null,
+"distance": "",
+"category": "러시아음식, 우즈베키스탄",
+"keyword": [
+{
+"term": "이국적인",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 36.3285638,
+"lng": 127.434351,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Turon oshxonasi",
+"city": "Daejeon",
+"address": "대전 동구 동대전로131번길 22",
+"phone": "010-3520-4344",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Medina Chayhana",
+"city": "Daejeon",
+"address": "대전 동구 대동로 4 2층",
+"phone": "010-8308-5695",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Mr. Istanbul Kebab",
+"city": "Daegu",
+"address": "대구광역시 중구 동성로6길 72",
+"phone": "010-3032-0786",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Toshkent",
+"city": "Daegu",
+"address": "대구 서구 서대구로 296-1 (비산동)",
+"phone": "010-2995-8828",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "QAb9HaBkWY7T",
+"nm": "타슈켄트",
+"branch": "대구서구",
+"addr": "대구광역시 서구 비산동 882-1",
+"road_addr": "대구광역시 서구 서대구로 296-1",
+"phone": null,
+"distance": "",
+"category": "양식, 양고기",
+"keyword": [
+{
+"term": "이국적인",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 35.8842083,
+"lng": 128.5568724,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Kebab King",
+"city": "Daegu",
+"address": "대구 서구 서대구로 300",
+"phone": "053-357-6769; 010-2635-6769",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "mZwJWRhqbFRh",
+"nm": "달커피숍",
+"branch": "대구서구",
+"addr": "대구광역시 서구 비산동 883-8",
+"road_addr": "대구광역시 서구 서대구로 300",
+"phone": null,
+"distance": "",
+"category": "카페",
+"keyword": [],
+"area": [
+null
+],
+"lat": 35.8843902,
+"lng": 128.55701,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Uzbekistan oshxonasi",
+"city": "Daegu",
+"address": "대구 서구 서대구로63길 1 (비산동)",
+"phone": "01064365471; 0533528992",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Sevinch oshxonasi",
+"city": "Daegu",
+"address": "대구 달서구 서당로7길 16",
+"phone": "010-9719-9171; 0535924181",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Al Said restarani",
+"city": "Daegu",
+"address": "대구 달서구 계대동문로 10",
+"phone": "010-2575-8483; 053-582-84-83",
+"dup": "ALSAID (ALSAID)",
+"why": "addr",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Mimi Indian Pakistan Restaurant",
+"city": "Daegu",
+"address": "대구광역시 달서구 서당로9길 47",
+"phone": "010-2306-0789; 053-267-2717",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Rijal",
+"city": "Gwangju (Gyeonggi)",
+"address": "경기도 광주시 역동26-20",
+"phone": "010-8306-7776",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "6ODuwsVRffzE",
+"nm": "다문화푸드",
+"branch": "경기광주",
+"addr": "경기도 광주시 역동 26-20",
+"road_addr": "경기도 광주시 역동로10번길 3 (역동)",
+"phone": null,
+"distance": "",
+"category": "태국음식, 쌀국수",
+"keyword": [],
+"area": [
+null
+],
+"lat": 37.4063618,
+"lng": 127.2594095,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Anhor oshxonasi",
+"city": "Gwangju (Gyeonggi)",
+"address": "경기 광주시 역동 39-11",
+"phone": "010-7990-7030; 010-8441-6444",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "rCn4l0xJEYvb",
+"nm": "안허르",
+"branch": "경기광주",
+"addr": "경기도 광주시 역동 39-11",
+"road_addr": "경기도 광주시 역동로 23",
+"phone": null,
+"distance": "",
+"category": "러시아음식, 우즈베키스탄",
+"keyword": [
+{
+"term": "현지인",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.40546,
+"lng": 127.2586445,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Muslima",
+"city": "Gwangju (Gyeonggi)",
+"address": "경기 광주시 역동 48-6",
+"phone": "010-5080-1979",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "LbbHvcN0nKbX",
+"nm": "무슬리마",
+"branch": "경기광주",
+"addr": "경기도 광주시 역동 48-6 101호",
+"road_addr": "경기도 광주시 역동로34번길 6",
+"phone": null,
+"distance": "",
+"category": "카페, 쥬스",
+"keyword": [
+{
+"term": "넓은",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.4052011,
+"lng": 127.2576363,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Marvarid Restaurant",
+"city": "Gwangju (Gyeonggi)",
+"address": "경기도 광주시 역동 58-5",
+"phone": "010-3130-7727",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "A78pAwAr3QZP",
+"nm": "MARVARID",
+"branch": "경기광주",
+"addr": "경기도 광주시 역동 58-5",
+"road_addr": "경기도 광주시 역동로 47",
+"phone": null,
+"distance": "",
+"category": "러시아음식, 우즈베키스탄",
+"keyword": [
+{
+"term": "이색맛집",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.4040326,
+"lng": 127.2565161,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Bek's Kebab",
+"city": "Gwangju (Gyeonggi query; address in Seongnam)",
+"address": "경기 성남시 수정구 성남대로1250번길 5-2 1층 (태평동)",
+"phone": "031-756-9292",
+"dup": "unverified / 벡스케밥",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Muslima Cafe",
+"city": "Gwangju (Gyeonggi query; address in Seongnam)",
+"address": "경기 성남시 수정구 성남대로 1334, 2층",
+"phone": "010-8655-1979",
+"dup": "",
+"why": "",
+"cat": "cafe",
+"dc": {
+"v_rid": "EQIslA3KAvHe",
+"nm": "디왈리",
+"branch": "가천대",
+"addr": "경기도 성남시 수정구 태평동 5113-9 2층 205호",
+"road_addr": "경기도 성남시 수정구 성남대로 1334 경원프라자",
+"phone": null,
+"distance": "",
+"category": "인도음식, 커리",
+"keyword": [
+{
+"term": "데이트",
+"mark": 0
+},
+{
+"term": "이국적/이색적",
+"mark": 0
+},
+{
+"term": "예약가능",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.4488466,
+"lng": 127.127153,
+"open_status": "영업 중",
+"score": 72,
+"image": "https://d12zq4w4guyljn.cloudfront.net/300_300_20260718013606_photo2_25079d05c91a.webp",
+"image_list": [
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20260718013606_photo2_25079d05c91a.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20260507102323_photo1_87b24f44814c.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20260718013606_photo1_25079d05c91a.webp?v=1"
+],
+"user_score": 5,
+"review_cnt": 6,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Mazza Milliy Taomlari",
+"city": "Gwangju (Gyeonggi)",
+"address": "경기 광주시 곤지암읍 경충대로 617 1층",
+"phone": "031-767-8182; 010-3095-8281",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "YXenWQ1eSdft",
+"nm": "MAZZA",
+"branch": "곤지암",
+"addr": "경기도 광주시 곤지암읍 곤지암리 443-9",
+"road_addr": "경기도 광주시 경충대로 617 1층",
+"phone": null,
+"distance": "",
+"category": "러시아음식, 우즈베키스탄",
+"keyword": [
+{
+"term": "아이와함께",
+"mark": 0
+},
+{
+"term": "배달",
+"mark": 0
+},
+{
+"term": "현지인",
+"mark": 0
+},
+{
+"term": "포장",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.3501338,
+"lng": 127.3401667,
+"open_status": "영업 중",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 4.5,
+"review_cnt": 1,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Uzbek Diyor",
+"city": "Ulsan",
+"address": "울산 동구 방어동 1158-12",
+"phone": "010-8060-2288; 010-8464-1620",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "OutfTu1Ey8lU",
+"nm": "우즈벡디여르",
+"branch": "울산동구",
+"addr": "울산광역시 동구 방어동 1158-12",
+"road_addr": "울산광역시 동구 문현로 36 1층",
+"phone": null,
+"distance": "",
+"category": "디저트, 소고기",
+"keyword": [
+{
+"term": "배달",
+"mark": 0
+},
+{
+"term": "포장",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 35.4852655,
+"lng": 129.4135197,
+"open_status": "영업 중",
+"score": 47,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Navro'z oshxonasi",
+"city": "Ulsan",
+"address": "울산 동구 문현로 79 1층 1호 (방어동)",
+"phone": "0529370344; 010-7563-0344",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "4YW4tDPfpimO",
+"nm": "나부르즈",
+"branch": "울산동구",
+"addr": "울산광역시 동구 방어동 1004-4",
+"road_addr": "울산광역시 동구 문현로 79 1층 1호",
+"phone": null,
+"distance": "",
+"category": "꼬치, 꼬지",
+"keyword": [],
+"area": [
+null
+],
+"lat": 35.4817007,
+"lng": 129.4116327,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Baraka",
+"city": "Ulsan",
+"address": "울산광역시 동구 방어진순환도로 833",
+"phone": "010-8022-8572",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Central Cafe",
+"city": "Ulsan",
+"address": "울산광역시 동구 전하동 668-21",
+"phone": "010-4833-1551",
+"dup": "",
+"why": "",
+"cat": "cafe",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Tashkent oshxonasi",
+"city": "Ulsan",
+"address": "울산 울주군 온산읍 덕신리 1302-8",
+"phone": "010-4110-7418",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "2VFzzyOcOHEH",
+"nm": "타쉬켄트",
+"branch": "울주군",
+"addr": "울산광역시 울주군 온산읍 덕신리 1302-8 덕신리 1302-8",
+"road_addr": "울산 울주군 온산읍 덕신1길 7",
+"phone": null,
+"distance": "",
+"category": "러시아음식",
+"keyword": [
+{
+"term": "현지인",
+"mark": 0
+},
+{
+"term": "콜키지",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 35.4346815,
+"lng": 129.3118778,
+"open_status": "영업 중",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Al-Faiz",
+"city": "Ulsan (address in Yangsan)",
+"address": "경상남도 양산시 연호로 41",
+"phone": "010-5510-1950",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "Ixq0s3gdbLrW",
+"nm": "포춘",
+"branch": "양산서창",
+"addr": "경상남도 양산시 삼호동 120-19",
+"road_addr": "경상남도 양산시 연호로 41",
+"phone": null,
+"distance": "",
+"category": "해물",
+"keyword": [],
+"area": [
+null
+],
+"lat": 35.4160786,
+"lng": 129.1752608,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "O'zgen oshxonasi",
+"city": "Ulsan (address in Yangsan)",
+"address": "경남 양산시 북부동 487-10",
+"phone": "010-8014-2618",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Ashgabad Cafe",
+"city": "Changwon",
+"address": "경남 창원시 성산구 용지로117번길 16",
+"phone": "010-8371-2444",
+"dup": "",
+"why": "",
+"cat": "cafe",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Bismillah choyxonasi",
+"city": "Changwon (address in Gimhae)",
+"address": "경상남도 김해시 진영읍 김해대로 407 번길 8-6",
+"phone": "010-2420-7060; 010-7594-4422",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Diydor oshxonasi",
+"city": "Changwon (address in Gimhae)",
+"address": "경남 김해시 진영읍 김해대로407번길 40-18",
+"phone": "010-6785-7077",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Uzbekistan",
+"city": "Changwon (address in Miryang)",
+"address": "경남 밀양시 하남읍 수산리 814-85",
+"phone": "010-2627-8111",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Navro'z oshxonasi",
+"city": "Changwon (address in Gimhae)",
+"address": "경남 김해시 가락로86번길 6",
+"phone": "07073967500; 01084307505",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Aliya Kafe",
+"city": "Cheonan",
+"address": "충청남도 천안시 동남구 대흥로 290-1",
+"phone": "010-3023-2087",
+"dup": "",
+"why": "",
+"cat": "cafe",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Star Kebab",
+"city": "Cheonan",
+"address": "충남 천안시 동남구 먹거리11길 47 1층",
+"phone": "041-565-5582",
+"dup": "unverified / 스타케밥",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Turan Kebab",
+"city": "Cheonan",
+"address": "충남 천안시 동남구 터미널2로 29",
+"phone": "0507-1306-0555; 010-6465-0555",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "WmWElvkMNcQn",
+"nm": "투란케밥",
+"branch": "천안",
+"addr": "충청남도 천안시 동남구 신부동 733",
+"road_addr": "충청남도 천안시 동남구 터미널2로 29 1층",
+"phone": null,
+"distance": "",
+"category": "케밥, 터키음식",
+"keyword": [
+{
+"term": "배달",
+"mark": 0
+},
+{
+"term": "아담한공간",
+"mark": 0
+},
+{
+"term": "포장",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 36.8215986,
+"lng": 127.1580404,
+"open_status": "영업 중",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Karavan",
+"city": "Cheonan",
+"address": "충남 천안시 동남구 터미널4길 4-1 (신부동)",
+"phone": "010-3043-7277",
+"dup": "Karavan (카라반)",
+"why": "name",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Milliy",
+"city": "Cheonan",
+"address": "충청남도 천안시 동남구 터미널5길 5",
+"phone": "010-8072-2899; 0507-1364-2899",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "t1pM9cQE5vmd",
+"nm": "밀리",
+"branch": "천안",
+"addr": "충청남도 천안시 동남구 신부동 794",
+"road_addr": "충청남도 천안시 동남구 터미널5길 5 1층",
+"phone": null,
+"distance": "",
+"category": "",
+"keyword": [
+{
+"term": "포장",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 36.820384,
+"lng": 127.1594574,
+"open_status": "영업 중",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Zomin oshxonasi",
+"city": "Cheonan",
+"address": "충남 천안시 동남구 터미널4길 26 (신부동)",
+"phone": "01079195766; 07048331959",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "iZkgGhBvxAi6",
+"nm": "조민",
+"branch": "신부동",
+"addr": "충청남도 천안시 동남구 신부동 664",
+"road_addr": "충청남도 천안시 동남구 터미널4길 26 1층",
+"phone": null,
+"distance": "",
+"category": "러시아음식, 우즈베키스탄",
+"keyword": [
+{
+"term": "혼밥",
+"mark": 0
+},
+{
+"term": "이색맛집",
+"mark": 0
+},
+{
+"term": "포장",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 36.8220199,
+"lng": 127.1592809,
+"open_status": "영업 중",
+"score": 46,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Kavsar",
+"city": "Cheonan (address in Asan)",
+"address": "충남 아산시 배방읍 배방로187번길 24-6 1층",
+"phone": "010-8460-0222",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "HALO Kebab Chicken",
+"city": "Siheung",
+"address": "경기도 시흥시 봉우재로23번길 3-14",
+"phone": "010-5094-4994",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Toshkent",
+"city": "Siheung",
+"address": "경기 시흥시 중심상가1길 3-6",
+"phone": "010-3980-2008",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "King hamburger oshxonasi",
+"city": "Pyeongtaek",
+"address": "경기 평택시 팽성읍 안정쇼핑로 4 1층 (팽성읍 안정리)",
+"phone": "0316519937",
+"dup": "킹햄버거 / 킹햄버거 평택",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Choyxona Khiva",
+"city": "Pyeongtaek (address in Cheonan)",
+"address": "충남 천안시 서북구 성환읍 성환중앙로 43-1",
+"phone": "010-2199-9787",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Jasmin oshxonasi",
+"city": "Pyeongtaek (address in Asan)",
+"address": "충남 아산시 둔포면 아산밸리중앙로 89",
+"phone": "010-3286-1810",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "PE1ZDJkcJ0Jd",
+"nm": "쭈꾸미이선생",
+"branch": "본점",
+"addr": "충청남도 아산시 둔포면 석곡리 1674",
+"road_addr": "충청남도 아산시 둔포면 아산밸리중앙로 89 삼성프라자 1층 108, 109호",
+"phone": null,
+"distance": "",
+"category": "쭈꾸미, 쭈꾸미볶음",
+"keyword": [
+{
+"term": "회식",
+"mark": 0
+},
+{
+"term": "배달",
+"mark": 0
+},
+{
+"term": "점심특선",
+"mark": 0
+},
+{
+"term": "셀프바",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 36.9237978,
+"lng": 127.0579281,
+"open_status": "영업 중",
+"score": 51,
+"image": "https://d12zq4w4guyljn.cloudfront.net/300_300_20221109072425999_photo_41b88e5102e3.webp",
+"image_list": [
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20221109072425999_photo_41b88e5102e3.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20221109072426188_photo_41b88e5102e3.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20221109072426376_photo_41b88e5102e3.webp"
+],
+"user_score": 4,
+"review_cnt": 1,
+"display_review": null
+},
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Tandir xona",
+"city": "Pyeongtaek (address in Asan)",
+"address": "충남 아산시 둔포면 둔포리 463-6 1층",
+"phone": "010-5853-7876",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "a065M4UHfOn3",
+"nm": "탄디르호나베이커리",
+"branch": "아산",
+"addr": "충청남도 아산시 둔포면 둔포리 463-6",
+"road_addr": "충청남도 아산시 둔포면 둔포중앙로 125",
+"phone": null,
+"distance": "",
+"category": "만두, 빵집",
+"keyword": [],
+"area": [
+null
+],
+"lat": 36.9295362,
+"lng": 127.0385051,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Barakat Cafe",
+"city": "Pyeongtaek (address in Asan)",
+"address": "충청남도 아산시 둔포면 둔포중앙로161번길 21-2",
+"phone": "010-8207-4445",
+"dup": "",
+"why": "",
+"cat": "cafe",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Al-Fayz Restaurant",
+"city": "Pyeongtaek (address in Asan)",
+"address": "충남 아산시 둔포면 둔포면로 9",
+"phone": "010-5857-4303; 010-4799-4300",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "RfPiYEQMMFyg",
+"nm": "코비즈알파이즈",
+"branch": "아산",
+"addr": "충청남도 아산시 둔포면 둔포리 422-11",
+"road_addr": "충청남도 아산시 둔포면 둔포면로 9",
+"phone": null,
+"distance": "",
+"category": "양식",
+"keyword": [],
+"area": [
+null
+],
+"lat": 36.9277779,
+"lng": 127.0367088,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Samarkand",
+"city": "Pyeongtaek (address in Anseong)",
+"address": "경기 안성시 대덕면 내리 682-4",
+"phone": "010-5938-2764",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "z02smMtMSY1U",
+"nm": "산청자매훠궈",
+"branch": "내리점",
+"addr": "경기도 안성시 대덕면 내리 682-4",
+"road_addr": "경기도 안성시 대덕면 대학6길 8 2층",
+"phone": null,
+"distance": "",
+"category": "훠궈, 무한리필훠궈",
+"keyword": [
+{
+"term": "회식하기좋은",
+"mark": 0
+},
+{
+"term": "저렴",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.0021511,
+"lng": 127.224278,
+"open_status": "영업 중",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Bagdad",
+"city": "Jeju",
+"address": "제주특별자치도 제주시 관덕로8길 34",
+"phone": "064-757-8182",
+"dup": "Bagdad / 바그다드 동문시장",
+"why": "name",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Assalom arab oshxonasi",
+"city": "Jeju",
+"address": "제주 제주시 중앙로2길 7 1층 (삼도이동)",
+"phone": "0647511225",
+"dup": "Asalam Restaurant (restaurant prayer room)",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Fayzli oshxona",
+"city": "Jeju (address in Yeongam, Jeonnam)",
+"address": "전남 영암군 삼호읍 신항로 106",
+"phone": "061-462-1239",
+"dup": "unverified / 파이즐리 어시허나",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Surqash",
+"city": "Jeju (address in Yeongam, Jeonnam)",
+"address": "전남 영암군 삼호읍 대불주거 1로7길31",
+"phone": "010-5795-8111",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Al-Kawthar",
+"city": "Jeju (address in Yeongam, Jeonnam)",
+"address": "전남 영암군 삼호읍 신항로 135-29",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "restaurant",
+"dc": {
+"v_rid": "9ODZDjA8dQgZ",
+"nm": "네팔식당",
+"branch": "영암군",
+"addr": "전라남도 영암군 삼호읍 용당리 2175-2",
+"road_addr": "전남 영암군 삼호읍 신항로 135-29 A동 110호",
+"phone": null,
+"distance": "",
+"category": "인도음식, 네팔음식",
+"keyword": [
+{
+"term": "가정집",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 34.7479477,
+"lng": 126.3707439,
+"open_status": "영업 중",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "food",
+"lead": "Registon Cafe",
+"city": "Jeju (address in Yeongam, Jeonnam)",
+"address": "전남 영암군 삼호읍 신항로 120-16 1층",
+"phone": "010-8439-6776",
+"dup": "",
+"why": "",
+"cat": "cafe",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Bahor kafe",
+"city": "Jeju (address in Yeongam, Jeonnam)",
+"address": "전남 영암군 삼호읍 신항로 135-36",
+"phone": "010-4914-8577",
+"dup": "",
+"why": "",
+"cat": "cafe",
+"dc": {
+"v_rid": "fVf9LgezZnkR",
+"nm": "선창",
+"branch": "영암군",
+"addr": "전라남도 영암군 삼호읍 용당리 1847-6",
+"road_addr": "전남 영암군 삼호읍 신항로 135-36",
+"phone": null,
+"distance": "",
+"category": "막걸리, 해물파전",
+"keyword": [
+{
+"term": "푸짐한",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 34.7483171,
+"lng": 126.370397,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": false
+},
+{
+"kind": "food",
+"lead": "Adnan Kebab",
+"city": "Seoul (mosque-list query)",
+"address": "서울 중구 퇴계로 57",
+"phone": "02-776-6904",
+"dup": "adnan Kebab / unverified",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "mosque",
+"lead": "Namozxona",
+"city": "Seoul",
+"address": "서울 중구 퇴계로 57",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "prayer room",
+"dc": {
+"v_rid": "yBdcd4OIFxU0",
+"nm": "아드난케밥",
+"branch": "회현역",
+"addr": "서울특별시 중구 남창동 46-14",
+"road_addr": "서울특별시 중구 퇴계로 57",
+"phone": null,
+"distance": "",
+"category": "케밥, 양고기",
+"keyword": [
+{
+"term": "간식",
+"mark": 0
+},
+{
+"term": "저렴한",
+"mark": 0
+},
+{
+"term": "테이크아웃",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.5591512,
+"lng": 126.9783251,
+"open_status": "확인필요",
+"score": 54,
+"image": "https://d12zq4w4guyljn.cloudfront.net/300_300_20220907081715254_photo_2c2906c7be9f.webp",
+"image_list": [
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20220907081715254_photo_2c2906c7be9f.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20220907081716062_photo_2c2906c7be9f.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20220907081715649_photo_2c2906c7be9f.webp"
+],
+"user_score": 4,
+"review_cnt": 1,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "mosque",
+"lead": "Sinchon Masjid and Islamic Center",
+"city": "Seoul",
+"address": "서울 마포구 노고산동 4-7",
+"phone": "010-7105-9685",
+"dup": "",
+"why": "",
+"cat": "mosque",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "mosque",
+"lead": "Seul markaziy masjidi (Seoul Central Mosque)",
+"city": "Seoul",
+"address": "서울 용산구 우사단로10길 39 (한남동)",
+"phone": "02-793-6908; 02-794-7304",
+"dup": "Seoul Central Masjid (서울중앙성원)",
+"why": "addr",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Al-Tavhid masjidi",
+"city": "Seoul",
+"address": "서울특별시 동대문구 장안동 237-38",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "mosque",
+"lead": "Al-Falah islamic mosque",
+"city": "Seoul",
+"address": "서울 영등포구 신길로60다길 21 1, 2층",
+"phone": "0507-1391-1238",
+"dup": "",
+"why": "",
+"cat": "mosque",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "mosque",
+"lead": "Masjid Noor",
+"city": "Seoul",
+"address": "서울 광진구 동일로56길 11 지하층",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "mosque",
+"lead": "Masjid al-Aqso",
+"city": "Busan",
+"address": "부산 남구 수영로298번길 37 B01층",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "mosque",
+"lead": "Fezzan e Madina",
+"city": "Busan",
+"address": "부산 사상구 괘법동 525-69 B1호",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque",
+"dc": {
+"v_rid": "w0OULAb2lKQm",
+"nm": "목구멍",
+"branch": "사상점",
+"addr": "부산광역시 사상구 괘법동 525-69",
+"road_addr": "부산광역시 사상구 사상로233번길 29 1층",
+"phone": null,
+"distance": "",
+"category": "삼겹살, 솥뚜껑삼겹살",
+"keyword": [
+{
+"term": "술모임",
+"mark": 0
+},
+{
+"term": "무료주차",
+"mark": 0
+},
+{
+"term": "서민적인",
+"mark": 0
+},
+{
+"term": "와인콜키지",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 35.1655988,
+"lng": 128.9811608,
+"open_status": "영업 중",
+"score": 55,
+"image": "https://d12zq4w4guyljn.cloudfront.net/300_300_20260219043029_photo1_006fe00f4787.webp",
+"image_list": [
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20260219043029_photo1_006fe00f4787.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20260208074500841_photo_.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20260208071154_photo1_943f8cf64902.webp"
+],
+"user_score": 5,
+"review_cnt": 6,
+"display_review": null
+},
+"dc_foreign": false
+},
+{
+"kind": "mosque",
+"lead": "Pusan markaziy masjidi (Busan Central Mosque)",
+"city": "Busan",
+"address": "부산 금정구 금단로 113-13 (남산동)",
+"phone": "0515189991",
+"dup": "Busan Al-Fatah Masjid (부산성원)",
+"why": "phone",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Masjid Bahrul Hidayah",
+"city": "Busan",
+"address": "부산시 중구 중구로 6 번길 6-1",
+"phone": "051-518-9991",
+"dup": "",
+"why": "phone",
+"cat": "mosque",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "mosque",
+"lead": "Al-Madina Masjid",
+"city": "Busan",
+"address": "부산 사하구 장평로145번길 47",
+"phone": "051-291-0786",
+"dup": "",
+"why": "",
+"cat": "mosque",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "mosque",
+"lead": "Masjid Hidayatullah",
+"city": "Busan",
+"address": "부산 사하구 장림동 328-16 3층",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque",
+"dc": {
+"v_rid": "0FqCQ3VUrXAA",
+"nm": "더원포차",
+"branch": "장림",
+"addr": "부산광역시 사하구 장림동 328-16",
+"road_addr": "부산광역시 사하구 장림번영로 6",
+"phone": null,
+"distance": "",
+"category": "포장마차",
+"keyword": [],
+"area": [
+null
+],
+"lat": 35.0820218,
+"lng": 128.9665131,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": false
+},
+{
+"kind": "mosque",
+"lead": "Al-Hidayah masjidi",
+"city": "Gimhae (Busan query)",
+"address": "경상남도 김해시 안동 203-1 2층",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque",
+"dc": {
+"v_rid": "A5nLYk0jHDy7",
+"nm": "대복식당",
+"branch": "김해",
+"addr": "경상남도 김해시 안동 203-1",
+"road_addr": "경상남도 김해시 삼안로77번길 10",
+"phone": null,
+"distance": "",
+"category": "백반",
+"keyword": [],
+"area": [
+null
+],
+"lat": 35.236681,
+"lng": 128.9162721,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": false
+},
+{
+"kind": "mosque",
+"lead": "Inchon (부평구) masjidi",
+"city": "Incheon",
+"address": "인천 부평구 마장로 5 (십정동)",
+"phone": "0325122612",
+"dup": "Bupyeong Masjid / Faizan-e-Madinah (부평성원)",
+"why": "addr",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Masjid al-Tauba",
+"city": "Incheon",
+"address": "인천 연수구 함박로92번길3, 2층",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "mosque",
+"lead": "Inchon (미추홀구) masjidi",
+"city": "Incheon",
+"address": "인천 미추홀구 경인로 177 (도화동)",
+"phone": "0328738200",
+"dup": "Incheon Gajwa Masjid (인천가좌성원)",
+"why": "phone",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Incheon Sadanji Masjidi",
+"city": "Incheon",
+"address": "인천 연수구 비류대로433번길 12 4층",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "mosque",
+"lead": "Asrafia",
+"city": "Incheon",
+"address": "인천 미추홀구 용현동 172-19",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "mosque",
+"lead": "Inchon (서구) masjidi",
+"city": "Incheon",
+"address": "인천 서구 가정로126번길 23-6",
+"phone": "01030903111",
+"dup": "Incheon Gajwa Masjid (인천가좌성원)",
+"why": "addr",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Baitul Mamur South East Masjid",
+"city": "Incheon",
+"address": "인천 남동구 고잔동 629",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "mosque",
+"lead": "Masjid al-Bukhari",
+"city": "Ansan",
+"address": "경기 안산시 상록구 학사1길 2",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque",
+"dc": {
+"v_rid": "T889UyVYjYl9",
+"nm": "RAYHON",
+"branch": "안산",
+"addr": "경기도 안산시 상록구 사동 1169",
+"road_addr": "경기도 안산시 상록구 학사1길 2",
+"phone": null,
+"distance": "",
+"category": "러시아음식, 우즈베키스탄",
+"keyword": [
+{
+"term": "현지인",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.3006151,
+"lng": 126.8404873,
+"open_status": "확인필요",
+"score": 25,
+"image": "https://s3-ap-northeast-1.amazonaws.com/dcicons/new/images/web/noimage/1.jpg",
+"image_list": [],
+"user_score": 0,
+"review_cnt": 0,
+"display_review": null
+},
+"dc_foreign": true
+},
+{
+"kind": "mosque",
+"lead": "Bilol Masjidi",
+"city": "Ansan",
+"address": "경기도 안산시 단원구 원곡동 753-15 지하1층",
+"phone": "031-491-0786",
+"dup": "",
+"why": "",
+"cat": "mosque",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "mosque",
+"lead": "Ansan Masjid",
+"city": "Ansan",
+"address": "경기 안산시 단원구 원곡공원로 16-1",
+"phone": "031-492-1948",
+"dup": "Ansan Masjid (안산성원)",
+"why": "phone",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Jeongwang Islamic Center",
+"city": "Ansan (address in Siheung)",
+"address": "경기도 시흥시 큰솔로46번길 8-1",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "mosque",
+"lead": "Al Madina Masjid Minhaj Islamic Center Sihwa",
+"city": "Ansan (address in Siheung)",
+"address": "경기 시흥시 정왕동 1284-10",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque",
+"dc": null,
+"dc_foreign": false
+},
+{
+"kind": "mosque",
+"lead": "Namyang Islam",
+"city": "Ansan (address in Hwaseong)",
+"address": "경기 화성시 남양읍 남양시장로 81 3F",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque",
+"dc": {
+"v_rid": "iCOCUf1SLiuN",
+"nm": "옛날통닭",
+"branch": "남양점",
+"addr": "경기도 화성시 만세구 남양읍 남양리 1267-7",
+"road_addr": "경기 화성시 만세구 남양읍 남양시장로 81",
+"phone": null,
+"distance": "",
+"category": "통닭, 옛날통닭",
+"keyword": [
+{
+"term": "야식",
+"mark": 0
+},
+{
+"term": "배달",
+"mark": 0
+},
+{
+"term": "저렴",
+"mark": 0
+}
+],
+"area": [
+null
+],
+"lat": 37.2098604,
+"lng": 126.8180973,
+"open_status": "영업 중",
+"score": 43,
+"image": "https://d12zq4w4guyljn.cloudfront.net/300_300_20230528061600242_photo_64094117c915.webp",
+"image_list": [
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20230528061600242_photo_64094117c915.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20230528061600466_photo_64094117c915.webp",
+"https://d12zq4w4guyljn.cloudfront.net/300_300_20230528061600696_photo_64094117c915.webp"
+],
+"user_score": 4,
+"review_cnt": 1,
+"display_review": null
+},
+"dc_foreign": false
+},
+{
+"kind": "mosque",
+"lead": "Namozxona",
+"city": "Ansan (address in Siheung)",
+"address": "경기도 시흥시 정왕동 2041-8 1층",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "prayer room",
+"dc": null,
+"dc_foreign": false
+}
+]

@@ -1,0 +1,1790 @@
+{
+ "version": "1.0",
+ "last_checked": "2026-10-20",
+ "romanization": "Revised Romanization of Korean (approximate, pronunciation-based)",
+ "hangul": {
+  "intro": {
+   "uz": "Hangul — koreys alifbosi. Bo'g'in undosh + unli (+ oxirgi undosh) bilan bitta blokka yoziladi: ㅎ+ㅏ+ㄴ = 한.",
+   "ru": "Хангыль — корейский алфавит. Слог пишется одним блоком: согласная + гласная (+ конечная согласная): ㅎ+ㅏ+ㄴ = 한.",
+   "en": "Hangul is the Korean alphabet. Each syllable is written as one block: consonant + vowel (+ final consonant): ㅎ+ㅏ+ㄴ = 한."
+  },
+  "consonants": [
+   {
+    "char": "ㄱ",
+    "rr": "g/k",
+    "name": "giyeok"
+   },
+   {
+    "char": "ㄴ",
+    "rr": "n",
+    "name": "nieun"
+   },
+   {
+    "char": "ㄷ",
+    "rr": "d/t",
+    "name": "digeut"
+   },
+   {
+    "char": "ㄹ",
+    "rr": "r/l",
+    "name": "rieul"
+   },
+   {
+    "char": "ㅁ",
+    "rr": "m",
+    "name": "mieum"
+   },
+   {
+    "char": "ㅂ",
+    "rr": "b/p",
+    "name": "bieup"
+   },
+   {
+    "char": "ㅅ",
+    "rr": "s",
+    "name": "siot"
+   },
+   {
+    "char": "ㅇ",
+    "rr": "-/ng",
+    "name": "ieung"
+   },
+   {
+    "char": "ㅈ",
+    "rr": "j",
+    "name": "jieut"
+   },
+   {
+    "char": "ㅊ",
+    "rr": "ch",
+    "name": "chieut"
+   },
+   {
+    "char": "ㅋ",
+    "rr": "k",
+    "name": "kieuk"
+   },
+   {
+    "char": "ㅌ",
+    "rr": "t",
+    "name": "tieut"
+   },
+   {
+    "char": "ㅍ",
+    "rr": "p",
+    "name": "pieup"
+   },
+   {
+    "char": "ㅎ",
+    "rr": "h",
+    "name": "hieut"
+   },
+   {
+    "char": "ㄲ",
+    "rr": "kk",
+    "name": "ssanggiyeok"
+   },
+   {
+    "char": "ㄸ",
+    "rr": "tt",
+    "name": "ssangdigeut"
+   },
+   {
+    "char": "ㅃ",
+    "rr": "pp",
+    "name": "ssangbieup"
+   },
+   {
+    "char": "ㅆ",
+    "rr": "ss",
+    "name": "ssangsiot"
+   },
+   {
+    "char": "ㅉ",
+    "rr": "jj",
+    "name": "ssangjieut"
+   }
+  ],
+  "consonant_notes": {
+   "uz": "ㄱㄷㅂㅈ so'z boshida yumshoqroq (k/t/p/ch ga yaqin), unlilar orasida g/d/b/j. Qo'sh undoshlar (ㄲㄸㅃㅆㅉ) tarang, nafassiz aytiladi. ㅇ bo'g'in boshida tovushsiz, oxirida 'ng'.",
+   "ru": "ㄱㄷㅂㅈ в начале слова звучат мягко (ближе к к/т/п/ч), между гласными — г/д/б/дж. Двойные (ㄲㄸㅃㅆㅉ) — напряжённые, без придыхания. ㅇ в начале слога не читается, в конце — «нг».",
+   "en": "ㄱㄷㅂㅈ sound lighter at the start of a word (close to k/t/p/ch) and voiced (g/d/b/j) between vowels. Double consonants are tense and unaspirated. ㅇ is silent at the start of a syllable and 'ng' at the end."
+  },
+  "vowels": [
+   {
+    "char": "ㅏ",
+    "rr": "a"
+   },
+   {
+    "char": "ㅑ",
+    "rr": "ya"
+   },
+   {
+    "char": "ㅓ",
+    "rr": "eo"
+   },
+   {
+    "char": "ㅕ",
+    "rr": "yeo"
+   },
+   {
+    "char": "ㅗ",
+    "rr": "o"
+   },
+   {
+    "char": "ㅛ",
+    "rr": "yo"
+   },
+   {
+    "char": "ㅜ",
+    "rr": "u"
+   },
+   {
+    "char": "ㅠ",
+    "rr": "yu"
+   },
+   {
+    "char": "ㅡ",
+    "rr": "eu"
+   },
+   {
+    "char": "ㅣ",
+    "rr": "i"
+   },
+   {
+    "char": "ㅐ",
+    "rr": "ae"
+   },
+   {
+    "char": "ㅒ",
+    "rr": "yae"
+   },
+   {
+    "char": "ㅔ",
+    "rr": "e"
+   },
+   {
+    "char": "ㅖ",
+    "rr": "ye"
+   },
+   {
+    "char": "ㅘ",
+    "rr": "wa"
+   },
+   {
+    "char": "ㅙ",
+    "rr": "wae"
+   },
+   {
+    "char": "ㅚ",
+    "rr": "oe"
+   },
+   {
+    "char": "ㅝ",
+    "rr": "wo"
+   },
+   {
+    "char": "ㅞ",
+    "rr": "we"
+   },
+   {
+    "char": "ㅟ",
+    "rr": "wi"
+   },
+   {
+    "char": "ㅢ",
+    "rr": "ui"
+   }
+  ],
+  "vowel_notes": {
+   "uz": "ㅓ (eo) — og'izni ochib aytiladigan 'o'; ㅡ (eu) — lablarni cho'zmasdan 'i'/'ы'ga yaqin. ㅐ va ㅔ bugungi talaffuzda deyarli bir xil ('e').",
+   "ru": "ㅓ (eo) — открытое «о»; ㅡ (eu) — близко к «ы» без округления губ. ㅐ и ㅔ сейчас звучат почти одинаково («э»).",
+   "en": "ㅓ (eo) is an open 'o' sound; ㅡ (eu) is like an unrounded 'oo'/Russian 'ы'. ㅐ and ㅔ sound almost the same today ('e')."
+  },
+  "batchim": {
+   "explain": {
+    "uz": "Batchim — bo'g'in ostidagi oxirgi undosh. Oxirida faqat 7 tovush aytiladi: k, n, t, l, m, p, ng. Keyingi bo'g'in unli bilan boshlansa, batchim unga o'tadi: 한국어 → [han-gu-geo].",
+    "ru": "Пачхим — конечная согласная внизу слога. В конце звучат только 7 звуков: k, n, t, l, m, p, ng. Если следующий слог начинается с гласной, пачхим переходит в него: 한국어 → [хан-гу-гё].",
+    "en": "Batchim is the final consonant at the bottom of a block. Only 7 sounds occur finally: k, n, t, l, m, p, ng. Before a vowel the batchim carries over: 한국어 → [han-gu-geo]."
+   },
+   "groups": [
+    {
+     "sound": "k",
+     "letters": "ㄱ ㅋ ㄲ",
+     "example": "부엌 (bueok)"
+    },
+    {
+     "sound": "n",
+     "letters": "ㄴ",
+     "example": "돈 (don)"
+    },
+    {
+     "sound": "t",
+     "letters": "ㄷ ㅌ ㅅ ㅆ ㅈ ㅊ ㅎ",
+     "example": "옷 (ot)"
+    },
+    {
+     "sound": "l",
+     "letters": "ㄹ",
+     "example": "물 (mul)"
+    },
+    {
+     "sound": "m",
+     "letters": "ㅁ",
+     "example": "밤 (bam)"
+    },
+    {
+     "sound": "p",
+     "letters": "ㅂ ㅍ",
+     "example": "밥 (bap)"
+    },
+    {
+     "sound": "ng",
+     "letters": "ㅇ",
+     "example": "방 (bang)"
+    }
+   ]
+  }
+ },
+ "lessons": [
+  {
+   "id": "greetings",
+   "title": {
+    "uz": "Salomlashish",
+    "ru": "Приветствия",
+    "en": "Greetings"
+   },
+   "phrases": [
+    {
+     "ko": "안녕하세요.",
+     "rr": "Annyeonghaseyo.",
+     "uz": "Assalomu alaykum / Salom.",
+     "ru": "Здравствуйте.",
+     "en": "Hello."
+    },
+    {
+     "ko": "처음 뵙겠습니다.",
+     "rr": "Cheoeum boepgetseumnida.",
+     "uz": "Tanishganimdan xursandman (birinchi uchrashuv).",
+     "ru": "Рад познакомиться (при первой встрече).",
+     "en": "Nice to meet you (first meeting)."
+    },
+    {
+     "ko": "저는 우즈베키스탄 사람이에요.",
+     "rr": "Jeoneun Ujeubekiseutan saramieyo.",
+     "uz": "Men o'zbekistonlikman.",
+     "ru": "Я из Узбекистана.",
+     "en": "I'm from Uzbekistan."
+    },
+    {
+     "ko": "제 이름은 알리예요.",
+     "rr": "Je ireumeun Alliyeyo.",
+     "uz": "Mening ismim Ali.",
+     "ru": "Меня зовут Али.",
+     "en": "My name is Ali."
+    },
+    {
+     "ko": "감사합니다.",
+     "rr": "Gamsahamnida.",
+     "uz": "Rahmat.",
+     "ru": "Спасибо.",
+     "en": "Thank you."
+    },
+    {
+     "ko": "죄송합니다.",
+     "rr": "Joesonghamnida.",
+     "uz": "Kechirasiz (uzr so'rash).",
+     "ru": "Извините (прошу прощения).",
+     "en": "I'm sorry."
+    },
+    {
+     "ko": "괜찮아요.",
+     "rr": "Gwaenchanayo.",
+     "uz": "Hechqisi yo'q / Yaxshi.",
+     "ru": "Ничего страшного / Всё в порядке.",
+     "en": "It's okay."
+    },
+    {
+     "ko": "안녕히 가세요.",
+     "rr": "Annyeonghi gaseyo.",
+     "uz": "Xayr (ketayotganga).",
+     "ru": "До свидания (уходящему).",
+     "en": "Goodbye (to someone leaving)."
+    },
+    {
+     "ko": "안녕히 계세요.",
+     "rr": "Annyeonghi gyeseyo.",
+     "uz": "Xayr (qolayotganga).",
+     "ru": "До свидания (остающемуся).",
+     "en": "Goodbye (to someone staying)."
+    },
+    {
+     "ko": "다시 한번 말해 주세요.",
+     "rr": "Dasi hanbeon malhae juseyo.",
+     "uz": "Iltimos, yana bir marta ayting.",
+     "ru": "Повторите, пожалуйста, ещё раз.",
+     "en": "Please say it again."
+    }
+   ],
+   "level": "beginner"
+  },
+  {
+   "id": "numbers",
+   "title": {
+    "uz": "Raqamlar",
+    "ru": "Числа",
+    "en": "Numbers"
+   },
+   "phrases": [
+    {
+     "ko": "하나, 둘, 셋, 넷, 다섯",
+     "rr": "hana, dul, set, net, daseot",
+     "uz": "1–5 (koreyscha sanoq: soat, dona, yosh uchun)",
+     "ru": "1–5 (корейский счёт: часы, штуки, возраст)",
+     "en": "1–5 (native: hours, items, age)"
+    },
+    {
+     "ko": "여섯, 일곱, 여덟, 아홉, 열",
+     "rr": "yeoseot, ilgop, yeodeol, ahop, yeol",
+     "uz": "6–10 (koreyscha sanoq)",
+     "ru": "6–10 (корейский счёт)",
+     "en": "6–10 (native)"
+    },
+    {
+     "ko": "일, 이, 삼, 사, 오",
+     "rr": "il, i, sam, sa, o",
+     "uz": "1–5 (xitoycha sanoq: pul, sana, telefon raqami uchun)",
+     "ru": "1–5 (китайский счёт: деньги, даты, номера)",
+     "en": "1–5 (Sino: money, dates, phone numbers)"
+    },
+    {
+     "ko": "육, 칠, 팔, 구, 십",
+     "rr": "yuk, chil, pal, gu, sip",
+     "uz": "6–10 (xitoycha sanoq)",
+     "ru": "6–10 (китайский счёт)",
+     "en": "6–10 (Sino)"
+    },
+    {
+     "ko": "백, 천, 만",
+     "rr": "baek, cheon, man",
+     "uz": "100, 1 000, 10 000",
+     "ru": "100, 1 000, 10 000",
+     "en": "100, 1,000, 10,000"
+    },
+    {
+     "ko": "사과 세 개 주세요.",
+     "rr": "Sagwa se gae juseyo.",
+     "uz": "Uchta olma bering.",
+     "ru": "Дайте три яблока.",
+     "en": "Three apples, please."
+    },
+    {
+     "ko": "만 원이에요.",
+     "rr": "Man wonieyo.",
+     "uz": "10 000 von bo'ladi.",
+     "ru": "Это 10 000 вон.",
+     "en": "It's 10,000 won."
+    },
+    {
+     "ko": "제 전화번호는 공일공-일이삼사-오육칠팔이에요.",
+     "rr": "Je jeonhwabeonhoneun gong-il-gong il-i-sam-sa o-yuk-chil-pal-ieyo.",
+     "uz": "Telefon raqamim 010-1234-5678.",
+     "ru": "Мой номер 010-1234-5678.",
+     "en": "My phone number is 010-1234-5678."
+    },
+    {
+     "ko": "몇 살이에요?",
+     "rr": "Myeot sarieyo?",
+     "uz": "Necha yoshdasiz?",
+     "ru": "Сколько вам лет?",
+     "en": "How old are you?"
+    },
+    {
+     "ko": "스물다섯 살이에요.",
+     "rr": "Seumuldaseot sarieyo.",
+     "uz": "Yigirma besh yoshdaman.",
+     "ru": "Мне двадцать пять лет.",
+     "en": "I'm twenty-five."
+    }
+   ],
+   "level": "beginner"
+  },
+  {
+   "id": "time_dates",
+   "title": {
+    "uz": "Vaqt va sanalar",
+    "ru": "Время и даты",
+    "en": "Time and dates"
+   },
+   "phrases": [
+    {
+     "ko": "지금 몇 시예요?",
+     "rr": "Jigeum myeot siyeyo?",
+     "uz": "Hozir soat necha?",
+     "ru": "Который час?",
+     "en": "What time is it now?"
+    },
+    {
+     "ko": "세 시 삼십 분이에요.",
+     "rr": "Se si samsip bunieyo.",
+     "uz": "Soat uch yarim (3:30).",
+     "ru": "Половина четвёртого (3:30).",
+     "en": "It's 3:30."
+    },
+    {
+     "ko": "오늘은 몇 월 며칠이에요?",
+     "rr": "Oneureun myeot wol myeochirieyo?",
+     "uz": "Bugun nechanchi sana?",
+     "ru": "Какое сегодня число?",
+     "en": "What's the date today?"
+    },
+    {
+     "ko": "시월 이십 일이에요.",
+     "rr": "Siwol isip irieyo.",
+     "uz": "20-oktyabr.",
+     "ru": "20 октября.",
+     "en": "It's October 20th."
+    },
+    {
+     "ko": "오늘은 무슨 요일이에요?",
+     "rr": "Oneureun museun yoirieyo?",
+     "uz": "Bugun haftaning qaysi kuni?",
+     "ru": "Какой сегодня день недели?",
+     "en": "What day is it today?"
+    },
+    {
+     "ko": "월요일부터 금요일까지 일해요.",
+     "rr": "Woryoilbuteo geumyoilkkaji ilhaeyo.",
+     "uz": "Dushanbadan jumagacha ishlayman.",
+     "ru": "Работаю с понедельника по пятницу.",
+     "en": "I work Monday to Friday."
+    },
+    {
+     "ko": "어제, 오늘, 내일",
+     "rr": "eoje, oneul, naeil",
+     "uz": "kecha, bugun, ertaga",
+     "ru": "вчера, сегодня, завтра",
+     "en": "yesterday, today, tomorrow"
+    },
+    {
+     "ko": "아침, 점심, 저녁",
+     "rr": "achim, jeomsim, jeonyeok",
+     "uz": "ertalab, tush, kechqurun",
+     "ru": "утро, обед, вечер",
+     "en": "morning, lunch(time), evening"
+    },
+    {
+     "ko": "몇 시에 끝나요?",
+     "rr": "Myeot sie kkeunnayo?",
+     "uz": "Soat nechada tugaydi?",
+     "ru": "Во сколько заканчивается?",
+     "en": "What time does it end?"
+    },
+    {
+     "ko": "다음 주 토요일에 만나요.",
+     "rr": "Daeum ju toyoire mannayo.",
+     "uz": "Kelasi hafta shanba kuni ko'rishamiz.",
+     "ru": "Увидимся в следующую субботу.",
+     "en": "Let's meet next Saturday."
+    }
+   ],
+   "level": "beginner"
+  },
+  {
+   "id": "work_factory",
+   "title": {
+    "uz": "Ish va zavod",
+    "ru": "Работа и завод",
+    "en": "Work and factory"
+   },
+   "phrases": [
+    {
+     "ko": "오늘 몇 시까지 일해요?",
+     "rr": "Oneul myeot sikkaji ilhaeyo?",
+     "uz": "Bugun soat nechagacha ishlaymiz?",
+     "ru": "До скольки сегодня работаем?",
+     "en": "Until what time do we work today?"
+    },
+    {
+     "ko": "이거 어떻게 해요?",
+     "rr": "Igeo eotteoke haeyo?",
+     "uz": "Buni qanday qilaman?",
+     "ru": "Как это делать?",
+     "en": "How do I do this?"
+    },
+    {
+     "ko": "한 번 보여 주세요.",
+     "rr": "Han beon boyeo juseyo.",
+     "uz": "Bir marta ko'rsatib bering.",
+     "ru": "Покажите один раз, пожалуйста.",
+     "en": "Please show me once."
+    },
+    {
+     "ko": "다 했어요.",
+     "rr": "Da haesseoyo.",
+     "uz": "Tugatdim.",
+     "ru": "Я закончил(а).",
+     "en": "I'm done."
+    },
+    {
+     "ko": "잔업이 있어요?",
+     "rr": "Janeobi isseoyo?",
+     "uz": "Qo'shimcha ish (overtime) bormi?",
+     "ru": "Есть сверхурочная работа?",
+     "en": "Is there overtime?"
+    },
+    {
+     "ko": "야간 근무예요.",
+     "rr": "Yagan geunmuyeyo.",
+     "uz": "Tungi smena.",
+     "ru": "Ночная смена.",
+     "en": "It's the night shift."
+    },
+    {
+     "ko": "쉬는 시간이 언제예요?",
+     "rr": "Swineun sigani eonjeyeyo?",
+     "uz": "Tanaffus qachon?",
+     "ru": "Когда перерыв?",
+     "en": "When is the break?"
+    },
+    {
+     "ko": "기계가 고장 났어요.",
+     "rr": "Gigyega gojang nasseoyo.",
+     "uz": "Mashina buzilib qoldi.",
+     "ru": "Станок сломался.",
+     "en": "The machine is broken."
+    },
+    {
+     "ko": "재료가 다 떨어졌어요.",
+     "rr": "Jaeryoga da tteoreojyeosseoyo.",
+     "uz": "Material tugab qoldi.",
+     "ru": "Материал закончился.",
+     "en": "We've run out of material."
+    },
+    {
+     "ko": "내일 하루 쉬어도 돼요?",
+     "rr": "Naeil haru swieodo dwaeyo?",
+     "uz": "Ertaga bir kun dam olsam bo'ladimi?",
+     "ru": "Можно мне завтра взять выходной?",
+     "en": "May I take tomorrow off?"
+    }
+   ],
+   "level": "beginner"
+  },
+  {
+   "id": "safety",
+   "title": {
+    "uz": "Ishda xavfsizlik",
+    "ru": "Безопасность на работе",
+    "en": "Safety at work"
+   },
+   "phrases": [
+    {
+     "ko": "조심하세요!",
+     "rr": "Josimhaseyo!",
+     "uz": "Ehtiyot bo'ling!",
+     "ru": "Осторожно!",
+     "en": "Be careful!"
+    },
+    {
+     "ko": "위험해요!",
+     "rr": "Wiheomhaeyo!",
+     "uz": "Xavfli!",
+     "ru": "Опасно!",
+     "en": "It's dangerous!"
+    },
+    {
+     "ko": "멈추세요!",
+     "rr": "Meomchuseyo!",
+     "uz": "To'xtang!",
+     "ru": "Стойте! / Остановите!",
+     "en": "Stop!"
+    },
+    {
+     "ko": "안전모를 쓰세요.",
+     "rr": "Anjeonmoreul sseuseyo.",
+     "uz": "Kaskani kiying.",
+     "ru": "Наденьте каску.",
+     "en": "Put on your hard hat."
+    },
+    {
+     "ko": "장갑을 끼세요.",
+     "rr": "Janggabeul kkiseyo.",
+     "uz": "Qo'lqopni kiying.",
+     "ru": "Наденьте перчатки.",
+     "en": "Put on your gloves."
+    },
+    {
+     "ko": "다쳤어요.",
+     "rr": "Dachyeosseoyo.",
+     "uz": "Jarohatlandim.",
+     "ru": "Я поранился (поранилась).",
+     "en": "I got hurt."
+    },
+    {
+     "ko": "손가락을 베었어요.",
+     "rr": "Songaragеul beeosseoyo.",
+     "uz": "Barmog'imni kesib oldim.",
+     "ru": "Я порезал(а) палец.",
+     "en": "I cut my finger."
+    },
+    {
+     "ko": "불이 났어요!",
+     "rr": "Buri nasseoyo!",
+     "uz": "Yong'in chiqdi!",
+     "ru": "Пожар!",
+     "en": "There's a fire!"
+    },
+    {
+     "ko": "비상구가 어디예요?",
+     "rr": "Bisangguga eodiyeyo?",
+     "uz": "Favqulodda chiqish qayerda?",
+     "ru": "Где запасной выход?",
+     "en": "Where is the emergency exit?"
+    },
+    {
+     "ko": "이 일은 처음이라서 교육이 필요해요.",
+     "rr": "I ireun cheoeumiraseo gyoyugi piryohaeyo.",
+     "uz": "Bu ishni birinchi marta qilyapman, o'rgatish kerak.",
+     "ru": "Я делаю это впервые, мне нужен инструктаж.",
+     "en": "This is my first time, so I need training."
+    }
+   ],
+   "level": "beginner"
+  },
+  {
+   "id": "hospital_pharmacy",
+   "title": {
+    "uz": "Shifoxona va dorixona",
+    "ru": "Больница и аптека",
+    "en": "Hospital and pharmacy"
+   },
+   "phrases": [
+    {
+     "ko": "병원에 가고 싶어요.",
+     "rr": "Byeongwone gago sipeoyo.",
+     "uz": "Shifoxonaga bormoqchiman.",
+     "ru": "Я хочу пойти в больницу.",
+     "en": "I want to go to the hospital."
+    },
+    {
+     "ko": "어디가 아프세요?",
+     "rr": "Eodiga apeuseyo?",
+     "uz": "Qayeringiz og'riyapti?",
+     "ru": "Что у вас болит?",
+     "en": "Where does it hurt?"
+    },
+    {
+     "ko": "머리가 아파요.",
+     "rr": "Meoriga apayo.",
+     "uz": "Boshim og'riyapti.",
+     "ru": "У меня болит голова.",
+     "en": "I have a headache."
+    },
+    {
+     "ko": "배가 아파요.",
+     "rr": "Baega apayo.",
+     "uz": "Qornim og'riyapti.",
+     "ru": "У меня болит живот.",
+     "en": "I have a stomachache."
+    },
+    {
+     "ko": "열이 나요.",
+     "rr": "Yeori nayo.",
+     "uz": "Isitmam bor.",
+     "ru": "У меня температура.",
+     "en": "I have a fever."
+    },
+    {
+     "ko": "감기에 걸렸어요.",
+     "rr": "Gamgie geollyeosseoyo.",
+     "uz": "Shamollab qoldim.",
+     "ru": "Я простудился (простудилась).",
+     "en": "I caught a cold."
+    },
+    {
+     "ko": "건강보험 있어요.",
+     "rr": "Geongangboheom isseoyo.",
+     "uz": "Tibbiy sug'urtam bor.",
+     "ru": "У меня есть медстраховка.",
+     "en": "I have health insurance."
+    },
+    {
+     "ko": "통역 서비스가 있어요?",
+     "rr": "Tongyeok seobiseuga isseoyo?",
+     "uz": "Tarjimon xizmati bormi?",
+     "ru": "Есть услуги переводчика?",
+     "en": "Is there an interpreter service?"
+    },
+    {
+     "ko": "이 약은 하루에 몇 번 먹어요?",
+     "rr": "I yageun harue myeot beon meogeoyo?",
+     "uz": "Bu dorini kuniga necha marta ichaman?",
+     "ru": "Сколько раз в день принимать это лекарство?",
+     "en": "How many times a day do I take this medicine?"
+    },
+    {
+     "ko": "진통제 주세요.",
+     "rr": "Jintongje juseyo.",
+     "uz": "Og'riq qoldiruvchi dori bering.",
+     "ru": "Дайте обезболивающее.",
+     "en": "Painkillers, please."
+    }
+   ],
+   "level": "beginner"
+  },
+  {
+   "id": "shopping",
+   "title": {
+    "uz": "Xarid",
+    "ru": "Покупки",
+    "en": "Shopping"
+   },
+   "phrases": [
+    {
+     "ko": "이거 얼마예요?",
+     "rr": "Igeo eolmayeyo?",
+     "uz": "Bu qancha turadi?",
+     "ru": "Сколько это стоит?",
+     "en": "How much is this?"
+    },
+    {
+     "ko": "너무 비싸요.",
+     "rr": "Neomu bissayo.",
+     "uz": "Juda qimmat.",
+     "ru": "Слишком дорого.",
+     "en": "It's too expensive."
+    },
+    {
+     "ko": "좀 깎아 주세요.",
+     "rr": "Jom kkakka juseyo.",
+     "uz": "Biroz arzonlashtirib bering.",
+     "ru": "Сделайте скидку, пожалуйста.",
+     "en": "Please give me a discount."
+    },
+    {
+     "ko": "카드 돼요?",
+     "rr": "Kadeu dwaeyo?",
+     "uz": "Karta bilan to'lasa bo'ladimi?",
+     "ru": "Можно картой?",
+     "en": "Can I pay by card?"
+    },
+    {
+     "ko": "봉투 하나 주세요.",
+     "rr": "Bongtu hana juseyo.",
+     "uz": "Bitta paket bering.",
+     "ru": "Дайте один пакет.",
+     "en": "One bag, please."
+    },
+    {
+     "ko": "다른 색깔 있어요?",
+     "rr": "Dareun saekkkal isseoyo?",
+     "uz": "Boshqa rangi bormi?",
+     "ru": "Есть другой цвет?",
+     "en": "Do you have another color?"
+    },
+    {
+     "ko": "입어 봐도 돼요?",
+     "rr": "Ibeo bwado dwaeyo?",
+     "uz": "Kiyib ko'rsam bo'ladimi?",
+     "ru": "Можно примерить?",
+     "en": "Can I try it on?"
+    },
+    {
+     "ko": "영수증 주세요.",
+     "rr": "Yeongsujeung juseyo.",
+     "uz": "Chekni bering.",
+     "ru": "Дайте чек, пожалуйста.",
+     "en": "Receipt, please."
+    },
+    {
+     "ko": "환불돼요?",
+     "rr": "Hwanbuldwaeyo?",
+     "uz": "Pulni qaytarsa bo'ladimi?",
+     "ru": "Можно вернуть деньги?",
+     "en": "Can I get a refund?"
+    },
+    {
+     "ko": "돼지고기 들어 있어요?",
+     "rr": "Dwaejigogi deureo isseoyo?",
+     "uz": "Ichida cho'chqa go'shti bormi?",
+     "ru": "Здесь есть свинина?",
+     "en": "Does this contain pork?"
+    }
+   ],
+   "level": "beginner"
+  },
+  {
+   "id": "restaurant",
+   "title": {
+    "uz": "Restoran",
+    "ru": "Ресторан",
+    "en": "Restaurant"
+   },
+   "phrases": [
+    {
+     "ko": "메뉴판 좀 주세요.",
+     "rr": "Menyupan jom juseyo.",
+     "uz": "Menyuni bering.",
+     "ru": "Дайте меню, пожалуйста.",
+     "en": "The menu, please."
+    },
+    {
+     "ko": "두 명이에요.",
+     "rr": "Du myeongieyo.",
+     "uz": "Ikki kishimiz.",
+     "ru": "Нас двое.",
+     "en": "Two people."
+    },
+    {
+     "ko": "이거 하나 주세요.",
+     "rr": "Igeo hana juseyo.",
+     "uz": "Bundan bitta bering.",
+     "ru": "Одну такую, пожалуйста.",
+     "en": "One of these, please."
+    },
+    {
+     "ko": "돼지고기 빼 주세요.",
+     "rr": "Dwaejigogi ppae juseyo.",
+     "uz": "Cho'chqa go'shtini qo'shmang.",
+     "ru": "Без свинины, пожалуйста.",
+     "en": "No pork, please."
+    },
+    {
+     "ko": "술은 안 마셔요.",
+     "rr": "Sureun an masyeoyo.",
+     "uz": "Spirtli ichimlik ichmayman.",
+     "ru": "Я не пью алкоголь.",
+     "en": "I don't drink alcohol."
+    },
+    {
+     "ko": "할랄 음식 있어요?",
+     "rr": "Hallal eumsik isseoyo?",
+     "uz": "Halol taom bormi?",
+     "ru": "Есть халяльная еда?",
+     "en": "Do you have halal food?"
+    },
+    {
+     "ko": "안 맵게 해 주세요.",
+     "rr": "An maepge hae juseyo.",
+     "uz": "Achchiq qilmang.",
+     "ru": "Сделайте не острым.",
+     "en": "Not spicy, please."
+    },
+    {
+     "ko": "물 좀 주세요.",
+     "rr": "Mul jom juseyo.",
+     "uz": "Suv bering.",
+     "ru": "Дайте воды, пожалуйста.",
+     "en": "Some water, please."
+    },
+    {
+     "ko": "포장해 주세요.",
+     "rr": "Pojanghae juseyo.",
+     "uz": "Olib ketishga qadoqlab bering.",
+     "ru": "Упакуйте с собой.",
+     "en": "To go, please."
+    },
+    {
+     "ko": "계산해 주세요.",
+     "rr": "Gyesanhae juseyo.",
+     "uz": "Hisobni bering.",
+     "ru": "Счёт, пожалуйста.",
+     "en": "The bill, please."
+    }
+   ],
+   "level": "beginner"
+  },
+  {
+   "id": "transport",
+   "title": {
+    "uz": "Transport",
+    "ru": "Транспорт",
+    "en": "Transport"
+   },
+   "phrases": [
+    {
+     "ko": "지하철역이 어디예요?",
+     "rr": "Jihacheollyeogi eodiyeyo?",
+     "uz": "Metro bekati qayerda?",
+     "ru": "Где станция метро?",
+     "en": "Where is the subway station?"
+    },
+    {
+     "ko": "이 버스 부산역에 가요?",
+     "rr": "I beoseu Busanyeoge gayo?",
+     "uz": "Bu avtobus Pusan vokzaliga boradimi?",
+     "ru": "Этот автобус идёт до вокзала Пусан?",
+     "en": "Does this bus go to Busan Station?"
+    },
+    {
+     "ko": "어디에서 갈아타요?",
+     "rr": "Eodieseo garatayo?",
+     "uz": "Qayerda almashaman?",
+     "ru": "Где делать пересадку?",
+     "en": "Where do I transfer?"
+    },
+    {
+     "ko": "교통카드 충전해 주세요.",
+     "rr": "Gyotongkadeu chungjeonhae juseyo.",
+     "uz": "Transport kartasini to'ldirib bering.",
+     "ru": "Пополните транспортную карту.",
+     "en": "Please top up my transit card."
+    },
+    {
+     "ko": "여기서 내려요.",
+     "rr": "Yeogiseo naeryeoyo.",
+     "uz": "Shu yerda tushaman.",
+     "ru": "Я выхожу здесь.",
+     "en": "I'll get off here."
+    },
+    {
+     "ko": "이 주소로 가 주세요.",
+     "rr": "I jusoro ga juseyo.",
+     "uz": "Shu manzilga olib boring.",
+     "ru": "Отвезите по этому адресу.",
+     "en": "Please take me to this address."
+    },
+    {
+     "ko": "얼마나 걸려요?",
+     "rr": "Eolmana geollyeoyo?",
+     "uz": "Qancha vaqt ketadi?",
+     "ru": "Сколько времени ехать?",
+     "en": "How long does it take?"
+    },
+    {
+     "ko": "서울행 기차표 한 장 주세요.",
+     "rr": "Seoulhaeng gichapyo han jang juseyo.",
+     "uz": "Seulga bitta poyezd chiptasi bering.",
+     "ru": "Один билет на поезд до Сеула.",
+     "en": "One train ticket to Seoul, please."
+    },
+    {
+     "ko": "다음 역은 어디예요?",
+     "rr": "Daeum yeogeun eodiyeyo?",
+     "uz": "Keyingi bekat qaysi?",
+     "ru": "Какая следующая станция?",
+     "en": "What's the next station?"
+    },
+    {
+     "ko": "길을 잃었어요.",
+     "rr": "Gireul ireosseoyo.",
+     "uz": "Adashib qoldim.",
+     "ru": "Я заблудился (заблудилась).",
+     "en": "I'm lost."
+    }
+   ],
+   "level": "beginner"
+  },
+  {
+   "id": "bank",
+   "title": {
+    "uz": "Bank",
+    "ru": "Банк",
+    "en": "Bank"
+   },
+   "phrases": [
+    {
+     "ko": "통장을 만들고 싶어요.",
+     "rr": "Tongjangeul mandeulgo sipeoyo.",
+     "uz": "Bank hisobi ochmoqchiman.",
+     "ru": "Я хочу открыть счёт.",
+     "en": "I want to open a bank account."
+    },
+    {
+     "ko": "외국인등록증 여기 있어요.",
+     "rr": "Oegugindeungnokjeung yeogi isseoyo.",
+     "uz": "Mana, ID kartam (ARC).",
+     "ru": "Вот моя ID-карта иностранца.",
+     "en": "Here is my residence card."
+    },
+    {
+     "ko": "체크카드도 만들어 주세요.",
+     "rr": "Chekeukadeudo mandeureo juseyo.",
+     "uz": "Debet karta ham ochib bering.",
+     "ru": "Оформите и дебетовую карту.",
+     "en": "Please also issue a debit card."
+    },
+    {
+     "ko": "고향에 돈을 보내고 싶어요.",
+     "rr": "Gohyange doneul bonaego sipeoyo.",
+     "uz": "Vatanimga pul jo'natmoqchiman.",
+     "ru": "Я хочу отправить деньги на родину.",
+     "en": "I want to send money home."
+    },
+    {
+     "ko": "수수료가 얼마예요?",
+     "rr": "Susuryoga eolmayeyo?",
+     "uz": "Komissiya qancha?",
+     "ru": "Какая комиссия?",
+     "en": "How much is the fee?"
+    },
+    {
+     "ko": "환율이 어떻게 돼요?",
+     "rr": "Hwanyuri eotteoke dwaeyo?",
+     "uz": "Valyuta kursi qanday?",
+     "ru": "Какой курс обмена?",
+     "en": "What's the exchange rate?"
+    },
+    {
+     "ko": "비밀번호를 잊어버렸어요.",
+     "rr": "Bimilbeonhoreul ijeobeoryeosseoyo.",
+     "uz": "Parolni unutib qo'ydim.",
+     "ru": "Я забыл(а) пароль.",
+     "en": "I forgot my PIN."
+    },
+    {
+     "ko": "카드를 잃어버렸어요.",
+     "rr": "Kadeureul ireobeoryeosseoyo.",
+     "uz": "Kartamni yo'qotib qo'ydim.",
+     "ru": "Я потерял(а) карту.",
+     "en": "I lost my card."
+    },
+    {
+     "ko": "모바일 뱅킹을 신청하고 싶어요.",
+     "rr": "Mobail baengkingeul sincheonghago sipeoyo.",
+     "uz": "Mobil bankingga ulanmoqchiman.",
+     "ru": "Хочу подключить мобильный банк.",
+     "en": "I'd like to sign up for mobile banking."
+    },
+    {
+     "ko": "잔액을 확인하고 싶어요.",
+     "rr": "Janaegeul hwaginhago sipeoyo.",
+     "uz": "Balansni tekshirmoqchiman.",
+     "ru": "Хочу проверить баланс.",
+     "en": "I want to check my balance."
+    }
+   ],
+   "level": "beginner"
+  },
+  {
+   "id": "phone_sim",
+   "title": {
+    "uz": "Telefon va SIM",
+    "ru": "Телефон и SIM",
+    "en": "Phone and SIM"
+   },
+   "phrases": [
+    {
+     "ko": "유심 카드 사고 싶어요.",
+     "rr": "Yusim kadeu sago sipeoyo.",
+     "uz": "SIM karta sotib olmoqchiman.",
+     "ru": "Хочу купить SIM-карту.",
+     "en": "I want to buy a SIM card."
+    },
+    {
+     "ko": "선불 요금제 있어요?",
+     "rr": "Seonbul yogeumje isseoyo?",
+     "uz": "Oldindan to'lanadigan tarif bormi?",
+     "ru": "Есть предоплаченный тариф?",
+     "en": "Do you have a prepaid plan?"
+    },
+    {
+     "ko": "한 달에 얼마예요?",
+     "rr": "Han dare eolmayeyo?",
+     "uz": "Oyiga qancha?",
+     "ru": "Сколько в месяц?",
+     "en": "How much per month?"
+    },
+    {
+     "ko": "데이터 무제한이에요?",
+     "rr": "Deiteo mujehanieyo?",
+     "uz": "Internet cheksizmi?",
+     "ru": "Интернет безлимитный?",
+     "en": "Is data unlimited?"
+    },
+    {
+     "ko": "약정 없이 할 수 있어요?",
+     "rr": "Yakjeong eopsi hal su isseoyo?",
+     "uz": "Shartnomasiz qilsa bo'ladimi?",
+     "ru": "Можно без контракта?",
+     "en": "Can I do it without a contract?"
+    },
+    {
+     "ko": "휴대폰이 안 켜져요.",
+     "rr": "Hyudaeponi an kyeojyeoyo.",
+     "uz": "Telefonim yonmayapti.",
+     "ru": "Телефон не включается.",
+     "en": "My phone won't turn on."
+    },
+    {
+     "ko": "와이파이 비밀번호가 뭐예요?",
+     "rr": "Waipai bimilbeonhoga mwoyeyo?",
+     "uz": "Wi-Fi paroli nima?",
+     "ru": "Какой пароль от Wi-Fi?",
+     "en": "What's the Wi-Fi password?"
+    },
+    {
+     "ko": "충전기 빌려 주실 수 있어요?",
+     "rr": "Chungjeongi billyeo jusil su isseoyo?",
+     "uz": "Zaryadkangizni berib turasizmi?",
+     "ru": "Можно одолжить зарядку?",
+     "en": "Could I borrow a charger?"
+    },
+    {
+     "ko": "해외 전화는 얼마예요?",
+     "rr": "Haeoe jeonhwaneun eolmayeyo?",
+     "uz": "Xalqaro qo'ng'iroq qancha?",
+     "ru": "Сколько стоят международные звонки?",
+     "en": "How much are international calls?"
+    },
+    {
+     "ko": "이 번호로 문자 보내 주세요.",
+     "rr": "I beonhoro munja bonae juseyo.",
+     "uz": "Shu raqamga SMS yuboring.",
+     "ru": "Отправьте SMS на этот номер.",
+     "en": "Please text this number."
+    }
+   ],
+   "level": "beginner"
+  },
+  {
+   "id": "housing",
+   "title": {
+    "uz": "Uy egasi va turar joy",
+    "ru": "Арендодатель и жильё",
+    "en": "Landlord and housing"
+   },
+   "phrases": [
+    {
+     "ko": "방을 구하고 있어요.",
+     "rr": "Bangeul guhago isseoyo.",
+     "uz": "Ijaraga xona qidiryapman.",
+     "ru": "Я ищу комнату.",
+     "en": "I'm looking for a room."
+    },
+    {
+     "ko": "보증금이 얼마예요?",
+     "rr": "Bojeunggeumi eolmayeyo?",
+     "uz": "Garov puli (depozit) qancha?",
+     "ru": "Какой залог?",
+     "en": "How much is the deposit?"
+    },
+    {
+     "ko": "월세는 얼마예요?",
+     "rr": "Wolseneun eolmayeyo?",
+     "uz": "Oylik ijara qancha?",
+     "ru": "Сколько аренда в месяц?",
+     "en": "How much is the monthly rent?"
+    },
+    {
+     "ko": "관리비 포함이에요?",
+     "rr": "Gwallibi pohamieyo?",
+     "uz": "Kommunal xizmat haqi kiradimi?",
+     "ru": "Коммунальные включены?",
+     "en": "Are maintenance fees included?"
+    },
+    {
+     "ko": "계약서를 보여 주세요.",
+     "rr": "Gyeyakseoreul boyeo juseyo.",
+     "uz": "Shartnomani ko'rsating.",
+     "ru": "Покажите договор.",
+     "en": "Please show me the contract."
+    },
+    {
+     "ko": "등기부등본을 확인하고 싶어요.",
+     "rr": "Deunggibudeungboneul hwaginhago sipeoyo.",
+     "uz": "Ko'chmas mulk reyestrini tekshirmoqchiman.",
+     "ru": "Хочу проверить выписку из реестра недвижимости.",
+     "en": "I want to check the property register."
+    },
+    {
+     "ko": "보일러가 고장 났어요.",
+     "rr": "Boilleoga gojang nasseoyo.",
+     "uz": "Isitish qozoni buzildi.",
+     "ru": "Сломался бойлер (отопление).",
+     "en": "The boiler is broken."
+    },
+    {
+     "ko": "물이 새요.",
+     "rr": "Muri saeyo.",
+     "uz": "Suv oqyapti.",
+     "ru": "Протекает вода.",
+     "en": "There's a water leak."
+    },
+    {
+     "ko": "언제 고쳐 주실 수 있어요?",
+     "rr": "Eonje gochyeo jusil su isseoyo?",
+     "uz": "Qachon tuzatib bera olasiz?",
+     "ru": "Когда сможете починить?",
+     "en": "When can you fix it?"
+    },
+    {
+     "ko": "이사 나갈 때 보증금 돌려주세요.",
+     "rr": "Isa nagal ttae bojeunggeum dollyeojuseyo.",
+     "uz": "Ko'chib ketganimda depozitni qaytaring.",
+     "ru": "Верните залог, когда я буду съезжать.",
+     "en": "Please return my deposit when I move out."
+    }
+   ],
+   "level": "beginner"
+  },
+  {
+   "id": "immigration",
+   "title": {
+    "uz": "Immigratsiya idorasi",
+    "ru": "Иммиграционная служба",
+    "en": "Immigration office"
+   },
+   "phrases": [
+    {
+     "ko": "출입국 사무소가 어디예요?",
+     "rr": "Churipguk samusoga eodiyeyo?",
+     "uz": "Immigratsiya idorasi qayerda?",
+     "ru": "Где иммиграционный офис?",
+     "en": "Where is the immigration office?"
+    },
+    {
+     "ko": "외국인 등록을 하러 왔어요.",
+     "rr": "Oegugin deungnogeul hareo wasseoyo.",
+     "uz": "Chet ellik sifatida ro'yxatdan o'tishga keldim.",
+     "ru": "Я пришёл (пришла) на регистрацию иностранца.",
+     "en": "I came to register as a foreign resident."
+    },
+    {
+     "ko": "체류 기간을 연장하고 싶어요.",
+     "rr": "Cheryu giganeul yeonjanghago sipeoyo.",
+     "uz": "Yashash muddatini uzaytirmoqchiman.",
+     "ru": "Хочу продлить срок пребывания.",
+     "en": "I want to extend my stay."
+    },
+    {
+     "ko": "예약했어요.",
+     "rr": "Yeyakhaesseoyo.",
+     "uz": "Oldindan yozilganman.",
+     "ru": "Я записан(а) заранее.",
+     "en": "I have an appointment."
+    },
+    {
+     "ko": "어떤 서류가 필요해요?",
+     "rr": "Eotteon seoryuga piryohaeyo?",
+     "uz": "Qanday hujjatlar kerak?",
+     "ru": "Какие документы нужны?",
+     "en": "What documents do I need?"
+    },
+    {
+     "ko": "여권하고 사진 가져왔어요.",
+     "rr": "Yeogwonhago sajin gajyeowasseoyo.",
+     "uz": "Pasport va rasm olib keldim.",
+     "ru": "Я принёс (принесла) паспорт и фото.",
+     "en": "I brought my passport and photos."
+    },
+    {
+     "ko": "주소가 바뀌었어요.",
+     "rr": "Jusoga bakkwieosseoyo.",
+     "uz": "Manzilim o'zgardi.",
+     "ru": "У меня сменился адрес.",
+     "en": "My address has changed."
+    },
+    {
+     "ko": "수수료는 얼마예요?",
+     "rr": "Susuryoneun eolmayeyo?",
+     "uz": "Davlat boji qancha?",
+     "ru": "Сколько стоит госпошлина?",
+     "en": "How much is the fee?"
+    },
+    {
+     "ko": "카드는 언제 나와요?",
+     "rr": "Kadeuneun eonje nawayo?",
+     "uz": "Karta qachon tayyor bo'ladi?",
+     "ru": "Когда будет готова карта?",
+     "en": "When will the card be ready?"
+    },
+    {
+     "ko": "통역해 주실 분 있어요?",
+     "rr": "Tongyeokhae jusil bun isseoyo?",
+     "uz": "Tarjima qilib beradigan odam bormi?",
+     "ru": "Есть кто-нибудь, кто может перевести?",
+     "en": "Is there someone who can interpret?"
+    }
+   ],
+   "level": "beginner"
+  },
+  {
+   "id": "police_emergency",
+   "title": {
+    "uz": "Politsiya va favqulodda holatlar",
+    "ru": "Полиция и экстренные случаи",
+    "en": "Police and emergencies"
+   },
+   "phrases": [
+    {
+     "ko": "도와주세요!",
+     "rr": "Dowajuseyo!",
+     "uz": "Yordam bering!",
+     "ru": "Помогите!",
+     "en": "Help!"
+    },
+    {
+     "ko": "경찰을 불러 주세요.",
+     "rr": "Gyeongchareul bulleo juseyo.",
+     "uz": "Politsiya chaqiring.",
+     "ru": "Вызовите полицию.",
+     "en": "Please call the police."
+    },
+    {
+     "ko": "구급차를 불러 주세요.",
+     "rr": "Gugeupchareul bulleo juseyo.",
+     "uz": "Tez yordam chaqiring.",
+     "ru": "Вызовите скорую.",
+     "en": "Please call an ambulance."
+    },
+    {
+     "ko": "지갑을 도둑맞았어요.",
+     "rr": "Jigabeul dodungmajasseoyo.",
+     "uz": "Hamyonimni o'g'irlashdi.",
+     "ru": "У меня украли кошелёк.",
+     "en": "My wallet was stolen."
+    },
+    {
+     "ko": "교통사고가 났어요.",
+     "rr": "Gyotongsagoga nasseoyo.",
+     "uz": "Yo'l-transport hodisasi bo'ldi.",
+     "ru": "Произошла авария.",
+     "en": "There's been a traffic accident."
+    },
+    {
+     "ko": "여기 주소는 ○○예요.",
+     "rr": "Yeogi jusoneun ○○yeyo.",
+     "uz": "Bu yerning manzili ○○.",
+     "ru": "Адрес здесь: ○○.",
+     "en": "The address here is ○○."
+    },
+    {
+     "ko": "한국어를 잘 못해요.",
+     "rr": "Hangugeoreul jal motaeyo.",
+     "uz": "Koreyschani yaxshi bilmayman.",
+     "ru": "Я плохо говорю по-корейски.",
+     "en": "I don't speak Korean well."
+    },
+    {
+     "ko": "러시아어 통역 가능해요?",
+     "rr": "Reosiaeo tongyeok ganeunghaeyo?",
+     "uz": "Rus tiliga tarjima qila olasizmi?",
+     "ru": "Возможен перевод на русский?",
+     "en": "Is Russian interpretation available?"
+    },
+    {
+     "ko": "여권을 잃어버렸어요.",
+     "rr": "Yeogwoneul ireobeoryeosseoyo.",
+     "uz": "Pasportimni yo'qotib qo'ydim.",
+     "ru": "Я потерял(а) паспорт.",
+     "en": "I lost my passport."
+    },
+    {
+     "ko": "누가 저를 때렸어요.",
+     "rr": "Nuga jeoreul ttaeryeosseoyo.",
+     "uz": "Kimdir meni urdi.",
+     "ru": "Меня кто-то ударил.",
+     "en": "Someone hit me."
+    }
+   ],
+   "level": "beginner"
+  },
+  {
+   "id": "salary",
+   "title": {
+    "uz": "Maosh va hisob-varaq",
+    "ru": "Зарплата и расчётный лист",
+    "en": "Salary and payslip"
+   },
+   "phrases": [
+    {
+     "ko": "월급날이 언제예요?",
+     "rr": "Wolgeumnari eonjeyeyo?",
+     "uz": "Maosh qachon beriladi?",
+     "ru": "Когда день зарплаты?",
+     "en": "When is payday?"
+    },
+    {
+     "ko": "월급을 아직 못 받았어요.",
+     "rr": "Wolgeubeul ajik mot badasseoyo.",
+     "uz": "Maoshni hali olmadim.",
+     "ru": "Я ещё не получил(а) зарплату.",
+     "en": "I haven't received my salary yet."
+    },
+    {
+     "ko": "급여명세서 주세요.",
+     "rr": "Geubyeomyeongseseo juseyo.",
+     "uz": "Hisob-varaqni (payslip) bering.",
+     "ru": "Дайте расчётный лист.",
+     "en": "Please give me my payslip."
+    },
+    {
+     "ko": "잔업 수당이 빠졌어요.",
+     "rr": "Janeop sudangi ppajyeosseoyo.",
+     "uz": "Overtime haqi qo'shilmagan.",
+     "ru": "Не начислены сверхурочные.",
+     "en": "My overtime pay is missing."
+    },
+    {
+     "ko": "시급이 얼마예요?",
+     "rr": "Sigeubi eolmayeyo?",
+     "uz": "Soatbay haq qancha?",
+     "ru": "Какая почасовая оплата?",
+     "en": "What is the hourly wage?"
+    },
+    {
+     "ko": "이 공제는 뭐예요?",
+     "rr": "I gongjeneun mwoyeyo?",
+     "uz": "Bu ushlab qolish nima uchun?",
+     "ru": "Что это за вычет?",
+     "en": "What is this deduction?"
+    },
+    {
+     "ko": "국민연금",
+     "rr": "gungminyeongeum",
+     "uz": "Milliy pensiya badali",
+     "ru": "Национальная пенсия (взнос)",
+     "en": "National pension"
+    },
+    {
+     "ko": "건강보험료",
+     "rr": "geongangboheomnyo",
+     "uz": "Tibbiy sug'urta badali",
+     "ru": "Взнос на медстраховку",
+     "en": "Health insurance premium"
+    },
+    {
+     "ko": "퇴직금은 언제 받아요?",
+     "rr": "Toejikgeumeun eonje badayo?",
+     "uz": "Ishdan bo'shash nafaqasini qachon olaman?",
+     "ru": "Когда я получу выходное пособие?",
+     "en": "When do I get my severance pay?"
+    },
+    {
+     "ko": "근로계약서 한 부 주세요.",
+     "rr": "Geullogyeyakseo han bu juseyo.",
+     "uz": "Mehnat shartnomasining bir nusxasini bering.",
+     "ru": "Дайте мне копию трудового договора.",
+     "en": "Please give me a copy of my employment contract."
+    }
+   ],
+   "level": "beginner"
+  },
+  {
+   "id": "post_delivery",
+   "title": {
+    "uz": "Pochta va yetkazib berish",
+    "ru": "Почта и доставка",
+    "en": "Post and delivery"
+   },
+   "phrases": [
+    {
+     "ko": "우즈베키스탄으로 소포를 보내고 싶어요.",
+     "rr": "Ujeubekiseuraneuro soporeul bonaego sipeoyo.",
+     "uz": "O'zbekistonga posilka jo'natmoqchiman.",
+     "ru": "Хочу отправить посылку в Узбекистан.",
+     "en": "I want to send a parcel to Uzbekistan."
+    },
+    {
+     "ko": "며칠 걸려요?",
+     "rr": "Myeochil geollyeoyo?",
+     "uz": "Necha kun ketadi?",
+     "ru": "Сколько дней идёт?",
+     "en": "How many days does it take?"
+    },
+    {
+     "ko": "택배가 왔어요?",
+     "rr": "Taekbaega wasseoyo?",
+     "uz": "Posilka keldimi?",
+     "ru": "Посылка пришла?",
+     "en": "Has my package arrived?"
+    },
+    {
+     "ko": "문 앞에 놓아 주세요.",
+     "rr": "Mun ape noa juseyo.",
+     "uz": "Eshik oldiga qo'yib keting.",
+     "ru": "Оставьте у двери.",
+     "en": "Please leave it at the door."
+    },
+    {
+     "ko": "무게가 얼마예요?",
+     "rr": "Mugega eolmayeyo?",
+     "uz": "Og'irligi qancha?",
+     "ru": "Сколько весит?",
+     "en": "How much does it weigh?"
+    },
+    {
+     "ko": "항공편으로 보내 주세요.",
+     "rr": "Hanggongpyeoneuro bonae juseyo.",
+     "uz": "Aviapochta orqali yuboring.",
+     "ru": "Отправьте авиапочтой.",
+     "en": "Please send it by air."
+    },
+    {
+     "ko": "배송 조회는 어떻게 해요?",
+     "rr": "Baesong johoeneun eotteoke haeyo?",
+     "uz": "Yukni qanday kuzataman?",
+     "ru": "Как отследить доставку?",
+     "en": "How do I track the delivery?"
+    },
+    {
+     "ko": "박스 하나 살 수 있어요?",
+     "rr": "Bakseu hana sal su isseoyo?",
+     "uz": "Bitta quti sotib olsam bo'ladimi?",
+     "ru": "Можно купить коробку?",
+     "en": "Can I buy a box?"
+    },
+    {
+     "ko": "이 주소가 맞아요?",
+     "rr": "I jusoga majayo?",
+     "uz": "Bu manzil to'g'rimi?",
+     "ru": "Этот адрес правильный?",
+     "en": "Is this address correct?"
+    },
+    {
+     "ko": "깨지기 쉬운 물건이에요.",
+     "rr": "Kkaejigi swiun mulgeonieyo.",
+     "uz": "Oson sinadigan narsa.",
+     "ru": "Это хрупкий предмет.",
+     "en": "It's fragile."
+    }
+   ],
+   "level": "beginner"
+  },
+  {
+   "id": "asking_directions",
+   "title": {
+    "uz": "Yo'l so'rash",
+    "ru": "Как спросить дорогу",
+    "en": "Asking directions"
+   },
+   "phrases": [
+    {
+     "ko": "화장실이 어디예요?",
+     "rr": "Hwajangsiri eodiyeyo?",
+     "uz": "Hojatxona qayerda?",
+     "ru": "Где туалет?",
+     "en": "Where is the restroom?"
+    },
+    {
+     "ko": "여기서 멀어요?",
+     "rr": "Yeogiseo meoreoyo?",
+     "uz": "Bu yerdan uzoqmi?",
+     "ru": "Это далеко отсюда?",
+     "en": "Is it far from here?"
+    },
+    {
+     "ko": "걸어서 갈 수 있어요?",
+     "rr": "Georeoseo gal su isseoyo?",
+     "uz": "Piyoda borsa bo'ladimi?",
+     "ru": "Можно дойти пешком?",
+     "en": "Can I walk there?"
+    },
+    {
+     "ko": "똑바로 가세요.",
+     "rr": "Ttokbaro gaseyo.",
+     "uz": "To'g'riga yuring.",
+     "ru": "Идите прямо.",
+     "en": "Go straight."
+    },
+    {
+     "ko": "오른쪽으로 도세요.",
+     "rr": "Oreunjjogeuro doseyo.",
+     "uz": "O'ngga buriling.",
+     "ru": "Поверните направо.",
+     "en": "Turn right."
+    },
+    {
+     "ko": "왼쪽으로 도세요.",
+     "rr": "Oenjjogeuro doseyo.",
+     "uz": "Chapga buriling.",
+     "ru": "Поверните налево.",
+     "en": "Turn left."
+    },
+    {
+     "ko": "근처에 편의점 있어요?",
+     "rr": "Geuncheoe pyeonuijeom isseoyo?",
+     "uz": "Yaqinda do'kon (pyonidjom) bormi?",
+     "ru": "Рядом есть круглосуточный магазин?",
+     "en": "Is there a convenience store nearby?"
+    },
+    {
+     "ko": "지도에서 보여 주세요.",
+     "rr": "Jidoeseo boyeo juseyo.",
+     "uz": "Xaritada ko'rsating.",
+     "ru": "Покажите на карте.",
+     "en": "Please show me on the map."
+    },
+    {
+     "ko": "모스크가 어디에 있어요?",
+     "rr": "Moseukeuga eodie isseoyo?",
+     "uz": "Masjid qayerda joylashgan?",
+     "ru": "Где находится мечеть?",
+     "en": "Where is the mosque?"
+    },
+    {
+     "ko": "감사합니다, 찾았어요.",
+     "rr": "Gamsahamnida, chajasseoyo.",
+     "uz": "Rahmat, topdim.",
+     "ru": "Спасибо, я нашёл (нашла).",
+     "en": "Thanks, I found it."
+    }
+   ],
+   "level": "beginner"
+  },
+  {
+   "id": "weather_daily",
+   "title": {
+    "uz": "Ob-havo va kundalik suhbat",
+    "ru": "Погода и повседневный разговор",
+    "en": "Weather and small talk"
+   },
+   "phrases": [
+    {
+     "ko": "오늘 날씨가 좋아요.",
+     "rr": "Oneul nalssiga joayo.",
+     "uz": "Bugun havo yaxshi.",
+     "ru": "Сегодня хорошая погода.",
+     "en": "The weather is nice today."
+    },
+    {
+     "ko": "비가 와요.",
+     "rr": "Biga wayo.",
+     "uz": "Yomg'ir yog'yapti.",
+     "ru": "Идёт дождь.",
+     "en": "It's raining."
+    },
+    {
+     "ko": "너무 더워요.",
+     "rr": "Neomu deowoyo.",
+     "uz": "Juda issiq.",
+     "ru": "Очень жарко.",
+     "en": "It's very hot."
+    },
+    {
+     "ko": "추워요.",
+     "rr": "Chuwoyo.",
+     "uz": "Sovuq.",
+     "ru": "Холодно.",
+     "en": "It's cold."
+    },
+    {
+     "ko": "주말에 뭐 해요?",
+     "rr": "Jumare mwo haeyo?",
+     "uz": "Dam olish kunlari nima qilasiz?",
+     "ru": "Что делаете на выходных?",
+     "en": "What do you do on weekends?"
+    },
+    {
+     "ko": "한국에 온 지 일 년 됐어요.",
+     "rr": "Hanguge on ji il nyeon dwaesseoyo.",
+     "uz": "Koreyaga kelganimga bir yil bo'ldi.",
+     "ru": "Я в Корее уже год.",
+     "en": "I've been in Korea for a year."
+    },
+    {
+     "ko": "한국 음식 좋아해요.",
+     "rr": "Hanguk eumsik joahaeyo.",
+     "uz": "Koreys taomlarini yoqtiraman.",
+     "ru": "Мне нравится корейская еда.",
+     "en": "I like Korean food."
+    },
+    {
+     "ko": "가족이 보고 싶어요.",
+     "rr": "Gajogi bogo sipeoyo.",
+     "uz": "Oilamni sog'indim.",
+     "ru": "Скучаю по семье.",
+     "en": "I miss my family."
+    },
+    {
+     "ko": "한국어를 배우고 있어요.",
+     "rr": "Hangugeoreul baeugo isseoyo.",
+     "uz": "Koreys tilini o'rganyapman.",
+     "ru": "Я учу корейский язык.",
+     "en": "I'm learning Korean."
+    },
+    {
+     "ko": "천천히 말해 주세요.",
+     "rr": "Cheoncheonhi malhae juseyo.",
+     "uz": "Sekinroq gapiring.",
+     "ru": "Говорите медленнее, пожалуйста.",
+     "en": "Please speak slowly."
+    }
+   ],
+   "level": "beginner"
+  },
+  {
+   "id": "job_search",
+   "title": {
+    "uz": "Ish qidirish",
+    "ru": "Поиск работы",
+    "en": "Job search"
+   },
+   "phrases": [
+    {
+     "ko": "일자리를 찾고 있어요.",
+     "rr": "Iljarireul chatgo isseoyo.",
+     "uz": "Ish qidiryapman.",
+     "ru": "Я ищу работу.",
+     "en": "I'm looking for a job."
+    },
+    {
+     "ko": "사업장을 변경하고 싶어요.",
+     "rr": "Saeopjangeul byeongyeonghago sipeoyo.",
+     "uz": "Ish joyini o'zgartirmoqchiman.",
+     "ru": "Хочу сменить место работы.",
+     "en": "I want to change my workplace."
+    },
+    {
+     "ko": "기숙사 있어요?",
+     "rr": "Gisuksa isseoyo?",
+     "uz": "Yotoqxona bormi?",
+     "ru": "Есть общежитие?",
+     "en": "Is there a dormitory?"
+    },
+    {
+     "ko": "식사 제공돼요?",
+     "rr": "Siksa jegongdwaeyo?",
+     "uz": "Ovqat beriladimi?",
+     "ru": "Питание предоставляется?",
+     "en": "Are meals provided?"
+    },
+    {
+     "ko": "하루에 몇 시간 일해요?",
+     "rr": "Harue myeot sigan ilhaeyo?",
+     "uz": "Kuniga necha soat ishlanadi?",
+     "ru": "Сколько часов в день работа?",
+     "en": "How many hours a day is the work?"
+    },
+    {
+     "ko": "경험이 있어요.",
+     "rr": "Gyeongheomi isseoyo.",
+     "uz": "Tajribam bor.",
+     "ru": "У меня есть опыт.",
+     "en": "I have experience."
+    },
+    {
+     "ko": "언제부터 일할 수 있어요?",
+     "rr": "Eonjebuteo ilhal su isseoyo?",
+     "uz": "Qachondan ishlay olasiz?",
+     "ru": "С какого числа можете работать?",
+     "en": "When can you start?"
+    },
+    {
+     "ko": "내일부터 할 수 있어요.",
+     "rr": "Naeilbuteo hal su isseoyo.",
+     "uz": "Ertadan boshlay olaman.",
+     "ru": "Могу с завтрашнего дня.",
+     "en": "I can start tomorrow."
+    },
+    {
+     "ko": "면접은 언제예요?",
+     "rr": "Myeonjeobeun eonjeyeyo?",
+     "uz": "Suhbat (intervyu) qachon?",
+     "ru": "Когда собеседование?",
+     "en": "When is the interview?"
+    },
+    {
+     "ko": "고용센터에 가 봤어요.",
+     "rr": "Goyongsenteoe ga bwasseoyo.",
+     "uz": "Bandlik markaziga borib ko'rdim.",
+     "ru": "Я ходил(а) в центр занятости.",
+     "en": "I've been to the Job Center."
+    }
+   ],
+   "level": "beginner"
+  }
+ ]
+}

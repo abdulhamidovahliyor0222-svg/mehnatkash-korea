@@ -1,0 +1,8 @@
+# Test-only config: local D1, no remote bindings (AI is faked in tests).
+name = "mehnatkash-korea-test"
+main = "../src/index.js"
+compatibility_date = "2026-04-20"
+[[d1_databases]]
+binding = "DB"
+database_name = "mehnatkash-korea-test"
+database_id = "00000000-0000-0000-0000-000000000001"

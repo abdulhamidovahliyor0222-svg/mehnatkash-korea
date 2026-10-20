@@ -1,0 +1,6 @@
+username,city,lang,title,type,open_join,community,members,last_checked,checked_via,note
+busa_group,Busan,uz,BUSA Group (Busan Uzbek Students Association),supergroup,yes,student association,242,2026-10-20,Bot API getChat+getChatMemberCount,students
+arbaans,Ansan,ru,Ансан. Работа.,supergroup,yes,residents' chat,5404,2026-10-20,Bot API getChat+getChatMemberCount,jobs and local news
+group_vsya_korea,Nationwide,ru,Досуг. Вся Корея,supergroup,yes,community Q&A,3598,2026-10-20,Bot API getChat+getChatMemberCount,questions and relocation
+kazkorea,Nationwide,kk,Казахи в Корее,supergroup,yes,diaspora chat,6083,2026-10-20,Bot API getChat+getChatMemberCount,Kazakh community (ru/kk)
+koreadagi_yurtdoshlar,Nationwide,uz,Koreadagi yurtdoshlar,supergroup,yes,diaspora chat,306,2026-10-20,Bot API getChat+getChatMemberCount,Uzbek community

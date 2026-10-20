@@ -1,0 +1,5 @@
+{"resultCode":200,"resultMsg":"성공했습니다.","totalCount":3,"result":[
+{"recrutPblntSn":290001,"recrutPbancTtl":"2026년 하반기 체험형 청년인턴 채용","instNm":"한국관광공사","hireTypeNmLst":"청년인턴(체험형)","ncsCdNmLst":"경영.회계.사무","workRgnNmLst":"강원도","pbancBgngYmd":"20261015","pbancEndYmd":"20261030","ongoingYn":"Y","aplyQlfcCn":"외국인 지원 가능 (F-2, F-5 체류자격)","srcUrl":"https://job.alio.go.kr/recruitview.do?idx=290001"},
+{"recrutPblntSn":290002,"recrutPbancTtl":"일반직 신입 채용","instNm":"부산항만공사","hireTypeNmLst":"정규직","workRgnNmLst":"부산광역시","pbancBgngYmd":"20261010","pbancEndYmd":"20261025","ongoingYn":"Y","disqlfcRsn":"대한민국 국적을 가진 자"},
+{"recrutPblntSn":290003,"recrutPbancTtl":"마감된 공고","instNm":"X","workRgnNmLst":"서울특별시","pbancBgngYmd":"20260901","pbancEndYmd":"20260920","ongoingYn":"N"}
+]}

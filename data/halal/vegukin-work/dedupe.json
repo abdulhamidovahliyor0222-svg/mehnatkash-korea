@@ -1,0 +1,1432 @@
+[
+{
+"kind": "food",
+"lead": "BSJ Chicken (Korean)",
+"city": "Seoul",
+"address": "서울시 중구 명동9길 7",
+"phone": "0507-1331-0288",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Uygur Restaurant",
+"city": "Seoul",
+"address": "서울 중구 명동8가길 48, 3층",
+"phone": "010-5653-4183",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Fortuna",
+"city": "Seoul",
+"address": "서울 중구 마른내로 154 1,2층 (광희동1가)",
+"phone": "02-2278-7770",
+"dup": "Fortune / 파르투내레스토랑 동대문",
+"why": "addr",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Atlas",
+"city": "Seoul",
+"address": "서울시 중구 광희동1가 108-1",
+"phone": "010-8326-6717",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Star Samarqand",
+"city": "Seoul",
+"address": "서울 중구 을지로42길 14 1층 (을지로6가)",
+"phone": "0222797780",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Tashkent kebab oshxonasi",
+"city": "Seoul",
+"address": "서울 중구 을지로42길 8 1층 (을지로6가)",
+"phone": "01056481552",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Tandor",
+"city": "Seoul",
+"address": "서울 중구 을지로42길 15",
+"phone": "010-8437-1771",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Taksim kebab oshxonasi",
+"city": "Seoul (Itaewon query)",
+"address": "서울 용산구 이태원로 176-1 1층 (이태원동)",
+"phone": "02-790-1282",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Petra (Arab oshxonasi)",
+"city": "Seoul (Itaewon query)",
+"address": "서울 용산구 녹사평대로40길 33 2층",
+"phone": "+82-2790-4433",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Hoji bobo restorani",
+"city": "Seoul (Itaewon query)",
+"address": "서울 용산구 이태원로 140-1",
+"phone": "027922010; 01059301707",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Sultan kebab oshxonasi",
+"city": "Seoul (Itaewon query)",
+"address": "서울 용산구 이태원동 127-28",
+"phone": "027493890",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Kervan turk oshxonasi",
+"city": "Seoul (Itaewon query)",
+"address": "서울 용산구 이태원로 192 1층 (이태원동)",
+"phone": "027924767",
+"dup": "Mr. Kebab (Itaewon Branch) / 미스터케밥 이태원본점",
+"why": "addr",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Troy",
+"city": "Seoul (Itaewon query)",
+"address": "서울 용산구 보광로 125 2층 (이태원동)",
+"phone": "02-792-2599",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Mersin Kebab Tantuni",
+"city": "Seoul (Itaewon query)",
+"address": "서울 용산구 신흥로 84 1층",
+"phone": "0507-1440-3321",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Adana Kebab",
+"city": "Seoul (Dongdaemun query)",
+"address": "서울특별시 성동구 마조로 17",
+"phone": "010-4647-4411",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Adana Kebab",
+"city": "Seoul (Dongdaemun query)",
+"address": "서울 성북구 안암동5가 15-102",
+"phone": "010-4496-9707",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Gold Kebab",
+"city": "Seoul (Dongdaemun query)",
+"address": "서울특별시 동대문구 이문동 305-59",
+"phone": "010-9211-6659",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Vodiy",
+"city": "Busan",
+"address": "부산광역시 부산진구 부전동 405-41, 1층",
+"phone": "010-8007-6787",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Turkish Kebab",
+"city": "Busan",
+"address": "부산광역시 수영구 광안로61번길60, 3층 상가 305호",
+"phone": "051-758-9195",
+"dup": "Turkish Kebab Gwangan (Halal) / unverified",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Hello India",
+"city": "Busan",
+"address": "부산 남구 용소로8번길 6",
+"phone": "051-621-6527",
+"dup": "Hello India / 헬로인디아 연남동",
+"why": "name",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Asl Kebab",
+"city": "Busan",
+"address": "부산광역시 남구 용소로28번길 10",
+"phone": "0502-5550-6465; 051-623-9996",
+"dup": "ASL Kebab (아슬케밥)",
+"why": "name",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Ayla Kebab",
+"city": "Busan",
+"address": "부산 남구 용소로28번길 8 1층",
+"phone": "070-4099-0009",
+"dup": "unverified / 아일라케밥",
+"why": "addr",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Qadrdonlar",
+"city": "Busan",
+"address": "부산 남구 대연동 511-1",
+"phone": "010-8337-4454; 051-715-4434",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Kaymak Cafe",
+"city": "Busan",
+"address": "부산광역시 금정구 수림로71번길 43",
+"phone": "010-6461-4852; 0503-7152-5476",
+"dup": "",
+"why": "",
+"cat": "cafe"
+},
+{
+"kind": "food",
+"lead": "Mr. Bilo Fast Food",
+"city": "Gimhae",
+"address": "경남 김해시 동상동 992-12",
+"phone": "070-7543-2645",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Otash Qassob",
+"city": "Gimhae",
+"address": "경남 김해시 서상동 94-12",
+"phone": "070-4101-0022",
+"dup": "",
+"why": "",
+"cat": "shop"
+},
+{
+"kind": "food",
+"lead": "Chayhana",
+"city": "Gimhae",
+"address": "경남 김해시 분성로335번길 3 (서상동)",
+"phone": "010-2267-5778",
+"dup": "Samarikant Chaykhana (Samarkand) / 사마리칸트차이하나 김해",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Urgut Osh Markazi",
+"city": "Gimhae",
+"address": "경상남도 김해시 분성로335번길 5",
+"phone": "010-8690-7442; 055-333-5071",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Milliy somsa",
+"city": "Gimhae",
+"address": "경남 김해시 분성로 345-25",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Turkiston oshxonasi",
+"city": "Gimhae",
+"address": "경남 김해시 분성로335번길 12-1 2층 (동상동)",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Jamol Market Somsaxonasi",
+"city": "Gimhae",
+"address": "경남 김해시 분성로335번길 12-1",
+"phone": "010-5955-0770",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Rayhon oshxonasi",
+"city": "Ansan",
+"address": "경기 안산시 상록구 사동 1169",
+"phone": "0314061914; 01065922118",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Rayyan oshxonasi",
+"city": "Ansan",
+"address": "경기도 안산시 상록구 서암로3길 7",
+"phone": "010-2894-7444",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Lagman House",
+"city": "Ansan",
+"address": "경기도 안산시 상록구 석호공원로 77, 1층",
+"phone": "010-8060-1415",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Tashkent city oshxonasi",
+"city": "Ansan",
+"address": "경기 안산시 단원구 원곡동 748-7",
+"phone": "01059580921",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Troy Kebab",
+"city": "Ansan",
+"address": "경기 안산시 단원구 다문화길 13",
+"phone": "070-7576-3870",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Samarqand oshxonasi",
+"city": "Ansan",
+"address": "경기 안산시 단원구 원곡동 788-7",
+"phone": "0314926984",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Al-Fayz oshxonasi (address in Siheung)",
+"city": "Ansan",
+"address": "경기 시흥시 정왕동 1594-12",
+"phone": "010-8126-0990",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Chayxana oshxonasi",
+"city": "Incheon",
+"address": "인천 연수구 함박로 76 (연수동)",
+"phone": "010-5949-7681; 0318177681",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Kebab house oshxonasi",
+"city": "Incheon",
+"address": "인천 연수구 함박로 63 (연수동)",
+"phone": "01023581214",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Salom kafesi",
+"city": "Incheon",
+"address": "인천 연수구 함박로 72 1층",
+"phone": "010-5822-2022",
+"dup": "Salom (살롬)",
+"why": "phone",
+"cat": "cafe"
+},
+{
+"kind": "food",
+"lead": "Karavan oshxonasi",
+"city": "Incheon",
+"address": "인천 연수구 함박로 60-1 1층 (연수동)",
+"phone": "0328138122",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Shosh restarani",
+"city": "Incheon",
+"address": "인천 연수구 함박로92번길 4",
+"phone": "010-2207-7771",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Baraka oshxonasi",
+"city": "Incheon",
+"address": "인천 연수구 함박로 49-1",
+"phone": "010-8099-3226",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Vodiy somsa somsaxonasi",
+"city": "Incheon",
+"address": "인천 연수구 함박로 41",
+"phone": "010-3769-8919",
+"dup": "Aladdin Kebab / 알라딘케밥 인천연수구",
+"why": "addr",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Istanbul Kebab",
+"city": "Hwaseong",
+"address": "경기도 화성시 만세구 남양읍 남양성지로 139-1",
+"phone": "031-356-1233",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Fortuna",
+"city": "Hwaseong",
+"address": "경기 화성시 남양읍 남양시장로 88 2층",
+"phone": "010-8248-7766; 010-8380-2723",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Kavsar",
+"city": "Hwaseong",
+"address": "경기 화성시 남양읍 남양시장로66번길 9-3",
+"phone": "010-8426-7076",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "O'zbek choyxona",
+"city": "Hwaseong",
+"address": "경기 화성시 남양읍 남양시장로55번길 37",
+"phone": "010-6261-0774",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Turkiston restarant",
+"city": "Hwaseong",
+"address": "경기 화성시 향남읍 3.1만세로 1109-3 3층 302호",
+"phone": "031-353-3445",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Kosonsoy",
+"city": "Hwaseong",
+"address": "경기도 화성시 향남읍 3.1만세로 1126 2F",
+"phone": "010-9518-4466",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Halal Food",
+"city": "Hwaseong",
+"address": "경기 화성시 향남읍 평리 35-14",
+"phone": "010-9861-5553; 031-354-9297",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Al-Baraka",
+"city": "Suwon",
+"address": "경기 수원시 영통구 매여울로61번길 17",
+"phone": "010-2307-8322",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Ixlos Halal Foods",
+"city": "Suwon",
+"address": "경기 수원시 영통구 매여울로 58",
+"phone": "070-4189-1505",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "The Kebab",
+"city": "Suwon",
+"address": "경기 수원시 영통구 아주로 10-1",
+"phone": "0507-1331-1764",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "YD Kebab House",
+"city": "Suwon",
+"address": "경기 수원시 팔달구 매산로 51 동일트루빌 107호",
+"phone": "031-257-9292",
+"dup": "unverified / YD 케밥하우스",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Efendi Kebab",
+"city": "Suwon",
+"address": "경기 수원시 팔달구 아주로 37",
+"phone": "031-271-1009",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Istanbul Kebab",
+"city": "Suwon",
+"address": "경기 수원시 팔달구 매산로 7",
+"phone": "010-7381-1129",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Troy Kebab",
+"city": "Suwon",
+"address": "수원시 영통구 덕영대로 1689 102호",
+"phone": "010-3714-9508",
+"dup": "unverified / 트로이케밥",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Afiya Halal Restaurant",
+"city": "Daejeon",
+"address": "대전 유성구 대학로 169 (궁동)",
+"phone": "042-825-9937",
+"dup": "unverified / 아피야 할랄레스토랑",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "KAIST student cafeteria",
+"city": "Daejeon",
+"address": "대전 유성구 대학로 291 N12 building 1F",
+"phone": "",
+"dup": "unverified / 풀빛마루",
+"why": "addr",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Ansor",
+"city": "Daejeon",
+"address": "대전 유성구 대학로141번길 18",
+"phone": "010-4689-3937; 010-8158-6446",
+"dup": "unverified / 안써르",
+"why": "addr",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Turkiye Kebab",
+"city": "Daejeon",
+"address": "대전 중구 대종로488번길 46 1층",
+"phone": "042-222-4777",
+"dup": "unverified / 튀르키예 케밥",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Fergana",
+"city": "Daejeon",
+"address": "대전 동구 대전로 770 (원동) 2층",
+"phone": "010-5883-0889; 010-3966-5094",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Turon oshxonasi",
+"city": "Daejeon",
+"address": "대전 동구 동대전로131번길 22",
+"phone": "010-3520-4344",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Medina Chayhana",
+"city": "Daejeon",
+"address": "대전 동구 대동로 4 2층",
+"phone": "010-8308-5695",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Mr. Istanbul Kebab",
+"city": "Daegu",
+"address": "대구광역시 중구 동성로6길 72",
+"phone": "010-3032-0786",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Toshkent",
+"city": "Daegu",
+"address": "대구 서구 서대구로 296-1 (비산동)",
+"phone": "010-2995-8828",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Kebab King",
+"city": "Daegu",
+"address": "대구 서구 서대구로 300",
+"phone": "053-357-6769; 010-2635-6769",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Uzbekistan oshxonasi",
+"city": "Daegu",
+"address": "대구 서구 서대구로63길 1 (비산동)",
+"phone": "01064365471; 0533528992",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Sevinch oshxonasi",
+"city": "Daegu",
+"address": "대구 달서구 서당로7길 16",
+"phone": "010-9719-9171; 0535924181",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Al Said restarani",
+"city": "Daegu",
+"address": "대구 달서구 계대동문로 10",
+"phone": "010-2575-8483; 053-582-84-83",
+"dup": "ALSAID (ALSAID)",
+"why": "addr",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Mimi Indian Pakistan Restaurant",
+"city": "Daegu",
+"address": "대구광역시 달서구 서당로9길 47",
+"phone": "010-2306-0789; 053-267-2717",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Rijal",
+"city": "Gwangju (Gyeonggi)",
+"address": "경기도 광주시 역동26-20",
+"phone": "010-8306-7776",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Anhor oshxonasi",
+"city": "Gwangju (Gyeonggi)",
+"address": "경기 광주시 역동 39-11",
+"phone": "010-7990-7030; 010-8441-6444",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Muslima",
+"city": "Gwangju (Gyeonggi)",
+"address": "경기 광주시 역동 48-6",
+"phone": "010-5080-1979",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Marvarid Restaurant",
+"city": "Gwangju (Gyeonggi)",
+"address": "경기도 광주시 역동 58-5",
+"phone": "010-3130-7727",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Bek's Kebab",
+"city": "Gwangju (Gyeonggi query; address in Seongnam)",
+"address": "경기 성남시 수정구 성남대로1250번길 5-2 1층 (태평동)",
+"phone": "031-756-9292",
+"dup": "unverified / 벡스케밥",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Muslima Cafe",
+"city": "Gwangju (Gyeonggi query; address in Seongnam)",
+"address": "경기 성남시 수정구 성남대로 1334, 2층",
+"phone": "010-8655-1979",
+"dup": "",
+"why": "",
+"cat": "cafe"
+},
+{
+"kind": "food",
+"lead": "Mazza Milliy Taomlari",
+"city": "Gwangju (Gyeonggi)",
+"address": "경기 광주시 곤지암읍 경충대로 617 1층",
+"phone": "031-767-8182; 010-3095-8281",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Uzbek Diyor",
+"city": "Ulsan",
+"address": "울산 동구 방어동 1158-12",
+"phone": "010-8060-2288; 010-8464-1620",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Navro'z oshxonasi",
+"city": "Ulsan",
+"address": "울산 동구 문현로 79 1층 1호 (방어동)",
+"phone": "0529370344; 010-7563-0344",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Baraka",
+"city": "Ulsan",
+"address": "울산광역시 동구 방어진순환도로 833",
+"phone": "010-8022-8572",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Central Cafe",
+"city": "Ulsan",
+"address": "울산광역시 동구 전하동 668-21",
+"phone": "010-4833-1551",
+"dup": "",
+"why": "",
+"cat": "cafe"
+},
+{
+"kind": "food",
+"lead": "Tashkent oshxonasi",
+"city": "Ulsan",
+"address": "울산 울주군 온산읍 덕신리 1302-8",
+"phone": "010-4110-7418",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Al-Faiz",
+"city": "Ulsan (address in Yangsan)",
+"address": "경상남도 양산시 연호로 41",
+"phone": "010-5510-1950",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "O'zgen oshxonasi",
+"city": "Ulsan (address in Yangsan)",
+"address": "경남 양산시 북부동 487-10",
+"phone": "010-8014-2618",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Ashgabad Cafe",
+"city": "Changwon",
+"address": "경남 창원시 성산구 용지로117번길 16",
+"phone": "010-8371-2444",
+"dup": "",
+"why": "",
+"cat": "cafe"
+},
+{
+"kind": "food",
+"lead": "Bismillah choyxonasi",
+"city": "Changwon (address in Gimhae)",
+"address": "경상남도 김해시 진영읍 김해대로 407 번길 8-6",
+"phone": "010-2420-7060; 010-7594-4422",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Diydor oshxonasi",
+"city": "Changwon (address in Gimhae)",
+"address": "경남 김해시 진영읍 김해대로407번길 40-18",
+"phone": "010-6785-7077",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Uzbekistan",
+"city": "Changwon (address in Miryang)",
+"address": "경남 밀양시 하남읍 수산리 814-85",
+"phone": "010-2627-8111",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Navro'z oshxonasi",
+"city": "Changwon (address in Gimhae)",
+"address": "경남 김해시 가락로86번길 6",
+"phone": "07073967500; 01084307505",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Aliya Kafe",
+"city": "Cheonan",
+"address": "충청남도 천안시 동남구 대흥로 290-1",
+"phone": "010-3023-2087",
+"dup": "",
+"why": "",
+"cat": "cafe"
+},
+{
+"kind": "food",
+"lead": "Star Kebab",
+"city": "Cheonan",
+"address": "충남 천안시 동남구 먹거리11길 47 1층",
+"phone": "041-565-5582",
+"dup": "unverified / 스타케밥",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Turan Kebab",
+"city": "Cheonan",
+"address": "충남 천안시 동남구 터미널2로 29",
+"phone": "0507-1306-0555; 010-6465-0555",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Karavan",
+"city": "Cheonan",
+"address": "충남 천안시 동남구 터미널4길 4-1 (신부동)",
+"phone": "010-3043-7277",
+"dup": "Karavan (카라반)",
+"why": "name",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Milliy",
+"city": "Cheonan",
+"address": "충청남도 천안시 동남구 터미널5길 5",
+"phone": "010-8072-2899; 0507-1364-2899",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Zomin oshxonasi",
+"city": "Cheonan",
+"address": "충남 천안시 동남구 터미널4길 26 (신부동)",
+"phone": "01079195766; 07048331959",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Kavsar",
+"city": "Cheonan (address in Asan)",
+"address": "충남 아산시 배방읍 배방로187번길 24-6 1층",
+"phone": "010-8460-0222",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "HALO Kebab Chicken",
+"city": "Siheung",
+"address": "경기도 시흥시 봉우재로23번길 3-14",
+"phone": "010-5094-4994",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Toshkent",
+"city": "Siheung",
+"address": "경기 시흥시 중심상가1길 3-6",
+"phone": "010-3980-2008",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "King hamburger oshxonasi",
+"city": "Pyeongtaek",
+"address": "경기 평택시 팽성읍 안정쇼핑로 4 1층 (팽성읍 안정리)",
+"phone": "0316519937",
+"dup": "킹햄버거 / 킹햄버거 평택",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Choyxona Khiva",
+"city": "Pyeongtaek (address in Cheonan)",
+"address": "충남 천안시 서북구 성환읍 성환중앙로 43-1",
+"phone": "010-2199-9787",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Jasmin oshxonasi",
+"city": "Pyeongtaek (address in Asan)",
+"address": "충남 아산시 둔포면 아산밸리중앙로 89",
+"phone": "010-3286-1810",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Tandir xona",
+"city": "Pyeongtaek (address in Asan)",
+"address": "충남 아산시 둔포면 둔포리 463-6 1층",
+"phone": "010-5853-7876",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Barakat Cafe",
+"city": "Pyeongtaek (address in Asan)",
+"address": "충청남도 아산시 둔포면 둔포중앙로161번길 21-2",
+"phone": "010-8207-4445",
+"dup": "",
+"why": "",
+"cat": "cafe"
+},
+{
+"kind": "food",
+"lead": "Al-Fayz Restaurant",
+"city": "Pyeongtaek (address in Asan)",
+"address": "충남 아산시 둔포면 둔포면로 9",
+"phone": "010-5857-4303; 010-4799-4300",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Samarkand",
+"city": "Pyeongtaek (address in Anseong)",
+"address": "경기 안성시 대덕면 내리 682-4",
+"phone": "010-5938-2764",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Bagdad",
+"city": "Jeju",
+"address": "제주특별자치도 제주시 관덕로8길 34",
+"phone": "064-757-8182",
+"dup": "Bagdad / 바그다드 동문시장",
+"why": "name",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Assalom arab oshxonasi",
+"city": "Jeju",
+"address": "제주 제주시 중앙로2길 7 1층 (삼도이동)",
+"phone": "0647511225",
+"dup": "Asalam Restaurant (restaurant prayer room)",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Fayzli oshxona",
+"city": "Jeju (address in Yeongam, Jeonnam)",
+"address": "전남 영암군 삼호읍 신항로 106",
+"phone": "061-462-1239",
+"dup": "unverified / 파이즐리 어시허나",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Surqash",
+"city": "Jeju (address in Yeongam, Jeonnam)",
+"address": "전남 영암군 삼호읍 대불주거 1로7길31",
+"phone": "010-5795-8111",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Al-Kawthar",
+"city": "Jeju (address in Yeongam, Jeonnam)",
+"address": "전남 영암군 삼호읍 신항로 135-29",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "restaurant"
+},
+{
+"kind": "food",
+"lead": "Registon Cafe",
+"city": "Jeju (address in Yeongam, Jeonnam)",
+"address": "전남 영암군 삼호읍 신항로 120-16 1층",
+"phone": "010-8439-6776",
+"dup": "",
+"why": "",
+"cat": "cafe"
+},
+{
+"kind": "food",
+"lead": "Bahor kafe",
+"city": "Jeju (address in Yeongam, Jeonnam)",
+"address": "전남 영암군 삼호읍 신항로 135-36",
+"phone": "010-4914-8577",
+"dup": "",
+"why": "",
+"cat": "cafe"
+},
+{
+"kind": "food",
+"lead": "Adnan Kebab",
+"city": "Seoul (mosque-list query)",
+"address": "서울 중구 퇴계로 57",
+"phone": "02-776-6904",
+"dup": "adnan Kebab / unverified",
+"why": "phone",
+"cat": "restaurant"
+},
+{
+"kind": "mosque",
+"lead": "Namozxona",
+"city": "Seoul",
+"address": "서울 중구 퇴계로 57",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "prayer room"
+},
+{
+"kind": "mosque",
+"lead": "Sinchon Masjid and Islamic Center",
+"city": "Seoul",
+"address": "서울 마포구 노고산동 4-7",
+"phone": "010-7105-9685",
+"dup": "",
+"why": "",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Seul markaziy masjidi (Seoul Central Mosque)",
+"city": "Seoul",
+"address": "서울 용산구 우사단로10길 39 (한남동)",
+"phone": "02-793-6908; 02-794-7304",
+"dup": "Seoul Central Masjid (서울중앙성원)",
+"why": "addr",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Al-Tavhid masjidi",
+"city": "Seoul",
+"address": "서울특별시 동대문구 장안동 237-38",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Al-Falah islamic mosque",
+"city": "Seoul",
+"address": "서울 영등포구 신길로60다길 21 1, 2층",
+"phone": "0507-1391-1238",
+"dup": "",
+"why": "",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Masjid Noor",
+"city": "Seoul",
+"address": "서울 광진구 동일로56길 11 지하층",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Masjid al-Aqso",
+"city": "Busan",
+"address": "부산 남구 수영로298번길 37 B01층",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Fezzan e Madina",
+"city": "Busan",
+"address": "부산 사상구 괘법동 525-69 B1호",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Pusan markaziy masjidi (Busan Central Mosque)",
+"city": "Busan",
+"address": "부산 금정구 금단로 113-13 (남산동)",
+"phone": "0515189991",
+"dup": "Busan Al-Fatah Masjid (부산성원)",
+"why": "phone",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Masjid Bahrul Hidayah",
+"city": "Busan",
+"address": "부산시 중구 중구로 6 번길 6-1",
+"phone": "051-518-9991",
+"dup": "Busan Al-Fatah Masjid (부산성원)",
+"why": "phone",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Al-Madina Masjid",
+"city": "Busan",
+"address": "부산 사하구 장평로145번길 47",
+"phone": "051-291-0786",
+"dup": "",
+"why": "",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Masjid Hidayatullah",
+"city": "Busan",
+"address": "부산 사하구 장림동 328-16 3층",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Al-Hidayah masjidi",
+"city": "Gimhae (Busan query)",
+"address": "경상남도 김해시 안동 203-1 2층",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Inchon (부평구) masjidi",
+"city": "Incheon",
+"address": "인천 부평구 마장로 5 (십정동)",
+"phone": "0325122612",
+"dup": "Bupyeong Masjid / Faizan-e-Madinah (부평성원)",
+"why": "addr",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Masjid al-Tauba",
+"city": "Incheon",
+"address": "인천 연수구 함박로92번길3, 2층",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Inchon (미추홀구) masjidi",
+"city": "Incheon",
+"address": "인천 미추홀구 경인로 177 (도화동)",
+"phone": "0328738200",
+"dup": "Incheon Gajwa Masjid (인천가좌성원)",
+"why": "phone",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Incheon Sadanji Masjidi",
+"city": "Incheon",
+"address": "인천 연수구 비류대로433번길 12 4층",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Asrafia",
+"city": "Incheon",
+"address": "인천 미추홀구 용현동 172-19",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Inchon (서구) masjidi",
+"city": "Incheon",
+"address": "인천 서구 가정로126번길 23-6",
+"phone": "01030903111",
+"dup": "Incheon Gajwa Masjid (인천가좌성원)",
+"why": "addr",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Baitul Mamur South East Masjid",
+"city": "Incheon",
+"address": "인천 남동구 고잔동 629",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Masjid al-Bukhari",
+"city": "Ansan",
+"address": "경기 안산시 상록구 학사1길 2",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Bilol Masjidi",
+"city": "Ansan",
+"address": "경기도 안산시 단원구 원곡동 753-15 지하1층",
+"phone": "031-491-0786",
+"dup": "",
+"why": "",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Ansan Masjid",
+"city": "Ansan",
+"address": "경기 안산시 단원구 원곡공원로 16-1",
+"phone": "031-492-1948",
+"dup": "Ansan Masjid (안산성원)",
+"why": "phone",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Jeongwang Islamic Center",
+"city": "Ansan (address in Siheung)",
+"address": "경기도 시흥시 큰솔로46번길 8-1",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Al Madina Masjid Minhaj Islamic Center Sihwa",
+"city": "Ansan (address in Siheung)",
+"address": "경기 시흥시 정왕동 1284-10",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Namyang Islam",
+"city": "Ansan (address in Hwaseong)",
+"address": "경기 화성시 남양읍 남양시장로 81 3F",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "mosque"
+},
+{
+"kind": "mosque",
+"lead": "Namozxona",
+"city": "Ansan (address in Siheung)",
+"address": "경기도 시흥시 정왕동 2041-8 1층",
+"phone": "",
+"dup": "",
+"why": "",
+"cat": "prayer room"
+}
+]
