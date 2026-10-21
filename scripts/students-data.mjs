@@ -1,6 +1,7 @@
 // Students hub loader (AGEE data/students/*). Header-name based and tolerant: missing files/columns → empty; re-run on every build.
 // Any value flagged unverified / secondary / old / prior-year / unannounced is marked unc:true and rendered as "unconfirmed — check official site".
 import fs from "node:fs";
+import { uniNote } from "./uni-notes.mjs";
 const DIR = "data/students/";
 export function parseCsv(t) {
   t = t.replace(/^\uFEFF/, ""); const rows = []; let row = [], f = "", q = false;
@@ -36,7 +37,7 @@ export function loadStudents() {
       levels: [...new Set(ev.map((e) => e.k.split("_")[1]))], en: /^(yes|y|true)/i.test(r.english_track || ""), topik: v(r.topik_requirement), ev,
       f: [F("tuition", v(r.tuition_range_krw)), F("topik_req", v(r.topik_requirement)), F("lang_req", v(r.language_requirement)), F("eng_track", v(r.english_track)), F("dorm", v(r.dorm)),
         r.notes_prior_year_pattern ? ["pattern", r.notes_prior_year_pattern, true] : null].filter(Boolean),
-      flag: r.date_flag || "", unc,
+      pn: uniNote(r.notes_prior_year_pattern), flag: r.date_flag || "", unc,
       uzRow: [r.topik_requirement, r.language_requirement, r.notes_prior_year_pattern].join("; ").split(/;|\(/).filter((x) => /uzbek/i.test(x)).map((x) => x.replace(/\)$/, "").trim()) });
   });
   // Country-specific requirement notes: data/students/country-notes.csv + any Uzbek-specific clause in the row itself

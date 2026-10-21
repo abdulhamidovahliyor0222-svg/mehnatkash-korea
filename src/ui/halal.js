@@ -78,7 +78,7 @@ const HALAL_LBL = { "certified (KTO list)": "h_cert", "self-certified (KTO list)
 export function cardText(lang, p, extra = "") {
   const L = [];
   if (extra) L.push(extra, "");
-  L.push(`${TYPE_EMOJI[p.ty] || "🍽"} <b>${esc(p.n)}</b>`, `${esc(p.cu)} · ${esc(p.d)}, ${esc(cityName(lang, p.c))}`);
+  L.push(`${TYPE_EMOJI[p.ty] || "🍽"} <b>${esc(p.n)}</b>`, `${esc(p.cu)} · ${p.d ? `${esc(p.d)}, ` : ""}${esc(cityName(lang, p.c))}`);
   if (p.r != null) L.push(`⭐ ${p.r}${p.rc ? ` · ${p.rc} ${reviewsWord(lang, p.rc)}` : ""} <i>(${esc(p.rs || "Diningcode")})</i>`);
   if (p.p) L.push(`📞 ${esc(p.p)}`);
   L.push(`${p.h === "community" ? "👥" : "✅"} ${ht(lang, HALAL_LBL[p.h] || "h_self")}`);

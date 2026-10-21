@@ -63,9 +63,12 @@ tg?.onEvent?.("themeChanged",()=>document.documentElement.className=tg.colorSche
 const qs=new URLSearchParams(location.search);
 let lang=(qs.get("lang")||tg?.initDataUnsafe?.user?.language_code||"uz").slice(0,2); if(!L10N[lang]) lang=["ru","kk","ky","tg","be","uk"].includes(lang)?"ru":"uz";
 const T=(k,p={})=>(L10N[lang][k]||L10N.en[k]||k).replace(/\{(\w+)\}/g,(_,x)=>p[x]??"");
+const FOOD=qs.get("m")==="food",NOTFOOD=new Set(["mosque","prayer"]);   // HALAL_FOOD (2026-10-21): food places only, mosques have their own section
+if(FOOD){const N={uz:"Halol restoranlar",ru:"Халяль рестораны",en:"Halal restaurants",ko:"할랄 식당"};for(const l in L10N)L10N[l].listh=N[l]||N.en;document.title=(N[lang]||N.en)+" · Mehnatkash Korea"}
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const COL={restaurant:"#FF6A3D",cafe:"#FF6A3D",kiosk:"#FFB020",market:"#14B88A",mosque:"#7B3CF5"};
 const FILTERS=[["all",null,p=>true],["cert","#16A34A",p=>p.h==="certified"||p.h==="self-certified"],["rest","#FF6A3D",p=>p.t==="restaurant"||p.t==="cafe"],["kiosk","#FFB020",p=>p.t==="kiosk"],["market","#14B88A",p=>p.t==="market"],["mosque","#7B3CF5",p=>p.t==="mosque"]];
+if(FOOD)FILTERS.splice(FILTERS.findIndex(f=>f[0]==="mosque"),1);
 let UNC=false,DATA=[],me=null,flt="all",q="",markers=[],sel=null;
 const map=L.map("map",{zoomControl:false}).setView([36.4,127.8],7);
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
@@ -119,9 +122,10 @@ document.getElementById("q").oninput=e=>{q=e.target.value;render()};
 document.getElementById("chips").innerHTML=FILTERS.map(([k,c])=>`<button class="chip${k==="all"?" on":""}" data-k="${k}">${c?`<span class="d" style="background:${c}"></span>`:""}${k==="all"?"":""}${T(k)}</button>`).join("");
 document.getElementById("chips").insertAdjacentHTML("beforeend",`<button class="chip" id="unc"><span class="d" style="background:#8A90A3"></span>${T("unconf")}</button>`);
 document.getElementById("unc").onclick=e=>{UNC=!UNC;e.currentTarget.classList.toggle("on",UNC);render()};
+if(FOOD)document.getElementById("unc").style.display="none";   // prayer-place toggle not relevant in food mode
 document.querySelectorAll(".chip:not(#unc)").forEach(c=>c.onclick=()=>{flt=c.dataset.k;document.querySelectorAll(".chip:not(#unc)").forEach(x=>{x.classList.toggle("on",x===c);});render()});
 let CHECKED="";
 const FROM_APP=qs.get("from")==="app";if(qs.get("f")&&FILTERS.some(x=>x[0]===qs.get("f"))){flt=qs.get("f");document.querySelectorAll(".chip:not(#unc)").forEach(x=>x.classList.toggle("on",x.dataset.k===flt))}
 if(FROM_APP){tg?.BackButton?.show();tg?.BackButton?.onClick(()=>{if(!document.getElementById("sheet").classList.contains("open"))location.href="/app/?lang="+lang})}
-fetch("/app/halal/places.json").then(r=>r.json()).then(j=>{DATA=j.places;CHECKED=j.checked;render();const pts=DATA.filter(p=>p.lat).map(p=>[p.lat,p.lng]);if(pts.length)map.fitBounds(pts,{padding:[30,30]});locate(false);const o=qs.get("open");if(o!=null&&DATA[+o])openSheet(DATA[+o])});
+fetch("/app/halal/places.json",{headers:{"x-telegram-init-data":window.Telegram?.WebApp?.initData||""}}).then(r=>{if(!r.ok){document.body.insertAdjacentHTML("beforeend",`<div style="position:fixed;inset:auto 12px 24px;z-index:9999;background:#fff;color:#111;border-radius:16px;padding:14px;box-shadow:0 8px 24px rgba(0,0,0,.2);font:600 14px system-ui">${r.status===401?"📱 Open this map from the Mehnatkash Korea bot in Telegram.":"🧪 Not available yet."}</div>`);throw new Error(r.status)}return r.json()}).then(j=>{DATA=FOOD?j.places.filter(p=>!NOTFOOD.has(p.t)):j.places;CHECKED=j.checked;render();const pts=DATA.filter(p=>p.lat).map(p=>[p.lat,p.lng]);if(pts.length)map.fitBounds(pts,{padding:[30,30]});locate(false);const o=qs.get("open");if(o!=null&&j.places[+o]&&!(FOOD&&NOTFOOD.has(j.places[+o].t)))openSheet(j.places[+o])});
 </script></body></html>

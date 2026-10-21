@@ -46,6 +46,7 @@ export class Store {
     await this.db.batch([
       this.db.prepare("DELETE FROM users WHERE id = ?").bind(id),
       this.db.prepare("DELETE FROM reminders WHERE user_id = ?").bind(id),
+      this.db.prepare("DELETE FROM avatars WHERE user_id = ?").bind(id),
       this.db.prepare("DELETE FROM waitlist WHERE user_id = ?").bind(id),
       this.db.prepare("DELETE FROM bookings WHERE user_id = ?").bind(id),
       this.db.prepare("DELETE FROM relay WHERE user_id = ?").bind(id),

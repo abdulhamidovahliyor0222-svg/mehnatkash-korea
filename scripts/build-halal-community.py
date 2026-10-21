@@ -13,6 +13,15 @@ for r in csv.DictReader(open('data/halal/vegukin-verified.csv', encoding='utf-8-
     out.append({"n": nm, "c": r['city'], "d": r['district'], "a": r['address_ko'], "p": None, "lat": round(float(r['lat']), 6), "lng": round(float(r['lng']), 6),
         "k": "https://map.kakao.com/link/search/" + urllib.parse.quote(nm), "nv": "https://map.naver.com/p/search/" + urllib.parse.quote(nm + " " + r['address_ko']),
         "r": None, "rc": None, "ty": "kiosk" if "케밥" in nm or "kebab" in nm.lower() else "restaurant", "cu": "Halal food", "h": "community"})
+# + Muslim Vegukin places.csv food leads (written by build-halal-map.py after dedupe + geocoding). Pinned rows only.
+try: _pl = json.load(open('data/halal/vegukin-places-leads.json'))
+except FileNotFoundError: _pl = []
+for r in _pl:
+    if not r.get('lat'): continue
+    key = {re.sub(r'\s+|\(.*?\)', '', r['n']), re.sub(r'\s+|\(.*?\)', '', r['a'])}
+    if key & known: continue
+    known |= key
+    out.append({"n": r['n'], "c": r['c'], "d": "", "a": r['a'], "p": None, "lat": r['lat'], "lng": r['lng'], "k": r['k'], "nv": r['nv'], "r": None, "rc": None, "ty": r['t'], "cu": "Halal food", "h": "community"})
 cnt = collections.Counter(p['c'] for p in out)
 cities0 = json.loads(re.search(r'HALAL_CITIES = (\[.*?\]);', base).group(1))
 newc = [c for c, _ in cnt.most_common() if c not in cities0]

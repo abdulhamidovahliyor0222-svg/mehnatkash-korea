@@ -28,9 +28,28 @@ AI_TEXT_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
 GEMINI_MODEL = "gemini-flash-lite-latest"
 BUTTON_STYLE_ENABLED = "true"       # Bot API 9.4 inline button colors (2026-10-20)
 CUSTOM_EMOJI_ENABLED = "true"       # custom emoji icons (owner has Premium); "false" = plain emoji
-NEWS_ENABLED = "true"                # cron collects the News board every 3 h (shown only in the admin-gated Mini App)
-MINIAPP_PUBLIC = "false"            # Halal map Mini App button + About screen: admin-only until owner review
+NEWS_ENABLED = "false"               # owner 2026-10-21 04:47 KST: news removed (PROMO_SLIDE public) — Yonhap cron fetch OFF; code kept (set "true" to restore)
+SUPPORT = "true"                      # owner approved publish 2026-10-21 05:17 KST: Support the project page for everyone
+# Hide Visa & documents + Links & saved hubs from the home grid (owner 2026-10-21 14:43 KST). Screens/data stay.
+HUBS_TRIM = "true"
+# Halal map → "Halal restaurants": food places only, mosques stay in Masjidlar (owner 2026-10-21 14:54 KST). Data untouched.
+HALAL_FOOD = "true"
+# Hide the small child-count badges on home hub tiles (2026-10-21 15:00 KST).
+HUB_COUNT_OFF = "true"
+# Mini App Profile v2: header avatar + in-app editable profile (owner 2026-10-21 15:10 KST).
+PROFILE_PHOTO = "true"                 # owner approved publish 2026-10-21 15:50 KST: profile photo (Telegram photo default + custom upload) for everyone
+PROFILE_V2 = "true"
+PROMO_SLIDE = "true"                  # owner approved publish 2026-10-21 04:47 KST: Featured businesses slide replaces news for everyone
+GRID_MERGE = "true"                   # owner approved publish 2026-10-21 04:32 KST: home grid hubs, app logo, equal-height carousel + prayer extras
+CATALOG = "true"                      # owner approved publish 2026-10-21 04:32 KST: Business Promotion catalog, banner, form, carousel autoplay 6 s
+LOC_REFRESH = "true"                  # owner approved publish 2026-10-21 03:37 KST: location pill + compact top bar (2bba1b96) for everyone
+HOME_CAROUSEL = "true"                # owner approved publish 2026-10-21 03:05 KST: home carousel (rates, calculator, news, promotions, tappable prayer card) for everyone
+MINIAPP_PUBLIC = "true"             # owner approved publish 2026-10-20 23:02 KST: Mini App, community-listed places, Masjidlar, students, learn, news, groups, how-to, a11y for all users
 PUBLIC_URL = "https://mehnatkash-korea.allen-ali.workers.dev"
+
+[assets]
+directory = "./assets"   # static Korean audio only (Learn Korean). Free plan: ≤20,000 files, ≤25 MiB each. No HTML here.
+# run_worker_first stays default: only exact file paths (/audio/ko/*.mp3, /_headers rules) are served statically.
 
 [observability]
 enabled = true

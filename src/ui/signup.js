@@ -1,4 +1,4 @@
-// Signup state machine: language → 8 steps (Step x/8) → summary → first results. Visa is required; the other
+// Signup state machine: language → 3 steps (Step x/3) → first results (with a one-line summary). Visa is required; the other
 // questions can be skipped. Every step has Back/Cancel; stale buttons re-render the current step.
 import { t, LOCALES, LOCALE_LABEL } from "../i18n.js";
 import { VISAS } from "../config.js";
@@ -11,31 +11,55 @@ import { btn, rows, panel, say, check } from "./kit.js";
 export const NATS = ["uzbekistan", "kazakhstan", "kyrgyzstan", "tajikistan", "russia", "vietnam", "nepal", "indonesia", "mongolia", "china", "other"];
 export const LANGS = ["ko", "en", "uz", "ru", "zh", "ja"];
 export const EDUS = ["hs", "student", "prospective", "bachelor", "master", "none"];
-const NUM = { consent: 1, age: 2, gender: 3, nat: 4, langs: 5, korean: 5, edu: 6, major: 6, year: 6, visa: 7, exp: 7, loc: 8, prov: 8, district: 8, radius: 8 };
-export const TOTAL = 8;
-const PREV = { consent: "lang", age: "consent", gender: "age", nat: "gender", langs: "nat", korean: "langs", edu: "korean", major: "edu", year: "major",
-  visa: "edu", exp: "visa", loc: "exp", prov: "loc", district: "prov", radius: "loc", summary: "radius" };
+// Short front flow (owner 2026-10-21 13:38 KST): lang → consent (1/3) → visa (2/3) → loc/prov/district + radius (3/3) → results.
+// age, gender, nat, langs, korean, edu/major/year, exp are no longer asked up front; they stay editable from the profile (e:<step>).
+// 13:50 KST: consent step removed — consent is implicit when the language is picked; privacy + scam note sit on top of the visa screen.
+const NUM = { visa: 1, loc: 2, prov: 2, district: 2, radius: 2 };
+export const TOTAL = 2;
+/** Profile-edit chains (old groups): langs→korean and edu→major→year continue; everything else returns to the profile. */
+const GROUP = { consent: 1, age: 2, gender: 3, nat: 4, langs: 5, korean: 5, edu: 6, major: 6, year: 6, visa: 7, exp: 7, loc: 8, prov: 8, district: 8, radius: 8 };
+export const PROFILE_ONLY = new Set(["age", "gender", "nat", "langs", "korean", "edu", "major", "year", "exp"]);
+const PREV = { consent: "lang", visa: "lang", loc: "visa", prov: "loc", district: "prov", radius: "loc", summary: "radius",
+  age: "consent", gender: "consent", nat: "consent", langs: "consent", korean: "langs", edu: "consent", major: "edu", year: "major", exp: "visa" };
+const front = (u) => (u.visa ? "loc" : "visa");
 
 export const isEditing = async (ctx) => !!(await ctx.store.kvGet(`u:${ctx.u.id}:edit`));
 
 export function nextStep(step, u) {
   switch (step) {
-    case "lang": return u.consent_at ? "age" : "consent";
-    case "consent": return "age";
-    case "age": return "gender";
-    case "gender": return "nat";
-    case "nat": return "langs";
-    case "langs": return "korean";
-    case "korean": return "edu";
-    case "edu": return u.edu === "student" || u.edu === "prospective" ? "major" : "visa";
-    case "major": return u.edu === "student" ? "year" : "visa";
-    case "year": return "visa";
-    case "visa": return "exp";
-    case "exp": return "loc";
+    case "lang": return front(u);
+    case "consent": return "visa";
+    case "visa": return "loc";
     case "loc": case "prov": case "district": return "radius";
     case "radius": return "summary";
+    // profile-only fields: continue inside their edit group, otherwise the next valid front step (never stuck)
+    case "langs": return "korean";
+    case "edu": return u.edu === "student" || u.edu === "prospective" ? "major" : front(u);
+    case "major": return u.edu === "student" ? "year" : front(u);
+    case "age": case "gender": case "nat": case "korean": case "year": return front(u);
+    case "exp": return "loc";
     default: return null;
   }
+}
+
+/** Where to resume a user whose saved step was removed from the front flow (not while editing from the profile). */
+export async function resumeStep(ctx, step) {
+  if (step === "consent") {   // old consent screen → implicit consent, continue at visa
+    const p = { step: front(ctx.u), ...(ctx.u.consent_at ? {} : { consent_at: Math.floor(Date.now() / 1000) }) };
+    await ctx.store.patchUser(ctx.u.id, p); Object.assign(ctx.u, p); return p.step;
+  }
+  if (!PROFILE_ONLY.has(step) || (await isEditing(ctx))) return step;
+  const nx = front(ctx.u);
+  await ctx.store.patchUser(ctx.u.id, { step: nx }); ctx.u.step = nx;
+  return nx;
+}
+/** Profile fields not filled yet (for the gentle "complete your profile" prompt). */
+export function missingProfile(u) {
+  const m = [];
+  if (u.age == null) m.push("pr_age"); if (!u.gender) m.push("pr_gender"); if (!u.nationality) m.push("pr_nat");
+  if (!(u.langs || []).length) m.push("pr_langs"); if (u.korean == null) m.push("pr_korean"); if (!u.edu) m.push("pr_edu");
+  if (!(u.prefs?.exp || []).length) m.push("pr_exp");
+  return m;
 }
 
 // ------------------------------------------------------------------ value labels (profile + summary)
@@ -89,7 +113,7 @@ export async function render(ctx, step) {
     case "edu": return frame(ctx, step, t(L, "ask_edu"), [...rows(EDUS.map((e) => btn(t(L, `e_${e}`), k(step, e))), 2), [btn(t(L, "skip"), k(step, "skip"))]]);
     case "major": return frame(ctx, step, t(L, "ask_major"), [[btn(t(L, "skip"), k(step, "skip"))]]);
     case "year": return frame(ctx, step, t(L, "ask_year"), rows([0, 1, 2, 3, 4, 5].map((n) => btn(t(L, `y${n}`), k(step, n))), 3));
-    case "visa": return frame(ctx, step, t(L, "ask_visa"), rows(VISAS.map((v) => btn(`${v === u.visa ? "✅ " : "🛂 "}${v === "Other" ? t(L, "visa_Other") : v}`, k(step, v))), 3));
+    case "visa": return frame(ctx, step, `${ctx._editing ? "" : `${t(L, "welcome")}\n\n${t(L, "privacy")}\n${t(L, "scam_onboard")}\n<i>${t(L, "agree_note")}</i>\n\n`}${t(L, "ask_visa")}`, rows(VISAS.map((v) => btn(`${v === u.visa ? "✅ " : "🛂 "}${v === "Other" ? t(L, "visa_Other") : v}`, k(step, v))), 3));
     case "exp": {
       const have = new Set(u.prefs?.exp || []);
       return frame(ctx, step, t(L, "ask_exp"), [...rows(EXP_CATS.map((c) => btn(`${have.has(c.k) ? "✅" : c.e} ${t(L, `c_${c.k}`).replace(/^\S+\s/, "")}`, k(step, `t.${c.k}`))), 3),
@@ -129,12 +153,13 @@ export async function advance(ctx, from, patch = {}) {
   Object.assign(ctx.u, patch);
   const nx = nextStep(from, ctx.u);
   const editing = await isEditing(ctx);
-  const sameGroup = (a, b) => NUM[a] && NUM[a] === NUM[b];
+  const sameGroup = (a, b) => GROUP[a] && GROUP[a] === GROUP[b];
   if (editing && !(nx && sameGroup(from, nx)) && !(from === "loc" || from === "prov" || from === "district")) {
     await ctx.store.kvDel(`u:${ctx.u.id}:edit`);
     await ctx.store.patchUser(ctx.u.id, { ...patch, step: null }); ctx.u.step = null;
     return ctx.sections.profile(ctx);
   }
+  if (nx === "summary") { await go(ctx, null, patch); return ctx.sections.afterSignup(ctx); }   // summary folded into the first results
   return go(ctx, nx, patch);
 }
 
@@ -154,12 +179,12 @@ export async function onSignupCallback(ctx, step, v) {
   if (step === "dpg") { if (u.step !== "district") return stale(ctx); ctx.page = +v || 0; return render(ctx, "district"); }
   if (step === "lang") {
     await ctx.store.patchUser(u.id, { lang: v }); u.lang = ctx.lang = v;
-    return advance(ctx, "lang");
+    return advance(ctx, "lang", ctx.u.consent_at ? {} : { consent_at: Math.floor(Date.now() / 1000) });   // implicit consent
   }
   if (step === "summary") {
     if (u.step !== "summary") return stale(ctx);
     if (v === "ok") { await go(ctx, null); return ctx.sections.afterSignup(ctx); }
-    if (v === "restart") return go(ctx, "age");
+    if (v === "restart") return go(ctx, "visa");
     await go(ctx, null); return ctx.sections.profile(ctx);
   }
   if (step !== u.step) return stale(ctx);

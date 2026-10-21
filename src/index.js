@@ -3,7 +3,8 @@ import { HALAL_APP_HTML, HALAL_APP_DATA } from "./miniapp_assets.js";
 // Mehnatkash Korea — Cloudflare Worker entry: Telegram webhook, health, Mini App API, header images, cron.
 import { handleUpdate } from "./bot.js";
 import { scheduled as cron, collectTasks, runTask, sendDigest } from "./collect.js";
-import { handleApi } from "./api.js";
+import { handleApi, validateInitData } from "./api.js";
+import { bizLogo } from "./catalog.js";
 import { Store } from "./store.js";
 import { keyStatus } from "./sources/keyed.js";
 import { TEXT_MODEL, IMG_MODEL, EDIT_MODEL, runText } from "./ai.js";
@@ -57,7 +58,14 @@ export default {
     }
     if (path === "/app" || path === "/app/") return new Response(APP_HTML, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300" } });
     if (path === "/app/halal" || path === "/app/halal/") return new Response(HALAL_APP_HTML, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300" } });
-    if (path === "/app/halal/places.json") return new Response(HALAL_APP_DATA, { headers: { "content-type": "application/json; charset=utf-8", "cache-control": "public, max-age=3600" } });
+    if (path === "/app/halal/places.json") {   // owner 2026-10-20: map data only for verified Telegram users (admin-only until MINIAPP_PUBLIC)
+      const u = await validateInitData(request.headers.get("x-telegram-init-data") || "", env.BOT_TOKEN || "");
+      const hdr = { "content-type": "application/json; charset=utf-8", "cache-control": "private, no-store", vary: "x-telegram-init-data" };
+      if (!u?.id) return new Response('{"ok":false,"error":"unauthorized"}', { status: 401, headers: hdr });
+      if (env.MINIAPP_PUBLIC !== "true" && String(u.id) !== String(env.ADMIN_ID)) return new Response('{"ok":false,"error":"forbidden"}', { status: 403, headers: hdr });
+      return new Response(HALAL_APP_DATA, { headers: hdr });   // prebuilt constant string: no JSON work per request
+    }
+    if (path.startsWith("/biz/logo/")) return bizLogo(env, parseInt(path.slice(10)) || 0);
     if (path.startsWith("/api/")) return handleApi(request, env, path);
     const am = path.match(/^\/assets-dyn\/([a-z]+)\.jpg$/);
     if (am) {

@@ -1,3 +1,4 @@
+import { mt } from "./mosques.js";
 import { ht, miniAppOn, ABOUT_BTN } from "./halal.js";
 import { humanDate, humanRange, row } from "./fmt.js";
 import { restrictedForStudent, isStudentVisa } from "../core/restrict.js";
@@ -12,7 +13,7 @@ import { districtByCode, haversineKm, province } from "../geo.js";
 import { card, encodeJobId, numEmoji } from "./cards.js";
 import { shortTitle } from "./titles.js";
 import { btn, urlBtn, rows, navRow, panel, say, typing, check } from "./kit.js";
-import { profileLines } from "./signup.js";
+import { profileLines, missingProfile, val } from "./signup.js";
 import { quotaLeft } from "../ai.js";
 import { premiumUI } from "../payments.js";
 
@@ -62,7 +63,7 @@ export function makeSections() {
       [b("b_jobs", "home_jobs"), b("b_intern", "home_intern")],
       [b("b_schol", "home_schol"), b("b_volunteer", "home_vol")],
       [b("b_exams", "home_exams"), b("b_ai", "home_ai")],
-      [btn(ht(L, "b_halal"), "m:halal")],
+      miniAppOn(ctx) ? [btn(ht(L, "b_halal"), "m:halal"), btn(mt(L, "b_mosques"), "mq:m:0")] : [btn(ht(L, "b_halal"), "m:halal")],
       [b("b_profile", "home_profile"), b("b_lang", "home_lang")],
     ] : [
       [b("b_deadlines", "m:dl"), b("b_safety", "m:safety")],
@@ -78,7 +79,8 @@ export function makeSections() {
 
   S.afterSignup = async (ctx) => {
     const L = ctx.lang;
-    await say(ctx, t(L, "first_results"), { reply_markup: mainKeyboard(L) });
+    const u = ctx.u, sum = t(L, "signup_sum", { visa: val.visa(L, u.visa), loc: val.loc(L, u), r: t(L, "km", { n: u.radius || 30 }) });
+    await say(ctx, `${t(L, "first_results")}\n${sum}\n${t(L, "signup_more")}`, { reply_markup: mainKeyboard(L) });
     ctx.msgId = null;
     return S.search(ctx, { kind: "job" }, t(L, "best"));
   };
@@ -392,7 +394,8 @@ export function makeSections() {
   // ---------------------------------------------------------------- profile / prefs / settings
   S.profile = async (ctx) => {
     const L = ctx.lang, u = ctx.u, b = (k, d) => btn(t(L, k), d);
-    return panel(ctx, `${t(L, "pr_title")}\n${profileLines(L, u)}`, [
+    const miss = missingProfile(u);
+    return panel(ctx, `${t(L, "pr_title")}\n${profileLines(L, u)}${miss.length ? `\n\n${t(L, "pr_complete", { list: miss.map((k) => t(L, k)).join(", ") })}` : ""}`, [
       [b("b_edit", "pe"), b("b_lang", "m:lang")],
       [btn(t(L, "kb_saved"), "m:saved"), b("b_apps", "m:apps")],
       [b("b_deadlines", "m:dl"), b("b_safety", "m:safety"), b("b_social", "m:social")],

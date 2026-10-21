@@ -63,7 +63,17 @@ CREATE TABLE IF NOT EXISTS saved (id INTEGER PRIMARY KEY AUTOINCREMENT, user_id 
 CREATE INDEX IF NOT EXISTS saved_user ON saved(user_id);
 -- 64-byte callback_data: long listing ids travel as h_<token>, token = first 32 hex of SHA-256(id). Insert once, never replace.
 CREATE TABLE IF NOT EXISTS callback_listing_refs (token TEXT PRIMARY KEY, listing_id TEXT NOT NULL UNIQUE, ts INTEGER NOT NULL);
--- News board (Mini App, admin-only until MINIAPP_PUBLIC): official/allowed RSS headlines + link; capped to 150 rows.
+-- News board (Mini App, admin-only until MINIAPP_PUBLIC): official/allowed RSS headlines + link, capped to 150 rows.
 CREATE TABLE IF NOT EXISTS news (id TEXT PRIMARY KEY, src TEXT NOT NULL, topic TEXT NOT NULL, title TEXT NOT NULL, url TEXT NOT NULL, pub INTEGER NOT NULL,
   sum TEXT, ts INTEGER NOT NULL);
 CREATE INDEX IF NOT EXISTS news_pub ON news(pub);
+-- Business Promotion catalog (owner 2026-10-21, CATALOG flag). Categories live in kv 'biz:cats' (defaults in src/catalog.js).
+-- status: pending (user request, never public) | live | rejected | hidden. Public = live AND within start/end (KST dates).
+CREATE TABLE IF NOT EXISTS biz (id INTEGER PRIMARY KEY AUTOINCREMENT, cat TEXT NOT NULL, name TEXT NOT NULL, descr TEXT, city TEXT, phone TEXT, tg TEXT,
+  logo TEXT, promoted INTEGER NOT NULL DEFAULT 0, ord INTEGER NOT NULL DEFAULT 0, start TEXT, end TEXT, status TEXT NOT NULL DEFAULT 'pending',
+  user_id INTEGER, ts INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS biz_status_cat ON biz(status, cat);
+-- Business Promotion extras (2026-10-21): contact links JSON {ch,ig,tt,yt,fb,web} + optional logo as a ≤256 px data URL (≤60 KB, D1, free plan).
+CREATE TABLE IF NOT EXISTS biz_x (id INTEGER PRIMARY KEY, links TEXT, logo TEXT);
+-- Profile photo (PROFILE_PHOTO flag, 2026-10-21): custom avatar, ≤256 px JPEG as base64 (≤80 KB decoded), D1 (free plan).
+CREATE TABLE IF NOT EXISTS avatars (user_id INTEGER PRIMARY KEY, img TEXT NOT NULL, ts INTEGER NOT NULL);

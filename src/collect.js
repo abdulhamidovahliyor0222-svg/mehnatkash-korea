@@ -14,6 +14,7 @@ import { runW24, W24_TASKS, w24Enabled } from "./sources/work24open.js";
 import { runDataGoKr, VOL_TASKS, TOUR_TASKS, BUSANJOB_TASKS, ALIO_TASKS } from "./sources/datagokr.js";
 import { searchListings } from "./core/search.js";
 import { runNews, NEWS_EVERY_MS } from "./news.js";
+import { refreshFx, FX_EVERY_MS } from "./fx.js";
 import { esc } from "./classify.js";
 import { t } from "./i18n.js";
 import { card, encodeJobId } from "./ui/cards.js";
@@ -81,6 +82,7 @@ export async function runTask(env, store, task, { fetchImpl } = {}) {
 const kstNow = (ms = Date.now()) => new Date(ms + 9 * 3600e3);
 const dayKey = (ms) => kstNow(ms).toISOString().slice(0, 10);
 
+export const MENU_V = "mkapp-1";
 export async function scheduled(env, scheduledTime = Date.now(), { fetchImpl } = {}) {
   const store = await new Store(env.DB).init();
   const tg = new Telegram(env, fetchImpl);
@@ -88,6 +90,11 @@ export async function scheduled(env, scheduledTime = Date.now(), { fetchImpl } =
   const daily = (await store.kvGet(`daily:${today}`)) || {};
   const save = () => store.kvSet(`daily:${today}`, daily);
   // D1 rows_written guard: admin can pause collection + prune until a time (kv "collect:pause_until", ms epoch).
+  // Owner 2026-10-20 23:02: default chat menu button "📱 MK App" → /app/ for all users (once per version key, when public).
+  if (env.MINIAPP_PUBLIC === "true" && env.PUBLIC_URL && (await store.kvGet("menu:default")) !== MENU_V) {
+    const ok = await tg.safe("setChatMenuButton", { menu_button: { type: "web_app", text: "📱 MK App", web_app: { url: `${env.PUBLIC_URL}/app/` } } });
+    if (ok) await store.kvSet("menu:default", MENU_V);
+  }
   const pause = await store.kvGet("collect:pause_until");
   const paused = pause && scheduledTime < pause;
   if (h === 4 && !daily.prune && !paused) { await store.prune(); daily.prune = 1; await save(); return "prune"; }
@@ -99,6 +106,7 @@ export async function scheduled(env, scheduledTime = Date.now(), { fetchImpl } =
   if (h >= 10 && h < 12 && !daily.digest && (await digestReady(store))) { daily.digest = await sendDigest(env, store, tg, today); await save(); return `digest:${daily.digest}`; }
   { const b = await broadcastTick(env, store, tg); if (b) return `broadcast:${b.id}:${b.sent}`; }
   if (paused) return "paused";
+  if (["admin", "true"].includes(env.HOME_CAROUSEL)) { const fx = await store.kvGet("fx:data"), tr = await store.kvGet("fx:try"); if ((!fx || scheduledTime - fx.ts >= FX_EVERY_MS) && (!tr || scheduledTime - tr >= 15 * 60e3)) { await store.kvSet("fx:try", scheduledTime); const r = await refreshFx(store, { fetchImpl, now: scheduledTime, force: true }); return `fx:${r.ok ? r.n : "fail"}`; } }
   if (env.NEWS_ENABLED === "true") { const last = await store.kvGet("news:last"); if (!last || scheduledTime - last >= NEWS_EVERY_MS) { const r = await runNews(env, store, { fetchImpl, now: scheduledTime }); return `news:${r.inserted ?? 0}`; } }
   const tasks = collectTasks(env);
   const task = tasks[Math.floor(scheduledTime / (TICK_MIN * 60e3)) % tasks.length];
@@ -111,7 +119,7 @@ export async function sendReminders(env, store, tg, today) {
   const due = await store.dueReminders(today, 40);
   for (const r of due) {
     const u = await store.user(r.user_id);
-    if (u && !u.banned) {
+    if (u && !u.banned && !u.prefs?.no_dl) {   // Profile v2: deadline reminders can be switched off
       let label; try { label = JSON.parse(r.label); } catch { label = { k: "rem_kiip", p: {} }; }
       try { await tg.call("sendMessage", { chat_id: u.id, text: t(u.lang, label.k, label.p || {}), parse_mode: "HTML", link_preview_options: { is_disabled: true } }); }
       catch (e) { if (e instanceof TgError && e.code === 403) await store.patchUser(u.id, { alerts: 0 }); }

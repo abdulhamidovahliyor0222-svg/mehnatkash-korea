@@ -1,3 +1,4 @@
+import { onMosques } from "./ui/mosques.js";
 const secsToKstMidnight = () => { const d = new Date(Date.now() + 9 * 3600e3); d.setUTCHours(24, 0, 0, 0); return Math.max(60, Math.floor((d.getTime() - 9 * 3600e3 - Date.now()) / 1000)); };
 import { transcribeVoice } from "./voice.js";
 // Update router. Stateless: everything per-user lives in D1 (users.step, kv u:<id>:*).
@@ -9,7 +10,7 @@ import { esc } from "./classify.js";
 import { parseQuery, searchListings, placeName, profileComplete, scholarships, uniBySlug } from "./core/search.js";
 import { province } from "./geo.js";
 import { makeSections, mainKeyboard, keyboardAction, radiusRow } from "./ui/sections.js";
-import { render, onSignupCallback, onSignupText, onLocation, go, langPicker } from "./ui/signup.js";
+import { render, onSignupCallback, onSignupText, onLocation, go, langPicker, resumeStep } from "./ui/signup.js";
 import { card, decodeJobId, encodeJobId } from "./ui/cards.js";
 import { btn, urlBtn, navRow, panel, say, typing } from "./ui/kit.js";
 import { draft, useQuota, unsafePrompt, genImage, editImage, runText, isQuotaErr, aiQuotaOff, withTimeout } from "./ai.js";
@@ -71,7 +72,7 @@ async function onCallback(base, cq) {
     if (ctx.u.step && !ctx.u.step.startsWith("in:") && !data.startsWith("s:")) {
       // Profile already usable (consent + visa) → leaving an edit/optional step is fine; otherwise re-render the step.
       if (profileComplete(ctx.u) && ctx.u.step !== "consent") { await ctx.store.patchUser(ctx.u.id, { step: null }); ctx.u.step = null; await ctx.store.kvDel(`u:${ctx.u.id}:edit`); }
-      else { await ctx.toast(t(ctx.lang, "stale")); await answer(); await render(ctx, ctx.u.step); return "stale"; }
+      else { await ctx.toast(t(ctx.lang, "stale")); await answer(); await render(ctx, await resumeStep(ctx, ctx.u.step)); return "stale"; }
     }
     await route(ctx, data, answer);
   } catch (e) {
@@ -82,6 +83,8 @@ async function onCallback(base, cq) {
   return "cb";
 }
 
+/** Callback data that fell through to the default branch (QA: the callback audit test asserts this stays empty). */
+export const UNHANDLED_CB = new Set();
 async function route(ctx, data, answer) {
   let [a, b, c] = data.split(":");
   const L = () => ctx.lang;
@@ -96,6 +99,7 @@ async function route(ctx, data, answer) {
   switch (a) {
     case "noop": return null;
     case "hl": return onHalal(ctx, b, c, data.split(":")[3]);
+    case "mq": return (await onMosques(ctx, b, c, data.split(":")[3])) ?? S.home(ctx);
     case "qa": { const q = await ctx.store.kvGet(`u:${ctx.u.id}:lastq`); return q ? askAI(ctx, q) : S.home(ctx); }
     case "flt": {
       const st = await ctx.store.kvGet(`u:${ctx.u.id}:res`);
@@ -214,7 +218,7 @@ async function route(ctx, data, answer) {
       return S.premium(ctx);
     }
     case "bk": return booking(ctx, b, c);
-    default: return S.home(ctx);
+    default: UNHANDLED_CB.add(data); return S.home(ctx);
   }
 }
 
@@ -478,7 +482,7 @@ async function onCommand(ctx, cmd, arg) {
   const L = ctx.lang;
   if (cmd === "start") return onStart(ctx, arg);
   if (!profileComplete(ctx.u) && !["help", "lang", "language", "delete"].includes(cmd)) {
-    if (ctx.u.step && ctx.u.step !== "lang") return render(ctx, ctx.u.step);
+    if (ctx.u.step && ctx.u.step !== "lang") return render(ctx, await resumeStep(ctx, ctx.u.step));
     return startSignup(ctx);
   }
   if (ctx.u.step?.startsWith("in:")) { await ctx.store.patchUser(ctx.u.id, { step: null }); ctx.u.step = null; }
@@ -512,7 +516,7 @@ async function onStart(ctx, arg) {
   if (["job", "city", "uni"].includes(kind) && !profileComplete(u)) await ctx.store.kvSet(`u:${u.id}:pending`, { kind, val });
   if (!profileComplete(u)) {
     if (kind === "ref" && ctx.fresh) await say(ctx, t(L, "ref_hi"));
-    if (u.step && u.step !== "lang") return render(ctx, u.step);
+    if (u.step && u.step !== "lang") return render(ctx, await resumeStep(ctx, u.step));
     return startSignup(ctx);
   }
   if (u.step) { await ctx.store.patchUser(u.id, { step: null }); u.step = null; }

@@ -1,4 +1,4 @@
-import { preview, confirm, pause, resume, ANNOUNCEMENTS } from "./announce.js";
+import { preview, confirm, pause, resume, dryRun, ANNOUNCEMENTS } from "./announce.js";
 // Admin tools — only ADMIN_ID (Ali, 100000000). Public users never talk to Allen; premium "talk to admin" relays here.
 import { esc } from "./classify.js";
 import { t } from "./i18n.js";
@@ -45,7 +45,7 @@ export async function onAdminCommand(ctx, msg) {
     const uid = await ctx.store.relayUser(msg.reply_to_message.message_id);
     if (uid) { const r = await toUser(ctx, uid, text); await say(r ? `✅ sent to ${uid}` : `⚠️ could not deliver to ${uid}`); return "admin_reply"; }
   }
-  const m = text.match(/^\/(admin|stats|reply|grant|refund|ban|unban|sources|announce|announce_confirm|announce_status|announce_cancel|announce_pause|announce_resume)(?:@\w+)?(?:\s+([\s\S]*))?$/i);
+  const m = text.match(/^\/(admin|stats|reply|grant|refund|ban|unban|sources|announce|announce_dry|announce_confirm|announce_status|announce_cancel|announce_pause|announce_resume)(?:@\w+)?(?:\s+([\s\S]*))?$/i);
   if (!m) return null;
   const [cmd, rest = ""] = [m[1].toLowerCase(), (m[2] || "").trim()];
   if (cmd === "admin" || cmd === "stats") {
@@ -71,6 +71,7 @@ To broadcast to everyone (batched by cron, ~20 users / 5 min): /announce_confirm
 (code valid 24 h · /announce_cancel stops a running broadcast)`);
     return "admin";
   }
+  if (cmd === "announce_dry") { const id = rest.split(/\s+/)[0] || "launch"; const r = await dryRun(ctx.store, id); await say(r ? `🧪 DRY RUN "${id}" — nothing sent\nwould send: ${r.total} (blocked skipped: ${r.blocked})\nsaved lang: ${JSON.stringify(r.byLang)}\ncaption used: ${JSON.stringify(r.byCaption)}\ncaption chars: ${JSON.stringify(r.captionLen)}` : `unknown announcement "${id}"`); return "admin"; }
   if (cmd === "announce_confirm") {
     const [id, code] = rest.split(/\s+/);
     const r = await confirm(ctx, id, code);

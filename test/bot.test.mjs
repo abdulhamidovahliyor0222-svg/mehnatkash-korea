@@ -25,53 +25,83 @@ beforeEach(async () => {
   await store.upsertListings(rows);
 });
 
-test("signup: language → 8 steps with progress → summary → first results + bottom keyboard", async () => {
-  const id = nextUid();
-  await send(env, net, id, "/start");
+test("signup: lang → visa 1/2 (privacy+scam note, implicit consent) → loc/prov/district → radius 2/2 → results (transcript)", async () => {
+  const id = nextUid(), log = [];
+  const head = () => { const m = lastText(net).match(/Step \d\/\d|Check your profile|Done! Here are jobs/); return m ? m[0] : lastText(net).split("\n")[0].slice(0, 40); };
+  const step = async (label, fn) => { await fn(); const u = await store.user(id); log.push(`${label.padEnd(22)} → step=${String(u?.step).padEnd(9)} | ${head()}`); return u; };
+  await step("/start", () => send(env, net, id, "/start"));
   assert.ok(lastButtons(net).includes("s:lang:uz") && lastButtons(net).includes("s:lang:uz_cyrl"));
-  await tap(env, net, id, "s:lang:en");
-  assert.match(lastText(net), /Step 1\/8/); assert.match(lastText(net), /🔒/); assert.match(lastText(net), /\/delete/); assert.match(lastText(net), /🚨/);
-  await tap(env, net, id, "s:consent:yes");
-  assert.match(lastText(net), /Step 2\/8/);
-  await send(env, net, id, "12");
-  assert.match(lastText(net), /16 to 80/);
-  await send(env, net, id, "23");
-  assert.match(lastText(net), /Step 3\/8/);
-  await tap(env, net, id, "s:gender:skip");
-  await tap(env, net, id, "s:nat:uzbekistan");
-  await tap(env, net, id, "s:langs:t.en");
-  assert.ok(lastButtons(net).includes("s:langs:t.en"));
-  assert.match(JSON.stringify(net.last("editMessageText").params.reply_markup), /✅ 🇬🇧 English/);
-  await tap(env, net, id, "s:langs:done");
-  await tap(env, net, id, "s:korean:2");
-  await tap(env, net, id, "s:edu:bachelor");
-  assert.match(lastText(net), /Step 7\/8/);
+  let u = await step("tap s:lang:en", () => tap(env, net, id, "s:lang:en"));
+  assert.equal(u.step, "visa"); assert.ok(u.consent_at > 0, "implicit consent");
+  const vt = lastText(net);
+  assert.match(vt, /Step 1\/2/); assert.match(vt, /🔒/); assert.match(vt, /\/delete/); assert.match(vt, /🚨/); assert.match(vt, /By continuing you agree/);
+  assert.ok(vt.length < 1024, `caption fits (${vt.length})`);
   assert.ok(!lastButtons(net).includes("s:visa:skip"), "visa is required");
-  await tap(env, net, id, "s:visa:E-9");
-  await tap(env, net, id, "s:exp:done");
-  await tap(env, net, id, "s:loc:pick");
-  await tap(env, net, id, "s:prov:busan");
-  await tap(env, net, id, "s:district:26350");
-  await tap(env, net, id, "s:radius:15");
-  assert.match(lastText(net), /Check your profile/); assert.match(lastText(net), /E-9/);
-  await tap(env, net, id, "s:summary:ok");
-  const u = await store.user(id);
-  assert.equal(u.step, null); assert.equal(u.visa, "E-9"); assert.equal(u.code, "26350"); assert.equal(u.age, 23);
+  assert.ok(!lastButtons(net).some((b) => b.startsWith("s:consent:")));
+  u = await step("tap s:visa:E-9", () => tap(env, net, id, "s:visa:E-9"));
+  assert.equal(u.step, "loc"); assert.match(lastText(net), /Step 2\/2/);
+  u = await step("tap s:loc:pick", () => tap(env, net, id, "s:loc:pick")); assert.equal(u.step, "prov"); assert.match(lastText(net), /Step 2\/2/);
+  u = await step("tap s:prov:busan", () => tap(env, net, id, "s:prov:busan")); assert.equal(u.step, "district");
+  u = await step("tap s:district:26350", () => tap(env, net, id, "s:district:26350")); assert.equal(u.step, "radius"); assert.match(lastText(net), /Step 2\/2/);
+  net.clear();
+  u = await step("tap s:radius:30", () => tap(env, net, id, "s:radius:30"));
+  console.log("FRESH SIGNUP TRANSCRIPT\n" + log.join("\n"));
+  assert.deepEqual(log.map((l) => l.split("step=")[1].split(" ")[0]), ["lang", "visa", "loc", "prov", "district", "radius", "null"]);
+  assert.equal(u.step, null); assert.equal(u.visa, "E-9"); assert.equal(u.code, "26350"); assert.equal(u.radius, 30); assert.equal(u.age, null);
+  const sent = net.calls("sendMessage").map((c) => c.params.text).join("\n");
+  assert.match(sent, /Done! Here are jobs/); assert.match(sent, /🛂 E-9 · 📍/); assert.match(sent, /30 km/);
+  for (const k of ["consent", "age", "gender", "nat", "langs", "korean", "edu", "exp"]) assert.ok(!net.tg.some((c) => JSON.stringify(c.params).includes(`s:${k}:`)), `no ${k} step`);
   assert.ok(net.calls("sendMessage").some((c) => c.params.reply_markup?.keyboard?.flat().length === 6 && c.params.reply_markup.is_persistent));
   assert.match(lastText(net), /<\/b> · \d+/);
+  await tap(env, net, id, "m:profile");
+  assert.match(lastText(net), /Complete your profile/);
+});
+
+test("users stuck on the old consent step move to visa with implicit consent", async () => {
+  for (const how of ["start", "button"]) {
+    const id = nextUid();
+    await send(env, net, id, "/start"); await tap(env, net, id, "s:lang:en");
+    await store.patchUser(id, { step: "consent", consent_at: null });
+    if (how === "start") await send(env, net, id, "/start"); else await tap(env, net, id, "s:consent:yes");
+    const u = await store.user(id); assert.equal(u.step, "visa", how); assert.ok(u.consent_at > 0, how);
+  }
+});
+
+test("profile edit of removed fields returns to profile; langs→korean and edu→major chains kept", async () => {
+  const id = nextUid(); await signup(env, net, id, { extras: false });
+  await tap(env, net, id, "pe"); await tap(env, net, id, "e:age"); await send(env, net, id, "31");
+  assert.equal((await store.user(id)).age, 31); assert.equal((await store.user(id)).step, null); assert.match(lastText(net), /Profile|👤/);
+  await tap(env, net, id, "pe"); await tap(env, net, id, "e:langs"); await tap(env, net, id, "s:langs:t.en"); await tap(env, net, id, "s:langs:done");
+  assert.equal((await store.user(id)).step, "korean"); await tap(env, net, id, "s:korean:4");
+  const u = await store.user(id); assert.equal(u.korean, "4"); assert.equal(u.step, null);
+  await tap(env, net, id, "pe"); await tap(env, net, id, "e:edu"); await tap(env, net, id, "s:edu:bachelor");
+  assert.equal((await store.user(id)).edu, "bachelor"); assert.equal((await store.user(id)).step, null);
+});
+
+test("existing users mid-signup on a removed step are routed to the next valid step", async () => {
+  const id = nextUid();
+  await send(env, net, id, "/start"); await tap(env, net, id, "s:lang:en");
+  await store.patchUser(id, { step: "gender" });
+  await send(env, net, id, "/start");
+  assert.equal((await store.user(id)).step, "visa"); assert.match(lastText(net), /Step 1\/2/);
+  await store.patchUser(id, { step: "exp", visa: "D-2" });
+  await tap(env, net, id, "s:exp:done");   // old button from a removed step
+  assert.equal((await store.user(id)).step, "loc");
+  await store.patchUser(id, { step: "age" });
+  await send(env, net, id, "25");          // typed age on the old step still advances
+  assert.equal((await store.user(id)).step, "loc");
 });
 
 test("stale buttons re-render the current step; cancel during signup erases data", async () => {
   const id = nextUid();
-  await send(env, net, id, "/start"); await tap(env, net, id, "s:lang:en"); await tap(env, net, id, "s:consent:yes");
+  await send(env, net, id, "/start"); await tap(env, net, id, "s:lang:en");
   net.clear();
-  await tap(env, net, id, "s:visa:D-2");
-  await tap(env, net, id, "s:exp:done");
+  await tap(env, net, id, "s:radius:30");
   assert.match(net.last("answerCallbackQuery").params.text, /out of date/);
-  assert.match(lastText(net), /Step 2\/8/);
+  assert.match(lastText(net), /Step 1\/2/);
   await tap(env, net, id, "m:jobs");
-  assert.match(lastText(net), /Step 2\/8/);
-  await tap(env, net, id, "s:cancel:age");
+  assert.match(lastText(net), /Step 1\/2/);
+  await tap(env, net, id, "s:cancel:visa");
   assert.equal(await store.user(id), null);
 });
 

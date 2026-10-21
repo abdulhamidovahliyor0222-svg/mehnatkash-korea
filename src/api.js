@@ -14,6 +14,28 @@ export function expandQuery(q) {
   return [...terms].slice(0, 4);
 }
 import { LOCALES } from "./i18n.js";
+import { catalogApi, catalogOn, featuredBiz, promoOn } from "./catalog.js";
+import { profileApi, profileV2On, photoOn } from "./profile_api.js";
+import { view as fxView, refreshFx } from "./fx.js";
+// Home news slide: best 3 Yonhap stories for foreigners/migrants by keyword score (+ city bonus, mild recency decay). poster = our own topic art (assets/news/*.svg).
+const NEWS_KW = [
+  ["visa", 6, /\b(visas?|immigra\w*|foreign (residents?|nationals?|workers?|students?)|migrants?|E-9|E-7|D-2|D-4|F-4|H-2|employment permit|deport\w*|undocumented|illegal (stay|residents?)|refugees?|naturali[sz]\w*|multicultural)\b/i],
+  ["jobs", 5, /\b(jobs?|employment|unemploy\w*|hiring|labou?r|workers?|workplace|industrial accidents?|minimum wage|wages?|overtime|working hours)\b/i],
+  ["students", 4, /\b(international students?|universit(y|ies)|scholarships?|TOPIK|Korean language|tuition|GKS)\b/i],
+  ["economy", 3, /\b(econom\w*|inflation|prices?|won|exchange rate|interest rates?|BOK|exports?|GDP|rent|housing|consumer)\b/i],
+  ["weather", 2, /\b(weather|typhoon|heavy rain|heat ?wave|cold wave|snow|fine dust|monsoon|earthquake)\b/i],
+  ["safety", 2, /\b(safety|fire|accident|crash|scam|fraud|police|disease|outbreak|vaccin\w*)\b/i],
+];
+const NEWS_NEG = /\b(K-pop|BTS|idol|drama|film|baseball|football|soccer|golf|North Korea'?s? (leader|missile)|BLACKPINK)\b/i;
+export function topNews(rows, city = "", nowSec = Date.now() / 1000) {
+  const cre = city ? new RegExp(`\\b${city}\\b`, "i") : null;
+  return rows.map((r) => { const t = `${r.title} ${r.sum || ""}`; let score = 0, poster = "general", best = 0;
+      for (const [k, w, re] of NEWS_KW) if (re.test(t)) { score += w; if (w > best) { best = w; poster = k; } }
+      if (cre?.test(t)) score += 3; if (NEWS_NEG.test(r.title)) score -= 4;
+      score -= Math.max(0, (nowSec - r.pub) / 86400) * 0.5;
+      return { ...r, score: Math.round(score * 10) / 10, poster }; })
+    .filter((r) => r.score > 0).sort((a, b) => b.score - a.score || b.pub - a.pub).slice(0, 3);
+}
 
 const enc = new TextEncoder();
 const hex = (buf) => [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
@@ -90,8 +112,10 @@ async function appApi(request, env, path, store, tgUser) {
     const u = await store.user(tgUser.id);
     const saved = (await db.prepare("SELECT id, q, label, alerts, ts FROM saved WHERE user_id = ? ORDER BY ts DESC LIMIT 50").bind(tgUser.id).all()).results;
     const fresh = await db.prepare("SELECT kind, COUNT(*) n FROM listings WHERE hidden = 0 AND flag IS NULL AND last_seen > ? GROUP BY kind").bind(Math.floor(Date.now() / 1000) - 7 * 86400).all();
-    return json({ ok: true, admin, counts: Object.fromEntries(fresh.results.map((r) => [r.kind, r.n])), user: { id: tgUser.id, first_name: tgUser.first_name }, profile: u ? { ...pick(u), lat: u.lat, lng: u.lng, place: u.place } : null, complete: profileComplete(u), saved });
+    return json({ ok: true, admin, loc: env.LOC_REFRESH === "true" || (env.LOC_REFRESH === "admin" && admin), carousel: env.HOME_CAROUSEL === "true" || (env.HOME_CAROUSEL === "admin" && admin), catalog: catalogOn(env, admin), grid: env.GRID_MERGE === "true" || (env.GRID_MERGE === "admin" && admin), promo: promoOn(env, admin), profile_v2: profileV2On(env, admin), profile_photo: profileV2On(env, admin) && photoOn(env, admin), hub_count_off: env.HUB_COUNT_OFF === "true" || (env.HUB_COUNT_OFF === "admin" && admin), halal_food: env.HALAL_FOOD === "true" || (env.HALAL_FOOD === "admin" && admin), trim: env.HUBS_TRIM === "true" || (env.HUBS_TRIM === "admin" && admin), support: env.SUPPORT === "true" || (env.SUPPORT === "admin" && admin), counts: Object.fromEntries(fresh.results.map((r) => [r.kind, r.n])), user: { id: tgUser.id, first_name: tgUser.first_name }, profile: u ? { ...pick(u), lat: u.lat, lng: u.lng, place: u.place } : null, complete: profileComplete(u), saved });
   }
+  if (path === "/api/app/profile" || path.startsWith("/api/app/profile/")) return profileApi(request, env, path, store, tgUser, admin);
+  if (path === "/api/app/biz" || path.startsWith("/api/app/biz/")) return catalogApi(request, env, path, store, tgUser, admin);
   if (path === "/api/app/list") {
     const kind = ["job", "intern", "volunteer", "social"].includes(sp.get("kind")) ? sp.get("kind") : "job";
     const q = (sp.get("q") || "").trim().slice(0, 40), prov = (sp.get("prov") || "").slice(0, 20), emp = ["full", "part", "daily"].includes(sp.get("emp")) ? sp.get("emp") : "";
@@ -123,6 +147,38 @@ async function appApi(request, env, path, store, tgUser) {
     const run = await db.prepare("SELECT ts, ok, n FROM source_runs WHERE source = 'news'").first().catch(() => null);
     return json({ ok: true, items: results.map((r) => ({ ...r, sum: r.sum ? JSON.parse(r.sum) : null })), checked: run?.ts || null });
   }
+  // Home carousel (owner 2026-10-21 02:07 KST): rates + local news + admin-managed promotions. HOME_CAROUSEL: "admin" = admin only, "true" = everyone.
+  const carouselOn = env.HOME_CAROUSEL === "true" || (env.HOME_CAROUSEL === "admin" && admin);
+  if (path === "/api/app/home") {
+    if (!carouselOn) return json({ ok: false, error: "forbidden" }, 403);
+    let fx = await store.kvGet("fx:data");
+    if (!fx && admin) { await refreshFx(store, { force: true }).catch(() => null); fx = await store.kvGet("fx:data"); }
+    const city = String(sp.get("city") || "").replace(/[^A-Za-z ]/g, "").slice(0, 20) || "Seoul", day = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+    const promos = ((await store.kvGet("promo:list")) || []).filter((p) => (!p.city || p.city === "all" || p.city === city) && (!p.start || p.start <= day) && (!p.end || p.end >= day))
+      .sort((a, b) => (a.order ?? 0) - (b.order ?? 0)).slice(0, 5);
+    const { results } = await db.prepare("SELECT id, src, topic, title, url, pub, sum FROM news ORDER BY pub DESC LIMIT 60").all().catch(() => ({ results: [] }));
+    const news = topNews(results, city, Date.now() / 1000).map((r) => ({ ...r, sum: r.sum ? JSON.parse(r.sum) : null }));
+    const featured = promoOn(env, admin) ? await featuredBiz(env, admin) : null;
+    return json({ ok: true, city, fx: fxView(fx), promos, news: featured ? [] : news, featured });
+  }
+  if (path === "/api/app/promos") {
+    if (!admin) return json({ ok: false, error: "forbidden" }, 403);
+    let list = (await store.kvGet("promo:list")) || [];
+    if (request.method === "POST") {
+      const b = await request.json().catch(() => ({}));
+      if (b.del) list = list.filter((p) => p.id !== b.del);
+      else {
+        const s = (v, n) => String(v ?? "").trim().slice(0, n), https = (v) => (/^https:\/\/[^\s"'<>]+$/.test(s(v, 400)) ? s(v, 400) : ""), dt = (v) => (/^\d{4}-\d{2}-\d{2}$/.test(s(v, 10)) ? s(v, 10) : "");
+        const p = { id: /^[a-z0-9]{6,16}$/.test(b.id || "") ? b.id : Math.random().toString(36).slice(2, 10), title: s(b.title, 120), img: https(b.img), link: https(b.link) || (/^https:\/\/t\.me\//.test(b.link || "") ? s(b.link, 200) : ""),
+          city: s(b.city, 20) || "all", start: dt(b.start), end: dt(b.end), order: Math.max(-99, Math.min(999, parseInt(b.order) || 0)) };
+        if (!p.title) return json({ ok: false, error: "title" }, 400);
+        if (list.length >= 50 && !list.some((x) => x.id === p.id)) return json({ ok: false, error: "limit" }, 429);
+        list = [...list.filter((x) => x.id !== p.id), p].sort((a, b2) => a.order - b2.order);
+      }
+      await store.kvSet("promo:list", list);
+    }
+    return json({ ok: true, items: list });
+  }
   if (path === "/api/app/admin") {
     if (!admin) return json({ ok: false, error: "forbidden" }, 403);
     const t = Math.floor(Date.now() / 1000), one = (s, ...b) => db.prepare(s).bind(...b).first();
@@ -133,7 +189,7 @@ async function appApi(request, env, path, store, tgUser) {
       db.prepare("SELECT source, task, ts, ok, n, error FROM source_runs ORDER BY ts DESC LIMIT 40").all(),
       one("SELECT COALESCE(SUM(n),0) n FROM counters WHERE key LIKE 'halal%'"),
     ]);
-    const flags = Object.fromEntries(["MINIAPP_PUBLIC", "BUTTON_STYLE_ENABLED", "CUSTOM_EMOJI_ENABLED", "PAYMENTS_ENABLED", "CHANNEL_DIGEST_ENABLED"].map((k) => [k, env[k] ?? null]));
+    const flags = Object.fromEntries(["MINIAPP_PUBLIC", "HOME_CAROUSEL", "LOC_REFRESH", "CATALOG", "GRID_MERGE", "PROMO_SLIDE", "SUPPORT", "HUBS_TRIM", "HALAL_FOOD", "HUB_COUNT_OFF", "PROFILE_V2", "PROFILE_PHOTO", "BUTTON_STYLE_ENABLED", "CUSTOM_EMOJI_ENABLED", "PAYMENTS_ENABLED", "CHANNEL_DIGEST_ENABLED"].map((k) => [k, env[k] ?? null]));
     return json({ ok: true, now: t, stats: { users: users.n, dau: dau.n, wau: wau.n, saved: saved.n, halal_views: hv.n || null }, kinds: kinds.results,
       runs: runs.results.map((r) => ({ ...r, error: r.error ? String(r.error).slice(0, 80) : null })), flags, channel: env.CHANNEL_ID ? String(env.CHANNEL_ID).replace(/^-100/, "") : null });
   }

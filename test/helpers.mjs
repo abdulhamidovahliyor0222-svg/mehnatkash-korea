@@ -94,23 +94,16 @@ export function lastButtons(net) {
 export function lastText(net) { const c = [...net.tg].reverse().find((x) => x.params.text && x.method !== "answerCallbackQuery"); return c?.params.text || ""; }
 
 /** Complete signup quickly for a user id. */
-export async function signup(env, net, id, { visa = "D-2", edu = "student", prov = "busan", district = "26350", lang = "en" } = {}) {
+export async function signup(env, net, id, { visa = "D-2", edu = "student", prov = "busan", district = "26350", lang = "en", extras = true } = {}) {
+  // Short front flow (2026-10-21): lang → visa (implicit consent) → loc/prov/district → radius → results.
   await send(env, net, id, "/start");
   await tap(env, net, id, `s:lang:${lang}`);
-  await tap(env, net, id, "s:consent:yes");
-  await send(env, net, id, "23");
-  await tap(env, net, id, "s:gender:male");
-  await tap(env, net, id, "s:nat:uzbekistan");
-  await tap(env, net, id, "s:langs:t.en"); await tap(env, net, id, "s:langs:t.uz"); await tap(env, net, id, "s:langs:done");
-  await tap(env, net, id, "s:korean:3");
-  await tap(env, net, id, `s:edu:${edu}`);
-  if (edu === "student" || edu === "prospective") await send(env, net, id, "Global Business");
-  if (edu === "student") await tap(env, net, id, "s:year:2");
   await tap(env, net, id, `s:visa:${visa}`);
-  await tap(env, net, id, "s:exp:done");
   await tap(env, net, id, "s:loc:pick");
   await tap(env, net, id, `s:prov:${prov}`);
   await tap(env, net, id, `s:district:${district}`);
-  await tap(env, net, id, "s:radius:15");
-  await tap(env, net, id, "s:summary:ok");
+  await tap(env, net, id, "s:radius:30");
+  // profile-only fields (now edited from the profile): keep older tests' assumptions
+  if (extras) await new Store(env.DB).patchUser(id, { age: 23, gender: "male", nationality: "uzbekistan", langs: ["en", "uz"], korean: "3", edu,
+    ...(edu === "student" || edu === "prospective" ? { major: "Global Business" } : {}), ...(edu === "student" ? { study_year: 2 } : {}) });
 }

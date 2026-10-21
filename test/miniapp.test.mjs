@@ -1,3 +1,7 @@
+import crypto from "node:crypto";
+const sign = (tok, id, age = 0) => { const p = { auth_date: String(Math.floor(Date.now() / 1000) - age), user: JSON.stringify({ id }) };
+  const dcs = Object.keys(p).sort().map((k) => `${k}=${p[k]}`).join("\n"); const sec = crypto.createHmac("sha256", "WebAppData").update(tok).digest();
+  return new URLSearchParams({ ...p, hash: crypto.createHmac("sha256", sec).update(dcs).digest("hex") }).toString(); };
 import test from "node:test";
 import assert from "node:assert/strict";
 import worker from "../src/index.js";
@@ -24,7 +28,12 @@ test("mini app: worker serves /app/halal/ and places.json without D1", async () 
   let r = await worker.fetch(new Request("https://x/app/halal/?lang=uz"), env, { waitUntil() {} });
   assert.equal(r.status, 200); assert.match(r.headers.get("content-type"), /text\/html/);
   r = await worker.fetch(new Request("https://x/app/halal/places.json"), env, { waitUntil() {} });
-  assert.equal(r.status, 200); assert.ok((await r.json()).places.length > 0);
+  assert.equal(r.status, 401, "no initData → 401");
+  const e2 = { ...env, BOT_TOKEN: "t", ADMIN_ID: "100000000", MINIAPP_PUBLIC: "false" }, get = (id, e = e2) => worker.fetch(new Request("https://x/app/halal/places.json", { headers: { "x-telegram-init-data": sign("t", id) } }), e, { waitUntil() {} });
+  r = await worker.fetch(new Request("https://x/app/halal/places.json", { headers: { "x-telegram-init-data": sign("bad", 100000000) } }), e2, { waitUntil() {} }); assert.equal(r.status, 401, "forged initData → 401");
+  r = await get(12345); assert.equal(r.status, 403, "non-admin while private");
+  r = await get(100000000); assert.equal(r.status, 200); assert.ok((await r.json()).places.length > 0); assert.match(r.headers.get("cache-control"), /no-store/);
+  r = await get(12345, { ...e2, MINIAPP_PUBLIC: "true" }); assert.equal(r.status, 200, "any valid user once public");
 });
 test("mini app button only for admin until MINIAPP_PUBLIC; about screen in 4 languages", () => {
   assert.equal(miniAppOn({ env: { ADMIN_ID: "100000000" }, u: { id: 1 } }), false);

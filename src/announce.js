@@ -2,17 +2,20 @@
 // A real broadcast needs /announce_confirm <id> <code> (code shown in the preview, valid 24 h) and runs from cron in
 // small batches (≤20 sends per 5-min tick, 50 ms apart ≪ Telegram 25 msg/s), one kv write per tick, 403-blocked users skipped.
 import voice from "../announcements/voice/captions.json" with { type: "json" };
+import launch from "../announcements/2026-10-20-launch/captions.json" with { type: "json" };
 import { LOCALES } from "./i18n.js";
 import { TgError } from "./telegram.js";
 
-export const ANNOUNCEMENTS = { voice };
+export const ANNOUNCEMENTS = { voice, launch };
 export const BATCH = 20;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 function payload(env, a, lang, chatId, imageId) {
-  const L = a.caption[lang] ? lang : "en";
-  return { chat_id: chatId, photo: imageId || `${env.PUBLIC_URL}/${a.image}`, caption: a.caption[L], parse_mode: "HTML",
-    reply_markup: { inline_keyboard: [[{ text: a.button[L] || a.button.en, url: `https://t.me/${env.BOT_USERNAME}?start=${a.deeplink}` }]] } };
+  const L = a.caption[lang] ? lang : a.caption.uz ? "uz" : "en";   // saved language, fallback uz
+  const b = a.webapp ? { text: a.button[L] || a.button.uz, web_app: { url: `${env.PUBLIC_URL}${a.webapp}?lang=${L === "uz_cyrl" ? "uz" : L}` } }
+    : { text: a.button[L] || a.button.en, url: `https://t.me/${env.BOT_USERNAME}?start=${a.deeplink}` };
+  const img = a.image.replace("{lang}", (a.image_langs || []).includes(L) ? L : "uz");
+  return { chat_id: chatId, photo: (a.image.includes("{lang}") ? null : imageId) || `${env.PUBLIC_URL}/${img}`, caption: a.caption[L], parse_mode: "HTML", reply_markup: { inline_keyboard: [[b]] } };
 }
 
 /** Admin-only preview: one post per supported language to the admin chat. Returns the confirm code. */
@@ -21,7 +24,7 @@ export async function preview(ctx, id, photoFileId = null) {
   if (!a) return null;
   if (photoFileId) await ctx.store.kvSet(`ann:${id}:img`, photoFileId);
   const img = photoFileId || (await ctx.store.kvGet(`ann:${id}:img`));
-  for (const L of LOCALES) {
+  for (const L of [...LOCALES, ...Object.keys(a.caption).filter((k) => !LOCALES.includes(k))]) {
     await ctx.tg.safe("sendMessage", { chat_id: ctx.chatId, text: `👁 PREVIEW · ${id} · ${L}` });
     const p = payload(ctx.env, a, L, ctx.chatId, img);
     const r = await ctx.tg.safe("sendPhoto", p);
@@ -85,3 +88,15 @@ export async function resume(store, id) {
   const job = { id, cursor: cur, sent: 0, failed: 0, blocked: 0, img: await store.kvGet(`ann:${id}:img`), started: Date.now(), resumed: true };
   await store.kvSet("ann:job", job); return { ok: true, job };
 }
+
+/** Dry run: who would get announcement `id` (same filter as broadcastTick), per saved language and caption language. Sends nothing. */
+export async function dryRun(store, id) {
+  const a = ANNOUNCEMENTS[id]; if (!a) return null;
+  const rows = (await store.db.prepare("SELECT id, lang FROM users WHERE banned = 0 AND step IS NULL").all()).results || [];
+  const blocked = new Set((await store.kvGet("tg:blocked")) || []);
+  const byLang = {}, byCaption = {}; let skipped = 0;
+  for (const u of rows) { if (blocked.has(u.id)) { skipped++; continue; } const l = u.lang || "?"; byLang[l] = (byLang[l] || 0) + 1;
+    const c = a.caption[u.lang] ? u.lang : a.caption.uz ? "uz" : "en"; byCaption[c] = (byCaption[c] || 0) + 1; }
+  return { total: rows.length - skipped, blocked: skipped, byLang, byCaption, captionLen: Object.fromEntries(Object.entries(a.caption).map(([k, v]) => [k, [...v.replace(/<[^>]+>/g, "")].length])) };
+}
+export const payloadFor = (env, id, lang, chatId, img) => payload(env, ANNOUNCEMENTS[id], lang, chatId, img);
