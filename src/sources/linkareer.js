@@ -127,12 +127,13 @@ export async function fetchLinkareer(list, page, { fetchImpl, known = async () =
   const items = parseLinkareerList(await getText(LINKAREER_LISTS[list](page), { fetchImpl, maxBytes: 2_000_000 }));
   const have = await known(items.map((i) => i.id));
   await touch(items.filter((i) => have.has(i.id)).map((i) => `linkareer:${i.id}`));
-  const todo = items.filter((i) => !have.has(i.id) && !(i.close && +i.close < Date.now())).slice(0, DETAILS_PER_TICK);
+  const at = now ?? Date.now();   // `now` is injectable so a frozen fixture can be evaluated at its capture date
+  const todo = items.filter((i) => !have.has(i.id) && !(i.close && +i.close < at)).slice(0, DETAILS_PER_TICK);
   const rows = [];
   for (const it of todo) {
     try {
       const html = await getText(`${BASE}/activity/${it.id}`, { fetchImpl, maxBytes: 2_000_000 });
-      const r = parseLinkareerDetail(html, it.id, { now: now ?? Date.now() });
+      const r = parseLinkareerDetail(html, it.id, { now: at });
       if (r) rows.push(r);
     } catch (e) { console.warn(JSON.stringify({ event: "linkareer_detail_failed", id: it.id, error: String(e?.message || e).slice(0, 80) })); }
     if (sleepMs) await new Promise((r) => setTimeout(r, sleepMs));

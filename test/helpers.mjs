@@ -21,7 +21,7 @@ export async function disposePlatform() { if (proxy) { await proxy.dispose(); pr
 export async function resetDb(db) {
   Store.resetForTests(); resetHeaderCache(); clearSearchCache();
   await new Store(db).init();
-  for (const tbl of ["users", "listings", "reports", "kv", "updates", "counters", "reminders", "entitlements", "payments", "waitlist", "bookings", "relay", "source_runs", "saved", "callback_listing_refs"])
+  for (const tbl of ["users", "listings", "reports", "kv", "updates", "counters", "reminders", "entitlements", "payments", "waitlist", "bookings", "relay", "source_runs", "saved", "callback_listing_refs", "avatars", "biz", "biz_x", "news"])
     await db.prepare(`DELETE FROM ${tbl}`).run();
 }
 
@@ -62,7 +62,7 @@ export function fakeNet() {
 
 export async function makeEnv(over = {}) {
   const { env } = await platform();
-  return { DB: env.DB, AI: fakeAI(), BOT_TOKEN: "123:TEST", WEBHOOK_SECRET: SECRET, ADMIN_ID: String(ADMIN), BOT_USERNAME: "mehnatkash_korea_bot",
+  return { DB: env.DB, AI: fakeAI(), BOT_TOKEN: "123:TEST", WEBHOOK_SECRET: SECRET, ADMIN_SECRET: "test-admin-secret", ADMIN_ID: String(ADMIN), BOT_USERNAME: "mehnatkash_korea_bot",
     PAYMENTS_ENABLED: "false", CHANNEL_DIGEST_ENABLED: "false", CHANNEL_ID: "-1003928489475", ...over };
 }
 

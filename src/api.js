@@ -4,8 +4,9 @@ import { toggle as toggleReminder } from "./reminders.js";
 // (HMAC-SHA256 with key = HMAC("WebAppData", bot_token)); initDataUnsafe is never trusted.
 import { Store } from "./store.js";
 import { searchListings, parseQuery, profileComplete, isStudent, scholarships } from "./core/search.js";
-import { VISAS } from "./config.js";
+import { VISAS, RADIUS_CHOICES } from "./config.js";
 import { restrictedForStudent, isStudentVisa } from "./core/restrict.js";
+import { visaFits } from "./core/match.js";
 import { JOB_SYN, fold } from "./core/textsearch.js";
 /** uz (Latin/Cyrillic) / ru / en words → Korean post terms (≤4 LIKE terms). */
 export function expandQuery(q) {
@@ -61,7 +62,18 @@ export async function validateInitData(initData, botToken, maxAge = 86400, nowSe
   try { return JSON.parse(p.get("user") || "null"); } catch { return null; }
 }
 
-const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
+const json = (data, status = 200, headers = {}) => new Response(JSON.stringify(data), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", ...headers } });
+// F-02: request caps for /api/app/*, counted in the existing D1 `counters` table (Store.hit). Two counter rows written
+// per request; the daily cap also bounds D1 rows_written for this surface on the free plan. Env knobs: APP_RATE_LIMIT /
+// APP_RATE_DAY (used by tests and by the operator during an incident). 429 carries retry-after.
+export const APP_RATE = { perMin: 60, day: 20000 };
+export const appRate = (env = {}) => ({ perMin: Math.max(1, +env.APP_RATE_LIMIT || APP_RATE.perMin), day: Math.max(1, +env.APP_RATE_DAY || APP_RATE.day) });
+/** 0 = allowed, else seconds to wait. Admin traffic counts too: the limits are far above normal use. */
+export async function rateLimit(store, uid, env) {
+  const lim = appRate(env);
+  if ((await store.hit("rl:app:day", 86400)) > lim.day) return 60;
+  return (await store.hit(`rl:app:u:${uid}`, 60)) > lim.perMin ? 60 : 0;
+}
 const PUBLIC_FIELDS = ["lang", "age", "gender", "nationality", "langs", "korean", "study_year", "weekend_only", "uni", "edu", "major", "visa", "prov", "code", "radius", "prefs", "alerts"];
 const pick = (u) => Object.fromEntries(PUBLIC_FIELDS.map((k) => [k, u?.[k] ?? null]));
 
@@ -69,7 +81,11 @@ export async function handleApi(request, env, path) {
   const tgUser = await validateInitData(request.headers.get("x-telegram-init-data") || "", env.BOT_TOKEN);
   if (!tgUser?.id) return json({ ok: false, error: "unauthorized" }, 401);
   const store = await new Store(env.DB).init();
-  if (path.startsWith("/api/app/")) return appApi(request, env, path, store, tgUser);
+  if (path.startsWith("/api/app/")) {
+    const wait = await rateLimit(store, tgUser.id, env);
+    if (wait) return json({ ok: false, error: "rate_limited", retry_after: wait }, 429, { "retry-after": String(wait) });
+    return appApi(request, env, path, store, tgUser);
+  }
   let u = await store.user(tgUser.id);
   if (path === "/api/profile") {
     if (request.method === "GET") return json({ ok: true, profile: u ? pick(u) : null, complete: profileComplete(u) });
@@ -81,7 +97,7 @@ export async function handleApi(request, env, path) {
       if (Number.isInteger(body.age) && body.age >= 16 && body.age <= 80) patch.age = body.age;
       if (["male", "female"].includes(body.gender)) patch.gender = body.gender;
       if (VISAS.includes(body.visa)) patch.visa = body.visa;
-      if ([10, 15, 50].includes(body.radius)) patch.radius = body.radius;
+      if (RADIUS_CHOICES.includes(body.radius)) patch.radius = body.radius;
       if (body.prefs && typeof body.prefs === "object") patch.prefs = { cats: (body.prefs.cats || []).slice(0, 15), emp: (body.prefs.emp || []).slice(0, 5), min_pay: +body.prefs.min_pay || 0 };
       await store.patchUser(tgUser.id, patch);
       return json({ ok: true, profile: pick(await store.user(tgUser.id)) });
@@ -122,12 +138,16 @@ async function appApi(request, env, path, store, tgUser) {
     const visa = /^[A-Z]-\d{1,2}$/.test(sp.get("visa") || "") ? sp.get("visa") : "", byDl = sp.get("sort") === "deadline";
     const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
     const off = Math.min(600, Math.max(0, +sp.get("offset") || 0)), like = `%${q}%`, ex = expandQuery(q);
+    const limit = isStudentVisa(visa) ? 60 : 30;
     const { results } = await db.prepare(`SELECT ${LIST_COLS} FROM listings WHERE kind = ?1 AND hidden = 0 AND flag IS NULL AND last_seen > ?2
-      AND (?3 = '' OR title LIKE ?4 OR company LIKE ?4 OR place LIKE ?4 OR title LIKE ?11 OR title LIKE ?12 OR title LIKE ?13) AND (?5 = '' OR prov = ?5) AND (?6 = '' OR emp = ?6)
-      AND (?8 = ?8) AND (?9 = 0 OR deadline >= ?10)
-      ORDER BY ${byDl ? "deadline ASC" : "first_seen DESC"} LIMIT ${isStudentVisa(visa) ? 60 : 30} OFFSET ?7`).bind(kind, Math.floor(Date.now() / 1000) - 7 * 86400, q, like, prov, emp, off, visa, byDl ? 1 : 0, today, ...[1, 2, 3].map((i) => (ex[i] ? `%${ex[i]}%` : "\u0000"))).all();
-    const items = isStudentVisa(visa) ? results.filter((l) => !restrictedForStudent(l)).slice(0, 30) : results;
-    return json({ ok: true, kind, offset: off, next: off + results.length, more: results.length >= 30, student_filter: isStudentVisa(visa), items });
+      AND (?3 = '' OR title LIKE ?4 OR company LIKE ?4 OR place LIKE ?4 OR title LIKE ?10 OR title LIKE ?11 OR title LIKE ?12) AND (?5 = '' OR prov = ?5) AND (?6 = '' OR emp = ?6)
+      AND (?8 = 0 OR deadline >= ?9)
+      ORDER BY ${byDl ? "deadline ASC" : "first_seen DESC"} LIMIT ${limit} OFFSET ?7`).bind(kind, Math.floor(Date.now() / 1000) - 7 * 86400, q, like, prov, emp, off, byDl ? 1 : 0, today, ...[1, 2, 3].map((i) => (ex[i] ? `%${ex[i]}%` : "\u0000"))).all();
+    // F-04: `visa` used to be bound and compared to itself (no-op). Now the VISA_RULES actually filter, using the same
+    // hard rules the bot applies: a visa that cannot legally take a sector never sees those posts.
+    const fits = visa ? results.filter((l) => visaFits(l, visa)) : results;
+    const items = isStudentVisa(visa) ? fits.filter((l) => !restrictedForStudent(l)).slice(0, 30) : fits.slice(0, 30);
+    return json({ ok: true, kind, offset: off, next: off + results.length, more: results.length >= limit, student_filter: isStudentVisa(visa), items });
   }
   if (path === "/api/app/remind") {   // Students hub: opt-in deadline reminders via the existing reminders table + 08:00 KST cron
     const items = async () => (await db.prepare("SELECT DISTINCT item FROM reminders WHERE user_id = ? AND item LIKE 'stu:%' AND sent = 0").bind(tgUser.id).all()).results.map((r) => r.item.slice(4));

@@ -310,13 +310,16 @@ test("inline mode returns shareable articles", async () => {
   assert.ok(a.results.length > 0 && a.results[0].type === "article");
 });
 
-test("webhook rejects a wrong secret; /health is public; deep health needs the secret", async () => {
+test("webhook rejects a wrong secret; /health is public; deep health needs ADMIN_SECRET", async () => {
   const ctx = { waitUntil() {} };
   const r = await worker.fetch(new Request("https://x/telegram", { method: "POST", body: "{}", headers: { "x-telegram-bot-api-secret-token": "nope" } }), env, ctx);
   assert.equal(r.status, 403);
   const h = await (await worker.fetch(new Request("https://x/health"), env, ctx)).json();
   assert.equal(h.ok, true); assert.equal(h.stats, undefined);
-  const d = await (await worker.fetch(new Request("https://x/health", { headers: { "x-admin-secret": env.WEBHOOK_SECRET } }), env, ctx)).json();
+  // F-01: WEBHOOK_SECRET is no longer the admin key (it travels on every Telegram delivery).
+  const old = await (await worker.fetch(new Request("https://x/health", { headers: { "x-admin-secret": env.WEBHOOK_SECRET } }), env, ctx)).json();
+  assert.equal(old.stats, undefined, "webhook secret does not unlock the deep payload");
+  const d = await (await worker.fetch(new Request("https://x/health", { headers: { "x-admin-secret": env.ADMIN_SECRET } }), env, ctx)).json();
   assert.ok(d.stats && d.keyed.saramin === "needs_key");
 });
 

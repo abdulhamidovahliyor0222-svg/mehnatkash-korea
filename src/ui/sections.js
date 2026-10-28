@@ -467,7 +467,8 @@ export function makeSections() {
 }
 
 // ------------------------------------------------------------------ search reach (radius → 2× → province → neighbours)
-export const RADIUS_CHOICES = [10, 30, 50];
+import { RADIUS_CHOICES } from "../config.js";   // F-03: one vocabulary for bot, API and Mini App
+export { RADIUS_CHOICES };
 const REACH_TARGET = 9, WIDE_KM = 150;
 /** One normal search; if it has < 9 results, ONE wide (150 km) search, then pick the smallest step that reaches 9. ≤ 2 rank passes. */
 export async function searchReach(store, u, q) {

@@ -1,5 +1,6 @@
 # Mehnatkash Korea — public Telegram bot (Cloudflare Workers free plan). Separate from allen-telegram-edge.
-# Secrets (never in this file): BOT_TOKEN, WEBHOOK_SECRET; optional WORK24_API_KEY, SARAMIN_API_KEY, DATA_GO_KR_KEY, AI_API_KEY.
+# Secrets (never in this file): BOT_TOKEN, WEBHOOK_SECRET (Telegram webhook only), ADMIN_SECRET (x-admin-secret; admin
+# endpoints deny when it is unset); optional WORK24_API_KEY, SARAMIN_API_KEY, DATA_GO_KR_KEY, AI_API_KEY.
 name = "mehnatkash-korea"
 main = "src/index.js"
 compatibility_date = "2026-04-20"

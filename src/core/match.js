@@ -28,6 +28,31 @@ export function weeklyHours(shift) {
   return { hours: days ? Math.round(h * days) : null, perDay: Math.round(h * 10) / 10, days, weekend };
 }
 
+/** F-04: the hard (legal) part of the visa rules, without scoring. Mirrors the visa block of evaluate() and adds the
+ *  VISA_RULES fields evaluate never enforced (allowCats, needForeigner). true = this visa may take this post. */
+export function visaFits(l, visa) {
+  const v = visa || "Other", rule = VISA_RULES[v] || {};
+  const work = l.kind === "job" || l.kind === "intern";
+  if (!work) return true;
+  if (excludesForeigners(l)) return false;
+  if (l.visa_only && !F_VISAS.includes(v)) return false;
+  const listed = J(l.visas);
+  if ((v === "D-2" || v === "D-4") && restrictedForStudent(l)) return false;
+  const listedOther = listed.length && !l.sponsor && v !== "Other" && !listed.includes(v);
+  const tier = tierOf(l);
+  if (tier === "A") {
+    if (listedOther) return false;
+    const req = `${l.title || ""} ${l.visa_line || ""}`.match(/\b(E-?7(?:-\d)?|F-?2|F-?5|F-?6)\b/gi);
+    if (req && !F_VISAS.includes(v) && v !== "E-7" && !(v === "D-10" && l.sponsor) && !listed.includes(v)) return false;
+  }
+  if (tier !== "B") {
+    if (rule.emp && l.emp && !rule.emp.includes(l.emp) && l.kind !== "intern") return false;
+    if (rule.allowCats && l.cat && !rule.allowCats.includes(l.cat)) return false;
+    if (rule.needForeigner && l.foreigner === 0 && !listed.includes(v)) return false;
+  }
+  return true;
+}
+
 /**
  * Score one listing for one user. Returns null if it must be hidden, else { score, why[], warn[], km }.
  * `why`/`warn` are i18n keys with params, rendered by the UI layer.

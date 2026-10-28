@@ -13,7 +13,28 @@ export const VERSION = "1.0.0";
 const json = (d, s = 200) => new Response(JSON.stringify(d, null, 1), { status: s, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
 
 function safeEq(a, b) { a = String(a || ""); b = String(b || ""); if (!a || a.length !== b.length) return false; let r = 0; for (let i = 0; i < a.length; i++) r |= a.charCodeAt(i) ^ b.charCodeAt(i); return r === 0; }
-const adminOk = (req, env) => safeEq(req.headers.get("x-admin-secret"), env.WEBHOOK_SECRET);
+// F-01 (audit 2026-10-28): the admin key is its own secret. WEBHOOK_SECRET now authenticates Telegram deliveries only,
+// so it can be rotated without breaking /admin/*, and a leaked delivery header no longer unlocks admin. Unset = deny.
+const adminOk = (req, env) => !!env.ADMIN_SECRET && safeEq(req.headers.get("x-admin-secret"), env.ADMIN_SECRET);
+// F-08: one CSP for both Mini App shells. Inline <script>/<style> are part of the built bundle, hence 'unsafe-inline' for
+// script/style (there is no 'unsafe-eval'). Images may come from any https host because admin-approved promos carry remote
+// artwork; everything that can execute stays same-origin, telegram.org or the pinned Leaflet CDN. frame-ancestors matters
+// only for Telegram Web, which embeds the Mini App in an iframe.
+export const CSP = [
+  "default-src 'self'",
+  "script-src 'self' 'unsafe-inline' https://telegram.org https://unpkg.com",
+  "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com",
+  "font-src 'self' data: https://fonts.gstatic.com",
+  "img-src 'self' data: blob: https:",
+  "connect-src 'self' https://api.telegram.org",
+  "frame-ancestors 'self' https://web.telegram.org https://*.telegram.org",
+  "base-uri 'self'",
+  "object-src 'none'",
+  "form-action 'self'",
+].join("; ");
+const HTML_HEADERS = { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300", "content-security-policy": CSP,
+  "x-content-type-options": "nosniff", "referrer-policy": "strict-origin-when-cross-origin" };
+const html = (body) => new Response(body, { headers: HTML_HEADERS });
 
 /** Header art for section panels (shown as large link previews). Flat vector, no text. */
 export const HEADERS = {
@@ -56,8 +77,8 @@ export default {
       return json({ ...base, stats, payments_enabled: env.PAYMENTS_ENABLED, digest_enabled: env.CHANNEL_DIGEST_ENABLED, channel: env.CHANNEL_ID, ai: !!env.AI,
         models: { text: env.AI_TEXT_MODEL || TEXT_MODEL, image: IMG_MODEL, edit: EDIT_MODEL }, keyed: keyStatus(env), tasks: collectTasks(env).length, runs, listings: ls });
     }
-    if (path === "/app" || path === "/app/") return new Response(APP_HTML, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300" } });
-    if (path === "/app/halal" || path === "/app/halal/") return new Response(HALAL_APP_HTML, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300" } });
+    if (path === "/app" || path === "/app/") return html(APP_HTML);
+    if (path === "/app/halal" || path === "/app/halal/") return html(HALAL_APP_HTML);
     if (path === "/app/halal/places.json") {   // owner 2026-10-20: map data only for verified Telegram users (admin-only until MINIAPP_PUBLIC)
       const u = await validateInitData(request.headers.get("x-telegram-init-data") || "", env.BOT_TOKEN || "");
       const hdr = { "content-type": "application/json; charset=utf-8", "cache-control": "private, no-store", vary: "x-telegram-init-data" };

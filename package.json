@@ -2,8 +2,9 @@
   "name": "mehnatkash-korea",
   "version": "1.0.0",
   "description": "Mehnatkash Korea — public Telegram bot for foreigners in Korea (Cloudflare Worker + D1)",
-  "scripts": { "test": "node --test test/", "deploy": "./deploy.sh" },
+  "scripts": { "test": "node --test test/*.test.mjs", "test:watch": "node --test --watch test/*.test.mjs", "deploy": "./deploy.sh" },
   "type": "module",
+  "engines": { "node": ">=20" },
   "devDependencies": { "wrangler": "^4.86.0" },
   "private": true
 }

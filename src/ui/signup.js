@@ -1,7 +1,7 @@
 // Signup state machine: language → 3 steps (Step x/3) → first results (with a one-line summary). Visa is required; the other
 // questions can be skipped. Every step has Back/Cancel; stale buttons re-render the current step.
 import { t, LOCALES, LOCALE_LABEL } from "../i18n.js";
-import { VISAS } from "../config.js";
+import { VISAS, RADIUS_CHOICES } from "../config.js";
 import { CATEGORIES } from "../classify.js";
 export const EXP_CATS = CATEGORIES.filter((c) => c.k !== "other");
 import { PROVINCES, province, districtsOf, districtByCode, nearestDistrict } from "../geo.js";
@@ -132,7 +132,7 @@ export async function render(ctx, step) {
       return frame(ctx, step, t(L, "ask_district", { p: placeName(L, p.k) }), kb);
     }
     case "radius": return frame(ctx, step, `${u.prov ? t(L, "loc_saved", { p: placeName(L, u.prov, u.code) }) + "\n\n" : ""}${t(L, "ask_radius")}`,
-      [[10, 30, 50].map((r) => btn(`${r === u.radius ? "✅ " : "📏 "}${t(L, "km", { n: r })}`, k(step, r)))]);
+      [RADIUS_CHOICES.map((r) => btn(`${r === u.radius ? "✅ " : "📏 "}${t(L, "km", { n: r })}`, k(step, r)))]);
     case "summary":
       return panel(ctx, `${t(L, "summary")}\n\n${profileLines(L, u)}`, [[btn(t(L, "confirm"), "s:summary:ok")], [btn(t(L, "edit"), "s:summary:edit"), btn(t(L, "restart"), "s:summary:restart")]], { img: "signup" });
     default: return null;
@@ -225,7 +225,7 @@ export async function onSignupCallback(ctx, step, v) {
       const d = districtByCode(v); if (!d) return stale(ctx);
       return advance(ctx, step, { prov: d.p, code: d.c, lat: d.lat, lng: d.lng, place: d.en });
     }
-    case "radius": return advance(ctx, step, { radius: [10, 30, 50].includes(+v) ? +v : 30 });
+    case "radius": return advance(ctx, step, { radius: RADIUS_CHOICES.includes(+v) ? +v : 30 });
   }
   return stale(ctx);
 }

@@ -1,6 +1,6 @@
 // Mini App Profile v2 (PROFILE_V2 flag, owner 2026-10-21 15:10 KST): read/write the same users fields the bot uses.
 // Auth: caller already validated Telegram initData (tgUser). Every field is validated; unknown keys are ignored.
-import { VISAS } from "./config.js";
+import { VISAS, RADIUS_CHOICES, normRadius } from "./config.js";
 import { PROVINCES, districtsOf, nearestDistrict, province } from "./geo.js";
 import { NATS, LANGS, EDUS, EXP_CATS } from "./ui/signup.js";
 import { t, LOCALES } from "./i18n.js";
@@ -81,7 +81,7 @@ export function validatePatch(body, u) {
   if (has("major") && ["student", "prospective"].includes(edu)) { const m = body.major === null ? null : String(body.major).replace(/[<>]/g, "").trim().slice(0, 80); p.major = m || null; }
   if (has("study_year") && edu === "student") { const y = body.study_year; if (y === null) p.study_year = null; else if (Number.isInteger(+y) && +y >= 0 && +y <= 5) p.study_year = +y; else return bad("study_year"); }
   if (has("exp")) { const keys = EXP_CATS.map((c) => c.k); if (!Array.isArray(body.exp) || body.exp.some((x) => !keys.includes(x))) return bad("exp"); prefs.exp = [...new Set(body.exp)]; p.prefs = prefs; }
-  if (has("radius")) { if (![10, 30, 50].includes(+body.radius)) return bad("radius"); p.radius = +body.radius; }
+  if (has("radius")) { if (!RADIUS_CHOICES.includes(+body.radius)) return bad("radius"); p.radius = +body.radius; }
   if (has("lat") || has("lng")) {
     const lat = +body.lat, lng = +body.lng;
     if (!(lat > 32 && lat < 39.5 && lng > 124 && lng < 132)) return bad("loc");
@@ -116,7 +116,7 @@ export function profileMeta(lang) {
 
 export const outProfile = (u) => ({ visa: u.visa, age: u.age ?? null, gender: u.gender ?? null, nationality: u.nationality ?? null, langs: u.langs || [], korean: u.korean ?? null,
   edu: u.edu ?? null, major: u.major ?? null, study_year: u.study_year ?? null, exp: u.prefs?.exp || [], prov: u.prov ?? null, code: u.code ?? null, place: u.place ?? null,
-  radius: u.radius || 30, alerts: u.alerts ? 1 : 0, dl_rem: !u.prefs?.no_dl, lang: u.lang });
+  radius: normRadius(u.radius), alerts: u.alerts ? 1 : 0, dl_rem: !u.prefs?.no_dl, lang: u.lang });
 
 export async function profileApi(request, env, path, store, tgUser, admin) {
   if (!profileV2On(env, admin)) return json({ ok: false, error: "not_found" }, 404);

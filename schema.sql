@@ -15,7 +15,7 @@ CREATE TABLE IF NOT EXISTS users (
   edu TEXT, major TEXT,              -- none | hs | student | prospective | bachelor | master
   visa TEXT,
   prov TEXT, code TEXT, lat REAL, lng REAL, place TEXT,
-  radius INTEGER NOT NULL DEFAULT 15,
+  radius INTEGER NOT NULL DEFAULT 30,  -- km: 10 | 30 | 50 (RADIUS_CHOICES in src/config.js)
   prefs TEXT NOT NULL DEFAULT '{}',  -- {cats:[], emp:[], min_pay:0}
   alerts INTEGER NOT NULL DEFAULT 0,
   panel_id INTEGER,                  -- message id of the in-place panel

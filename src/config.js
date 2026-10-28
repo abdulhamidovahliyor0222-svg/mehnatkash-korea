@@ -48,6 +48,11 @@ export const VISA_RULES = {
 export const VISAS = ["D-2", "D-4", "D-10", "E-7", "E-9", "H-2", "F-2", "F-4", "F-5", "F-6", "Other"];
 export const F_VISAS = ["F-2", "F-4", "F-5", "F-6"];
 
+/** F-03: one distance vocabulary for the bot, the API and the Mini App. Stored values are normalised on read
+ *  (Store.user → normRadius), so legacy rows such as 15 behave like 30 until the daily prune rewrites them. */
+export const RADIUS_CHOICES = [10, 30, 50];
+export const normRadius = (r) => (RADIUS_CHOICES.includes(+r) ? +r : 30);
+
 export const LIMITS = {
   updates_per_min: 40,           // per user, then silently dropped (abuse protection)
   searches_per_min: 12,

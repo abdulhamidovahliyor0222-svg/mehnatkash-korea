@@ -8,7 +8,7 @@ DB=mehnatkash-korea
 [ -s secrets/webhook_secret ] || { umask 077; python3 -c "import secrets; print(secrets.token_urlsafe(32))" > secrets/webhook_secret; }
 
 echo "1/6 build (schema + geo)"; python3 scripts/build_schema.py
-echo "2/6 tests"; node --test test/ 2>&1 | tail -5
+echo "2/6 tests"; node --test test/*.test.mjs 2>&1 | tail -5   # glob, not the directory (Node 24 resolves test/ as a module)
 
 echo "3/6 D1 database"
 id=$($WR d1 list --json 2>/dev/null | python3 -c "import json,sys; d=[x for x in json.load(sys.stdin) if x.get('name')=='$DB']; print(d[0]['uuid'] if d else '')")

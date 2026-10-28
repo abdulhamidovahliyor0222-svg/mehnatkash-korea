@@ -1,6 +1,7 @@
 // D1 access. Every query is keyed/indexed; nothing scans users. Stateless across isolates (D1 is the state).
 import { SCHEMA } from "./schema.js";
 import { needsRef, refToken } from "./core/jobid.js";
+import { normRadius } from "./config.js";
 
 const knownRefs = new Set();
 // Fair candidate window: each source keeps at most ~half of `limit` (?9) newest rows, so one frequently re-seen source
@@ -26,12 +27,12 @@ export class Store {
   // ------------------------------------------------------------ users
   async user(id) {
     const r = await this.db.prepare("SELECT * FROM users WHERE id = ?").bind(id).first();
-    return r ? { ...r, langs: J(r.langs, []), prefs: J(r.prefs, {}) } : null;
+    return r ? { ...r, radius: normRadius(r.radius), langs: J(r.langs, []), prefs: J(r.prefs, {}) } : null;
   }
   async createUser(id, lang) {
     const t = now();
     await this.db.prepare("INSERT OR IGNORE INTO users (id, lang, step, radius, created_at, updated_at, seen_at) VALUES (?, ?, 'lang', 30, ?, ?, ?)")
-      .bind(id, lang, t, t, t).run();
+      .bind(id, lang, t, t, t).run();   // radius default comes from schema.sql (30 km, one of RADIUS_CHOICES)
     return this.user(id);
   }
   async patchUser(id, patch) {
@@ -41,7 +42,9 @@ export class Store {
     await this.db.prepare(`UPDATE users SET ${cols.map((c) => `${c} = ?`).join(", ")}, updated_at = ? WHERE id = ?`)
       .bind(...vals, now(), id).run();
   }
-  /** /delete: erase everything personal. Payment records keep only charge id/amount (needed for refunds). */
+  /** /delete: erase everything personal. Payment records keep only charge id/amount (needed for refunds, and they hold
+   *  no profile data). F-05 (audit 2026-10-28): entitlements, business listings (+ their logo/links row), incoming referral
+   *  links and the saved-search alerts used to survive deletion; all of them now go with the user. */
   async deleteUser(id) {
     await this.db.batch([
       this.db.prepare("DELETE FROM users WHERE id = ?").bind(id),
@@ -52,6 +55,10 @@ export class Store {
       this.db.prepare("DELETE FROM relay WHERE user_id = ?").bind(id),
       this.db.prepare("DELETE FROM reports WHERE user_id = ?").bind(id),
       this.db.prepare("DELETE FROM saved WHERE user_id = ?").bind(id),
+      this.db.prepare("DELETE FROM entitlements WHERE user_id = ?").bind(id),
+      this.db.prepare("DELETE FROM biz_x WHERE id IN (SELECT id FROM biz WHERE user_id = ?)").bind(id),   // before biz: subquery
+      this.db.prepare("DELETE FROM biz WHERE user_id = ?").bind(id),
+      this.db.prepare("UPDATE users SET ref = NULL WHERE ref = ?").bind(id),   // other users' referral links to this id
       this.db.prepare("DELETE FROM kv WHERE key LIKE ?").bind(`u:${id}:%`),
       this.db.prepare("DELETE FROM counters WHERE key LIKE ?").bind(`%:${id}`),
     ]);
@@ -275,6 +282,7 @@ export class Store {
       this.db.prepare("DELETE FROM reminders WHERE sent = 1"),
       this.db.prepare("DELETE FROM relay WHERE ts < ?").bind(t - 30 * 86400),
       this.db.prepare("DELETE FROM kv WHERE key LIKE 'u:%:res:%' AND updated_at < ?").bind(t - 86400),
+      this.db.prepare("UPDATE users SET radius = 30 WHERE radius NOT IN (10, 30, 50)"),   // F-03: one vocabulary
     ]);
   }
 }

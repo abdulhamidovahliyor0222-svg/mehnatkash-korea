@@ -254,7 +254,8 @@ test("Linkareer fetch: known ids are only touched, unknown ones get a detail fet
   const fetched = [];
   const fetchImpl = async (url) => { fetched.push(String(url)); return new Response(pages[url] || detail.replaceAll('"Activity:358010"', `"Activity:${String(url).split("/").pop()}"`)); };
   const touched = [];
-  const r = await fetchLinkareer("intern", 1, { fetchImpl, sleepMs: 0, known: async (ids) => new Set(ids.slice(0, 10)), touch: async (ids) => touched.push(...ids) });
+  // Pinned to the fixture capture date: the list carries real deadlines, so "now" must not drift past them.
+  const r = await fetchLinkareer("intern", 1, { fetchImpl, sleepMs: 0, now: Date.parse("2026-10-20T00:00:00Z"), known: async (ids) => new Set(ids.slice(0, 10)), touch: async (ids) => touched.push(...ids) });
   assert.equal(r.listed, 24); assert.equal(r.known, 10); assert.equal(touched.length, 10); assert.ok(touched[0].startsWith("linkareer:"));
   assert.equal(r.fetched, 8); assert.equal(fetched.length, 9);
   assert.ok(collectTasks({}).some((x) => x[0] === "linkareer") && LINKAREER_TASKS.length >= 8);
