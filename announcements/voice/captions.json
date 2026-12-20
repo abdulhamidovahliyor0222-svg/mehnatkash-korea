@@ -1,0 +1,18 @@
+{
+  "id": "voice",
+  "deeplink": "voice",
+  "image": "assets-dyn/home.jpg",
+  "button": {
+    "uz": "🎤 Sinab koʻrish",
+    "uz_cyrl": "🎤 Синаб кўриш",
+    "en": "🎤 Try it now",
+    "ru": "🎤 Попробовать"
+  },
+  "caption": {
+    "en": "🎤 <b>Stop typing. Just say it.</b>\nFind jobs in Korea with your voice.\n\n• <b>Hands-free:</b> hold the mic and say “cafe job in Busan”\n• <b>Your language:</b> Uzbek, Russian or English\n• <b>Free:</b> 5 voice searches every day, up to 1 minute each\n\n👉 Tap <b>Try it now</b> and send your first voice message!",
+    "uz": "🎤 <b>Yozmang. Shunchaki ayting.</b>\nKoreyada ishni ovozingiz bilan toping.\n\n• <b>Qulay:</b> mikrofonni bosib “Busanda kafe ishi” deng\n• <b>Oʻz tilingizda:</b> oʻzbek, rus yoki ingliz tilida\n• <b>Bepul:</b> har kuni 5 ta ovozli qidiruv, har biri 1 daqiqagacha\n\n👉 <b>Sinab koʻrish</b> tugmasini bosing va birinchi ovozli xabaringizni yuboring!",
+    "uz_cyrl": "🎤 <b>Ёзманг. Шунчаки айтинг.</b>\nКореяда ишни овозингиз билан топинг.\n\n• <b>Қулай:</b> микрофонни босиб “Бусанда кафе иши” денг\n• <b>Ўз тилингизда:</b> ўзбек, рус ёки инглиз тилида\n• <b>Бепул:</b> ҳар куни 5 та овозли қидирув, ҳар бири 1 дақиқагача\n\n👉 <b>Синаб кўриш</b> тугмасини босинг ва биринчи овозли хабарингизни юборинг!",
+    "ru": "🎤 <b>Хватит печатать. Просто скажите.</b>\nИщите работу в Корее голосом.\n\n• <b>Без рук:</b> зажмите микрофон и скажите «работа в кафе в Пусане»\n• <b>На вашем языке:</b> узбекский, русский или английский\n• <b>Бесплатно:</b> 5 голосовых поисков в день, до 1 минуты каждый\n\n👉 Нажмите <b>Попробовать</b> и отправьте первое голосовое!"
+  },
+  "variant": "B"
+}

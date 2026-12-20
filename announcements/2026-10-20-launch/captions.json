@@ -1,0 +1,24 @@
+{
+  "id": "launch",
+  "image": "ann/launch-{lang}.jpg",
+  "webapp": "/app/",
+  "button": {
+    "uz": "📱 MK App",
+    "uz_cyrl": "📱 MK App",
+    "en": "📱 MK App",
+    "ru": "📱 MK App",
+    "ko": "📱 MK App"
+  },
+  "caption": {
+    "uz": "📱 <b>MK App ishga tushdi!</b>\nKoreyadagi hayotingiz uchun hammasi bitta ilovada — bepul.\n\n💼 <b>Ish eʼlonlari</b> — qidiruv va filtrlar\n🎓 <b>Talabalar</b> — universitetlar, grantlar, til maktablari, TOPIK, viza qoʻllanmasi; muddatlar va botda eslatmalar; qanday topshirish boʻyicha qadamlar\n🇰🇷 <b>Koreys tilini oʻrganish</b> — 190 ta ibora ovoz bilan, Hangul alifbosi\n🆕 <b>Koreyaga yangi kelganlar</b> — qoʻllanma va favqulodda raqamlar (112, 119, 1345, 1330)\n🕌 <b>Namoz vaqtlari va Qibla</b>\n🍽 <b>Halol xarita va Masjidlar</b> — jamoa qoʻshgan joylar alohida belgilangan (borishdan oldin tekshiring)\n📰 <b>Yangiliklar</b> va 👥 <b>shahar guruhlari</b>\n♿ Katta matn, yuqori kontrast, ovoz bilan oʻqish\n\n👉 Pastdagi <b>📱 MK App</b> tugmasini bosing!",
+    "ru": "📱 <b>Запустили MK App!</b>\nВсё для жизни в Корее в одном приложении — бесплатно.\n\n💼 <b>Вакансии</b> — поиск и фильтры\n🎓 <b>Студентам</b> — университеты, стипендии, языковые школы, TOPIK, гид по визе; дедлайны и напоминания в боте; пошаговые инструкции по подаче\n🇰🇷 <b>Корейский язык</b> — 190 фраз с озвучкой, алфавит хангыль\n🆕 <b>Новичкам в Корее</b> — гид и экстренные номера (112, 119, 1345, 1330)\n🕌 <b>Время намаза и Кибла</b>\n🍽 <b>Халяль-карта и мечети</b> — места от сообщества отмечены отдельно (проверяйте перед визитом)\n📰 <b>Новости</b> и 👥 <b>группы по городам</b>\n♿ Крупный текст, высокий контраст, чтение вслух\n\n👉 Нажмите кнопку <b>📱 MK App</b> ниже!",
+    "en": "📱 <b>MK App is live!</b>\nEverything for life in Korea in one free app.\n\n💼 <b>Jobs</b> — search and filters\n🎓 <b>Students</b> — universities, scholarships, language schools, TOPIK, visa guide; deadlines with bot reminders; step-by-step how-to-apply guides\n🇰🇷 <b>Learn Korean</b> — 190 phrases with audio, Hangul alphabet\n🆕 <b>New in Korea</b> — guide and emergency numbers (112, 119, 1345, 1330)\n🕌 <b>Prayer times and Qibla</b>\n🍽 <b>Halal map and mosques</b> — community-listed places are clearly marked (check before you go)\n📰 <b>News</b> and 👥 <b>city groups</b>\n♿ Larger text, high contrast, read aloud\n\n👉 Tap <b>📱 MK App</b> below!",
+    "ko": "📱 <b>MK App 출시!</b>\n한국 생활에 필요한 모든 것을 하나의 무료 앱에서.\n\n💼 <b>일자리</b> — 검색과 필터\n🎓 <b>유학생</b> — 대학, 장학금, 어학당, TOPIK, 비자 안내; 마감일과 봇 알림; 단계별 지원 방법\n🇰🇷 <b>한국어 배우기</b> — 음성이 있는 표현 190개, 한글 자모\n🆕 <b>한국 생활 시작</b> — 안내와 긴급 전화번호 (112, 119, 1345, 1330)\n🕌 <b>기도 시간과 키블라</b>\n🍽 <b>할랄 지도와 모스크</b> — 커뮤니티 등록 장소는 따로 표시됩니다 (방문 전 확인하세요)\n📰 <b>뉴스</b>와 👥 <b>도시별 그룹</b>\n♿ 큰 글자, 고대비, 소리 내어 읽기\n\n👉 아래 <b>📱 MK App</b> 버튼을 누르세요!"
+  },
+  "image_langs": [
+    "uz",
+    "ru",
+    "en",
+    "ko"
+  ]
+}
