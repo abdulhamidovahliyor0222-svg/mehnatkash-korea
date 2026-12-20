@@ -5,7 +5,7 @@ import { platform, disposePlatform, resetDb, makeEnv, signup, fakeNet, ADMIN } f
 import { Store } from "../src/store.js";
 import { handleApi } from "../src/api.js";
 import { parsePhoto, PHOTO_MAX } from "../src/profile_api.js";
-import { sign } from "../qa/walk/sign.mjs";
+import { sign } from "./sign.mjs";
 
 let env;
 before(async () => { await platform(); }); after(async () => { await disposePlatform(); });

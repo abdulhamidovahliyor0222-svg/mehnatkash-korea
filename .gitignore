@@ -18,3 +18,12 @@ id_rsa*
 .deployed_url
 *.log
 .DS_Store
+
+# build output, local databases, QA captures
+dist/
+*.db
+*.sqlite
+*.sqlite3
+qa/
+screenshots/
+qa-*.json

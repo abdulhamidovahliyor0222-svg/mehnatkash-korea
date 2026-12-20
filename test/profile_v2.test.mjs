@@ -6,7 +6,7 @@ import { Store } from "../src/store.js";
 import { validatePatch } from "../src/profile_api.js";
 import { sendReminders } from "../src/collect.js";
 import { handleApi } from "../src/api.js";
-import { sign } from "../qa/walk/sign.mjs";
+import { sign } from "./sign.mjs";
 
 let env, net, store;
 before(async () => { await platform(); }); after(async () => { await disposePlatform(); });

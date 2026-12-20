@@ -159,7 +159,7 @@ export async function onHalalLocation(ctx, loc) {
   return showPlace(ctx, city, 0, { extra: ht(ctx.lang, "nearest", { c: esc(cityName(ctx.lang, city)), km }) });
 }
 
-// About / contact owner (owner-approved contact details, 2026-10-20)
+// About / contact (placeholder support contacts — replace with your real support details)
 export const ABOUT = {
   en: "ℹ️ <b>About Mehnatkash Korea</b>\nFree helper for foreigners in Korea: jobs, internships, scholarships, exams, halal food.\n\n👤 Owner: <b>Mehnatkash</b>\n📞 <a href=\"tel:+821000000000\">010-0000-0000</a>\n✈️ Telegram: @mehnatkash_korea_bot\n\n<i>We never charge job seekers and never apply for you.</i>",
   uz: "ℹ️ <b>Mehnatkash Korea haqida</b>\nKoreyadagi chet elliklar uchun bepul yordamchi: ish, amaliyot, grantlar, imtihonlar, halol taomlar.\n\n👤 Egasi: <b>Mehnatkash</b>\n📞 <a href=\"tel:+821000000000\">010-0000-0000</a>\n✈️ Telegram: @mehnatkash_korea_bot\n\n<i>Ish izlovchilardan hech qachon pul olmaymiz va siz uchun ariza topshirmaymiz.</i>",

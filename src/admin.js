@@ -1,5 +1,5 @@
 import { preview, confirm, pause, resume, dryRun, ANNOUNCEMENTS } from "./announce.js";
-// Admin tools — only ADMIN_ID (Ali, 100000000). Public users never talk to Allen; premium "talk to admin" relays here.
+// Admin tools — only ADMIN_ID. Public users never talk to the bot admin directly; premium "talk to admin" relays here.
 import { esc } from "./classify.js";
 import { t } from "./i18n.js";
 import { refund } from "./payments.js";
