@@ -254,8 +254,8 @@ test("deadline tracker: ARC expiry stores only the date and schedules reminders"
   assert.equal((await store.user(id)).arc_expiry, future);
   const n = (await store.db.prepare("SELECT COUNT(*) AS n FROM reminders WHERE user_id = ? AND item = 'arc'").bind(id).first()).n;
   assert.equal(n, 4);
-  await tap(env, net, id, "dl:t:topik");
-  assert.ok(await store.hasReminder(id, "topik"));
+  await tap(env, net, id, "dl:t:kiip");
+  assert.ok(await store.hasReminder(id, "kiip"));
 });
 
 test("/delete erases everything", async () => {
